@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:11:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:54:59 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>华硕确认 CES 2027 将展示下一代 ROG 显卡</title>
+      <link>https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/</link>
+      <guid isPermaLink="false">hardware-2026-12-15-08</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>华硕 12 月 14 日宣布，ROG 的 CES 2027 发布会将于太平洋时间 1 月 5 日晚 7 点举行，也就是北京时间 1 月 6 日上午 11 点。官方明确提到下一代显卡、供电方案、ROG Zephyrus 笔记本和 Swift OLED 显示器，但尚未公布显卡的芯片厂商、型号或规格，因此现在还不能判断是全新架构，还是现有 GPU 的新版本。</p><p>来源：</p><ul><li><a href="https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/">https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蓝宝石提醒 Radeon 可能继续涨价</title>
+      <link>https://beebom.com/sapphire-amd-radeon-gpu-price-hike-warning/</link>
+      <guid isPermaLink="false">hardware-2026-12-15-07</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>蓝宝石日本 12 月 14 日发文称，考虑装机的人不要等太久。报道将其解读为新一轮涨价信号，但蓝宝石没有公布涨幅和时间。美国市场追踪显示，Pulse RX 9060 XT 16GB 已从今年初约 365 美元涨至约 750 美元，Nitro+ RX 9070 XT 则从约 700 美元涨至约 1200 美元。</p><p>来源：</p><ul><li><a href="https://beebom.com/sapphire-amd-radeon-gpu-price-hike-warning/">https://beebom.com/sapphire-amd-radeon-gpu-price-hike-warning/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>海光深算四号 DCU-4G 已向客户送样</title>
+      <link>https://www.ithome.com/1/041/745.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-15-06</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>海光信息 12 月 14 日公告称，新一代 DCU 深算四号已完成内部功能测试和性能摸底，并开始向部分重点客户及生态伙伴提供工程样片。它采用多芯粒架构，扩大了显存容量与带宽，并可通过 HSL 总线与海光 CPU 一致性互联，面向大模型训练和高并发推理；具体规格仍要看 12 月 15 日大会公布的信息。</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/041/745.htm">https://www.ithome.com/1/041/745.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>同德推出 RTX Spark N1X 迷你主机</title>
+      <link>https://www.ithome.com/1/041/809.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-15-05</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>同德 12 月 14 日发布首款迷你主机，搭载英伟达 RTX Spark N1X，集成 20 核 Grace CPU 与 Blackwell 架构 RTX GPU，最高配备 128GB LPDDR5X 统一内存，官方给出的 FP4 AI 算力最高为 1 PFLOPS。报道尚未给出价格和上市时间。</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/041/809.htm">https://www.ithome.com/1/041/809.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Nova Lake 工艺爆料与英特尔说法不一致</title>
+      <link>https://www.tweaktown.com/news/115274/intel-nova-lakes-high-end-compute-tiles-reportedly-use-tsmc-n2p-instead-of-intel-18a-p/index.html</link>
+      <guid isPermaLink="false">hardware-2026-12-15-04</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12 月 14 日的爆料称，Nova Lake 只有 4P+0E 计算模块采用英特尔 18A-P，4P+8E、8P+16E 及带大缓存的版本则使用台积电 N2P。这与英特尔此前关于计算模块采用 18A-P 的公开说法存在冲突，目前只能视为未经证实的爆料。与此同时，华擎确认其所有 ATX 规格 Z990 主板都将标配三个 8-pin CPU 供电接口，意味着下一代旗舰平台对电源接口和线材的要求会进一步提高，但是否每个 CPU 配置都必须插满三个接口，华擎尚未说明。</p><p>来源：</p><ul><li><a href="https://www.tweaktown.com/news/115274/intel-nova-lakes-high-end-compute-tiles-reportedly-use-tsmc-n2p-instead-of-intel-18a-p/index.html">https://www.tweaktown.com/news/115274/intel-nova-lakes-high-end-compute-tiles-reportedly-use-tsmc-n2p-instead-of-intel-18a-p/index.html</a></li><li><a href="https://www.tweaktown.com/news/115270/asrock-confirms-all-next-gen-intel-z990-motherboards-will-feature-three-8-pin-cpu-power-connectors/index.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news-mf">https://www.tweaktown.com/news/115270/asrock-confirms-all-next-gen-intel-z990-motherboards-will-feature-three-8-pin-cpu-power-connectors/index.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news-mf</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Alienware 预告超便携游戏本</title>
+      <link>https://www.notebookcheck.net/Alienware-teases-new-ultra-slim-gaming-laptop.1476910.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-15-03</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Alienware 正在预告一款采用 AW30 设计语言、配备 GeForce RTX 显卡的超便携游戏本，更多信息将在 2027 年 1 月公布。屏幕尺寸、CPU、GPU 型号、重量、厚度和价格都还没有确认；此前传出的约 17mm 厚度来自更早的规划，不能直接套用到这次的新机上。</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Alienware-teases-new-ultra-slim-gaming-laptop.1476910.0.html">https://www.notebookcheck.net/Alienware-teases-new-ultra-slim-gaming-laptop.1476910.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>七彩虹发布 888 克的 14 英寸笔记本</title>
+      <link>https://www.tweaktown.com/news/115267/colorfuls-intel-wildcat-lake-powered-epoch-air-14-se-laptop-weighs-only-888-grams/index.html</link>
+      <guid isPermaLink="false">hardware-2026-12-15-02</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>七彩虹 Epoch Air 14 SE 采用镁合金机身，重 888 克、厚 14.85mm，配备 Intel Core 5 315、12GB LPDDR5X、512GB 存储和 14 英寸 1920×1200 IPS 屏，起价 759 美元，预计 12 月 24 日先在越南上市。它的亮点是重量，短板则是 60Hz 屏幕和 60% NTSC 色域，更适合移动办公而不是游戏或专业修图。</p><p>来源：</p><ul><li><a href="https://www.tweaktown.com/news/115267/colorfuls-intel-wildcat-lake-powered-epoch-air-14-se-laptop-weighs-only-888-grams/index.html">https://www.tweaktown.com/news/115267/colorfuls-intel-wildcat-lake-powered-epoch-air-14-se-laptop-weighs-only-888-grams/index.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>开源项目让 NVIDIA 与 AMD 显卡直接共享显存</title>
+      <link>https://fosswire.org/news/vramshare-lets-nvidia-and-amd-gpus-share-vram-directly-over</link>
+      <guid isPermaLink="false">hardware-2026-12-15-01</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>开发者发布的 VRAMShare 可在 Linux 下让不同厂商的显卡直接交换显存数据。测试中，RTX 3080 12GB 与 RX 6800 XT 16GB 组合进行 PyTorch 训练时，每步耗时从 88ms 降至 71ms，约快 20%。不过项目仍属实验性质，对 PCIe 通道连接方式有要求，也存在已知冻结问题，暂时不适合直接用于生产环境。</p><p>来源：</p><ul><li><a href="https://fosswire.org/news/vramshare-lets-nvidia-and-amd-gpus-share-vram-directly-over">https://fosswire.org/news/vramshare-lets-nvidia-and-amd-gpus-share-vram-directly-over</a></li></ul>]]></description>
+    </item>
     <item>
       <title>（分析师观点）Jim Handy 警告内存价格或崩盘</title>
       <link>https://lingran7031.github.io/daily-briefings/</link>

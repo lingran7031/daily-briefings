@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:11:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:54:59 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DeepSeek 更新 V4.1-Flash-1214（12 月 14 日）</title>
+      <link>https://api-docs.deepseek.com/updates/</link>
+      <guid isPermaLink="false">ai-2026-12-15-08</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>网页、App 和 API 已同步切换，API 调用方式和价格不变，仍用 deepseek-flash 调用；官方称模型由 NVIDIA GPU 与昇腾 950DT 联合训练。新版重点强化并行工具调用、电脑操作和长任务执行。</p><p>来源：</p><ul><li><a href="https://api-docs.deepseek.com/updates/">https://api-docs.deepseek.com/updates/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenAI 推出 Skydive，实时操作 Mac（12 月 14 日）</title>
+      <link>https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/</link>
+      <guid isPermaLink="false">ai-2026-12-15-07</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>ChatGPT Mac 版新增 Skydive，可通过实时桌面视频流看屏，并按语音或文字指令跨应用点击、输入和完成任务；OpenAI 称其响应速度为原有电脑操作功能的 17–26 倍。目前面向英国、欧洲经济区和瑞士以外的 Pro 用户，以及全球 Business Premium 用户。</p><p>来源：</p><ul><li><a href="https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/">https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google 免费推出 Gemini agent（12 月 14 日）</title>
+      <link>https://dotsbot.co/news/gemini-agent-continuous-conversation-gemini-live-upgrade</link>
+      <guid isPermaLink="false">ai-2026-12-15-06</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Gemini 新增 Agent 标签页，把日常问答、计划和后台任务放在一条连续对话里，可联动 Gmail、日历等应用；先向美国、加拿大、澳大利亚和韩国的符合条件个人账号免费推送，明年初扩展到更多国家。Gemini Live 也同步升级，支持在对话中并行处理任务，覆盖 70 多种语言。</p><p>来源：</p><ul><li><a href="https://dotsbot.co/news/gemini-agent-continuous-conversation-gemini-live-upgrade">https://dotsbot.co/news/gemini-agent-continuous-conversation-gemini-live-upgrade</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>ChatGPT 合并 Chat 与 Work（12 月 14 日起推送）</title>
+      <link>https://aitoolsthisweek.com/chatgpt-chat-work-tabs-merge</link>
+      <guid isPermaLink="false">ai-2026-12-15-05</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Plus、Pro 和 Business 用户不再需要切换标签页，可在同一对话里从提问直接升级到建站、做幻灯片和操作网页；ChatGPT 与 Codex 改为共用一份用量额度。</p><p>来源：</p><ul><li><a href="https://aitoolsthisweek.com/chatgpt-chat-work-tabs-merge">https://aitoolsthisweek.com/chatgpt-chat-work-tabs-merge</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>韩国“全民 AI”今天上线（12 月 15 日）</title>
+      <link>https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/</link>
+      <guid isPermaLink="false">ai-2026-12-15-04</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>韩国政府主导的免费公共 AI 服务今天启动，由 SK 电讯、KT 和 Kakao 三家联合体提供，可通过电话、短信、KakaoTalk 和 IPTV 使用，定位是保护本土数据、提供接近付费外国服务的免费替代选择。公开试用期为 12 月 15 日至 30 日。</p><p>来源：</p><ul><li><a href="https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/">https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Meta“Project Vellum”扫书计划曝光（12 月 14 日报道）</title>
+      <link>https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/</link>
+      <guid isPermaLink="false">ai-2026-12-15-03</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>版权诉讼中解封的文件显示，Meta 曾计划购买并扫描多达 2000 万本纸质书用于 AI 训练，包括切掉书脊以便工业扫描；Meta 回应称法院已认定这类做法属于合理使用。该计划最终执行到什么规模、是否仍在运行，目前尚不清楚。</p><p>来源：</p><ul><li><a href="https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/">https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Anthropic 数据中心拟发 52.5 亿美元债券（12 月 14 日）</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/14/3420604/0/en/terawulf-inc-announces-proposed-offering-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus.html</link>
+      <guid isPermaLink="false">ai-2026-12-15-02</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>TeraWulf 子公司拟发行 52.5 亿美元、2031 年到期的高级担保票据，用于建设肯塔基州三栋数据中心大楼，该园区已由 Anthropic 租用 20 年；发行仍取决于市场条件。据 Bloomberg 报道，Anthropic 还同意补贴超过 8.6% 收益率部分的利息成本。</p><p>来源：</p><ul><li><a href="https://www.globenewswire.com/news-release/2026/12/14/3420604/0/en/terawulf-inc-announces-proposed-offering-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus.html">https://www.globenewswire.com/news-release/2026/12/14/3420604/0/en/terawulf-inc-announces-proposed-offering-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>可灵推出 Kling 4.5 Preview（12 月 14 日）</title>
+      <link>https://menafn.com/1112114142/Kling-AI-Launches-Kling-45-Preview-Bringing-45-Second-Video-Generation-And-Cost-Effective-Draft-Mode-To-Creators</link>
+      <guid isPermaLink="false">ai-2026-12-15-01</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>快手可灵的视频模型预览版面向全球订阅用户开放，单次最长可生成 45 秒视频，并新增低成本 480p“样片模式”，确认效果后再渲染 1080p 成片。正式版仍在迭代，发布时间未公布。</p><p>来源：</p><ul><li><a href="https://menafn.com/1112114142/Kling-AI-Launches-Kling-45-Preview-Bringing-45-Second-Video-Generation-And-Cost-Effective-Draft-Mode-To-Creators">https://menafn.com/1112114142/Kling-AI-Launches-Kling-45-Preview-Bringing-45-Second-Video-Generation-And-Cost-Effective-Draft-Mode-To-Creators</a></li></ul>]]></description>
+    </item>
     <item>
       <title>传 OpenAI 首款手机由富士康子公司 FIH 代工，2027 年底或 2028 年推出</title>
       <link>https://siliconnoon.com/today-in-ai-november-22-2026/</link>

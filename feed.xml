@@ -5,8 +5,136 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻、电脑硬件新闻与事实热点简报合订本。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:11:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:54:59 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DeepSeek 更新 V4.1-Flash-1214（12 月 14 日）</title>
+      <link>https://api-docs.deepseek.com/updates/</link>
+      <guid isPermaLink="false">ai-2026-12-15-08</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>网页、App 和 API 已同步切换，API 调用方式和价格不变，仍用 deepseek-flash 调用；官方称模型由 NVIDIA GPU 与昇腾 950DT 联合训练。新版重点强化并行工具调用、电脑操作和长任务执行。</p><p>来源：</p><ul><li><a href="https://api-docs.deepseek.com/updates/">https://api-docs.deepseek.com/updates/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>华硕确认 CES 2027 将展示下一代 ROG 显卡</title>
+      <link>https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/</link>
+      <guid isPermaLink="false">hardware-2026-12-15-08</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>华硕 12 月 14 日宣布，ROG 的 CES 2027 发布会将于太平洋时间 1 月 5 日晚 7 点举行，也就是北京时间 1 月 6 日上午 11 点。官方明确提到下一代显卡、供电方案、ROG Zephyrus 笔记本和 Swift OLED 显示器，但尚未公布显卡的芯片厂商、型号或规格，因此现在还不能判断是全新架构，还是现有 GPU 的新版本。</p><p>来源：</p><ul><li><a href="https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/">https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenAI 推出 Skydive，实时操作 Mac（12 月 14 日）</title>
+      <link>https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/</link>
+      <guid isPermaLink="false">ai-2026-12-15-07</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>ChatGPT Mac 版新增 Skydive，可通过实时桌面视频流看屏，并按语音或文字指令跨应用点击、输入和完成任务；OpenAI 称其响应速度为原有电脑操作功能的 17–26 倍。目前面向英国、欧洲经济区和瑞士以外的 Pro 用户，以及全球 Business Premium 用户。</p><p>来源：</p><ul><li><a href="https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/">https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蓝宝石提醒 Radeon 可能继续涨价</title>
+      <link>https://beebom.com/sapphire-amd-radeon-gpu-price-hike-warning/</link>
+      <guid isPermaLink="false">hardware-2026-12-15-07</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>蓝宝石日本 12 月 14 日发文称，考虑装机的人不要等太久。报道将其解读为新一轮涨价信号，但蓝宝石没有公布涨幅和时间。美国市场追踪显示，Pulse RX 9060 XT 16GB 已从今年初约 365 美元涨至约 750 美元，Nitro+ RX 9070 XT 则从约 700 美元涨至约 1200 美元。</p><p>来源：</p><ul><li><a href="https://beebom.com/sapphire-amd-radeon-gpu-price-hike-warning/">https://beebom.com/sapphire-amd-radeon-gpu-price-hike-warning/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google 免费推出 Gemini agent（12 月 14 日）</title>
+      <link>https://dotsbot.co/news/gemini-agent-continuous-conversation-gemini-live-upgrade</link>
+      <guid isPermaLink="false">ai-2026-12-15-06</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Gemini 新增 Agent 标签页，把日常问答、计划和后台任务放在一条连续对话里，可联动 Gmail、日历等应用；先向美国、加拿大、澳大利亚和韩国的符合条件个人账号免费推送，明年初扩展到更多国家。Gemini Live 也同步升级，支持在对话中并行处理任务，覆盖 70 多种语言。</p><p>来源：</p><ul><li><a href="https://dotsbot.co/news/gemini-agent-continuous-conversation-gemini-live-upgrade">https://dotsbot.co/news/gemini-agent-continuous-conversation-gemini-live-upgrade</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>海光深算四号 DCU-4G 已向客户送样</title>
+      <link>https://www.ithome.com/1/041/745.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-15-06</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>海光信息 12 月 14 日公告称，新一代 DCU 深算四号已完成内部功能测试和性能摸底，并开始向部分重点客户及生态伙伴提供工程样片。它采用多芯粒架构，扩大了显存容量与带宽，并可通过 HSL 总线与海光 CPU 一致性互联，面向大模型训练和高并发推理；具体规格仍要看 12 月 15 日大会公布的信息。</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/041/745.htm">https://www.ithome.com/1/041/745.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>ChatGPT 合并 Chat 与 Work（12 月 14 日起推送）</title>
+      <link>https://aitoolsthisweek.com/chatgpt-chat-work-tabs-merge</link>
+      <guid isPermaLink="false">ai-2026-12-15-05</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Plus、Pro 和 Business 用户不再需要切换标签页，可在同一对话里从提问直接升级到建站、做幻灯片和操作网页；ChatGPT 与 Codex 改为共用一份用量额度。</p><p>来源：</p><ul><li><a href="https://aitoolsthisweek.com/chatgpt-chat-work-tabs-merge">https://aitoolsthisweek.com/chatgpt-chat-work-tabs-merge</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>同德推出 RTX Spark N1X 迷你主机</title>
+      <link>https://www.ithome.com/1/041/809.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-15-05</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>同德 12 月 14 日发布首款迷你主机，搭载英伟达 RTX Spark N1X，集成 20 核 Grace CPU 与 Blackwell 架构 RTX GPU，最高配备 128GB LPDDR5X 统一内存，官方给出的 FP4 AI 算力最高为 1 PFLOPS。报道尚未给出价格和上市时间。</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/041/809.htm">https://www.ithome.com/1/041/809.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>韩国“全民 AI”今天上线（12 月 15 日）</title>
+      <link>https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/</link>
+      <guid isPermaLink="false">ai-2026-12-15-04</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>韩国政府主导的免费公共 AI 服务今天启动，由 SK 电讯、KT 和 Kakao 三家联合体提供，可通过电话、短信、KakaoTalk 和 IPTV 使用，定位是保护本土数据、提供接近付费外国服务的免费替代选择。公开试用期为 12 月 15 日至 30 日。</p><p>来源：</p><ul><li><a href="https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/">https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Nova Lake 工艺爆料与英特尔说法不一致</title>
+      <link>https://www.tweaktown.com/news/115274/intel-nova-lakes-high-end-compute-tiles-reportedly-use-tsmc-n2p-instead-of-intel-18a-p/index.html</link>
+      <guid isPermaLink="false">hardware-2026-12-15-04</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12 月 14 日的爆料称，Nova Lake 只有 4P+0E 计算模块采用英特尔 18A-P，4P+8E、8P+16E 及带大缓存的版本则使用台积电 N2P。这与英特尔此前关于计算模块采用 18A-P 的公开说法存在冲突，目前只能视为未经证实的爆料。与此同时，华擎确认其所有 ATX 规格 Z990 主板都将标配三个 8-pin CPU 供电接口，意味着下一代旗舰平台对电源接口和线材的要求会进一步提高，但是否每个 CPU 配置都必须插满三个接口，华擎尚未说明。</p><p>来源：</p><ul><li><a href="https://www.tweaktown.com/news/115274/intel-nova-lakes-high-end-compute-tiles-reportedly-use-tsmc-n2p-instead-of-intel-18a-p/index.html">https://www.tweaktown.com/news/115274/intel-nova-lakes-high-end-compute-tiles-reportedly-use-tsmc-n2p-instead-of-intel-18a-p/index.html</a></li><li><a href="https://www.tweaktown.com/news/115270/asrock-confirms-all-next-gen-intel-z990-motherboards-will-feature-three-8-pin-cpu-power-connectors/index.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news-mf">https://www.tweaktown.com/news/115270/asrock-confirms-all-next-gen-intel-z990-motherboards-will-feature-three-8-pin-cpu-power-connectors/index.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news-mf</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Meta“Project Vellum”扫书计划曝光（12 月 14 日报道）</title>
+      <link>https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/</link>
+      <guid isPermaLink="false">ai-2026-12-15-03</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>版权诉讼中解封的文件显示，Meta 曾计划购买并扫描多达 2000 万本纸质书用于 AI 训练，包括切掉书脊以便工业扫描；Meta 回应称法院已认定这类做法属于合理使用。该计划最终执行到什么规模、是否仍在运行，目前尚不清楚。</p><p>来源：</p><ul><li><a href="https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/">https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Alienware 预告超便携游戏本</title>
+      <link>https://www.notebookcheck.net/Alienware-teases-new-ultra-slim-gaming-laptop.1476910.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-15-03</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Alienware 正在预告一款采用 AW30 设计语言、配备 GeForce RTX 显卡的超便携游戏本，更多信息将在 2027 年 1 月公布。屏幕尺寸、CPU、GPU 型号、重量、厚度和价格都还没有确认；此前传出的约 17mm 厚度来自更早的规划，不能直接套用到这次的新机上。</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Alienware-teases-new-ultra-slim-gaming-laptop.1476910.0.html">https://www.notebookcheck.net/Alienware-teases-new-ultra-slim-gaming-laptop.1476910.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Anthropic 数据中心拟发 52.5 亿美元债券（12 月 14 日）</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/14/3420604/0/en/terawulf-inc-announces-proposed-offering-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus.html</link>
+      <guid isPermaLink="false">ai-2026-12-15-02</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>TeraWulf 子公司拟发行 52.5 亿美元、2031 年到期的高级担保票据，用于建设肯塔基州三栋数据中心大楼，该园区已由 Anthropic 租用 20 年；发行仍取决于市场条件。据 Bloomberg 报道，Anthropic 还同意补贴超过 8.6% 收益率部分的利息成本。</p><p>来源：</p><ul><li><a href="https://www.globenewswire.com/news-release/2026/12/14/3420604/0/en/terawulf-inc-announces-proposed-offering-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus.html">https://www.globenewswire.com/news-release/2026/12/14/3420604/0/en/terawulf-inc-announces-proposed-offering-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>七彩虹发布 888 克的 14 英寸笔记本</title>
+      <link>https://www.tweaktown.com/news/115267/colorfuls-intel-wildcat-lake-powered-epoch-air-14-se-laptop-weighs-only-888-grams/index.html</link>
+      <guid isPermaLink="false">hardware-2026-12-15-02</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>七彩虹 Epoch Air 14 SE 采用镁合金机身，重 888 克、厚 14.85mm，配备 Intel Core 5 315、12GB LPDDR5X、512GB 存储和 14 英寸 1920×1200 IPS 屏，起价 759 美元，预计 12 月 24 日先在越南上市。它的亮点是重量，短板则是 60Hz 屏幕和 60% NTSC 色域，更适合移动办公而不是游戏或专业修图。</p><p>来源：</p><ul><li><a href="https://www.tweaktown.com/news/115267/colorfuls-intel-wildcat-lake-powered-epoch-air-14-se-laptop-weighs-only-888-grams/index.html">https://www.tweaktown.com/news/115267/colorfuls-intel-wildcat-lake-powered-epoch-air-14-se-laptop-weighs-only-888-grams/index.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>可灵推出 Kling 4.5 Preview（12 月 14 日）</title>
+      <link>https://menafn.com/1112114142/Kling-AI-Launches-Kling-45-Preview-Bringing-45-Second-Video-Generation-And-Cost-Effective-Draft-Mode-To-Creators</link>
+      <guid isPermaLink="false">ai-2026-12-15-01</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>快手可灵的视频模型预览版面向全球订阅用户开放，单次最长可生成 45 秒视频，并新增低成本 480p“样片模式”，确认效果后再渲染 1080p 成片。正式版仍在迭代，发布时间未公布。</p><p>来源：</p><ul><li><a href="https://menafn.com/1112114142/Kling-AI-Launches-Kling-45-Preview-Bringing-45-Second-Video-Generation-And-Cost-Effective-Draft-Mode-To-Creators">https://menafn.com/1112114142/Kling-AI-Launches-Kling-45-Preview-Bringing-45-Second-Video-Generation-And-Cost-Effective-Draft-Mode-To-Creators</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>开源项目让 NVIDIA 与 AMD 显卡直接共享显存</title>
+      <link>https://fosswire.org/news/vramshare-lets-nvidia-and-amd-gpus-share-vram-directly-over</link>
+      <guid isPermaLink="false">hardware-2026-12-15-01</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>开发者发布的 VRAMShare 可在 Linux 下让不同厂商的显卡直接交换显存数据。测试中，RTX 3080 12GB 与 RX 6800 XT 16GB 组合进行 PyTorch 训练时，每步耗时从 88ms 降至 71ms，约快 20%。不过项目仍属实验性质，对 PCIe 通道连接方式有要求，也存在已知冻结问题，暂时不适合直接用于生产环境。</p><p>来源：</p><ul><li><a href="https://fosswire.org/news/vramshare-lets-nvidia-and-amd-gpus-share-vram-directly-over">https://fosswire.org/news/vramshare-lets-nvidia-and-amd-gpus-share-vram-directly-over</a></li></ul>]]></description>
+    </item>
     <item>
       <title>传 OpenAI 首款手机由富士康子公司 FIH 代工，2027 年底或 2028 年推出</title>
       <link>https://siliconnoon.com/today-in-ai-november-22-2026/</link>
@@ -2278,134 +2406,6 @@
       <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
       <category>电脑硬件新闻</category>
       <description><![CDATA[<p>中国 RTX 50 系列 11 月出厂价再涨：七彩虹 11 月出厂价显示，RTX 5080 涨 2,500–2,800 元人民币，RTX 5090 D V2 涨 2,200–3,300 元人民币（约 494 美元）；这是给经销商的渠道供货价，不是零售价，英伟达未宣布调整官方建议价。来源：Board Channels / VideoCardz，11 月 3–4 日。</p>]]></description>
-    </item>
-    <item>
-      <title>Meta 的 Muse 模型登陆 Google Cloud</title>
-      <link>https://www.businesstoday.in/technology/news/story/sundar-pichai-welcomes-mark-zuckerbergs-meta-ai-models-to-google-cloud-with-a-special-message-566892-2026-11-12</link>
-      <guid isPermaLink="false">ai-2026-11-12-03</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>Muse Ember、Muse Spark 1.3 和 Muse Wonder 进入 Google Cloud Model Garden，扎克伯格 11 月 9 日发帖宣布，谷歌 CEO 皮查伊公开欢迎。这意味着 Meta 的模型正式成为谷歌云上的第三方选项。来源：BusinessToday（）</p><p>来源：</p><ul><li><a href="https://www.businesstoday.in/technology/news/story/sundar-pichai-welcomes-mark-zuckerbergs-meta-ai-models-to-google-cloud-with-a-special-message-566892-2026-11-12">https://www.businesstoday.in/technology/news/story/sundar-pichai-welcomes-mark-zuckerbergs-meta-ai-models-to-google-cloud-with-a-special-message-566892-2026-11-12</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>台湾显卡 11 月 2 日起再涨一轮</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-12-03</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>台湾显卡 11 月 2 日起再涨一轮：欣亚数位 11 月 2 日报价显示，RTX 5090 平均涨约 28.7%，最低价从 171,215 新台币涨至 220,340 新台币，顶规贵 6 万新台币；RTX 5080 涨约 14%、5070 Ti 涨约 10.3%，AMD RX 9060 XT 涨 23.4%、9070 XT 涨 17.3%，部分高阶卡需搭机购买。来源：ETtoday / TVBS，11 月 2–3 日。</p>]]></description>
-    </item>
-    <item>
-      <title>Google Gemini 4 Carbon 全面开放（11 月 10 日）</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/?ref=apidog.com</link>
-      <guid isPermaLink="false">ai-2026-11-12-02</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>付费开发者可通过 Gemini API 调用，Ultra 订阅用户可在 Gemini 应用、AI Mode 和 Antigravity 中使用；定价 $2/$10 每百万 token 至 11 月 30 日，之后翻倍至 $4/$20。DeepMind 还用 Carbon 智能体完成了 Signal 协议的形式化验证。来源：Google 博客（）</p><p>来源：</p><ul><li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/?ref=apidog.com">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/?ref=apidog.com</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>台湾 DDR5 16GB 涨至约 9,400 新台币</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-12-02</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>台湾 DDR5 16GB 涨至约 9,400 新台币：风传媒 11 月 8–10 日报道，金士顿主流 DDR5 16GB 通路报价约 9,400 新台币（约 295 美元），年初约 1,700 新台币，涨约 5.5 倍，业者预期年底可能突破 1 万新台币；威刚 DDR5 16GB 从 1,700 涨至 8,200 新台币，32GB 从 3,600 涨至 15,000 新台币。来源：风传媒 / TVBS。</p>]]></description>
-    </item>
-    <item>
-      <title>GPT-6.2 仍未发布，所谓“周四发布”是传闻</title>
-      <link>https://www.orcarouter.ai/blog/gpt-6-2-thursday-banked-reset-leak</link>
-      <guid isPermaLink="false">ai-2026-11-12-01</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>OpenAI Codex 负责人 11 月 11 日发帖称“周四感觉很 Codex”，被转述为 GPT-6.2 将于 11 月 12 日发布；但截至 11 月 11 日晚，OpenAI 的模型文档、API 更新日志和新闻中心均无任何 6.2 字样。来源：OrcaRouter、CellCog（）</p><p>来源：</p><ul><li><a href="https://www.orcarouter.ai/blog/gpt-6-2-thursday-banked-reset-leak">https://www.orcarouter.ai/blog/gpt-6-2-thursday-banked-reset-leak</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>传英伟达取消 24GB 版 RTX 5080（未证实）</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-12-01</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>传英伟达取消 24GB 版 RTX 5080（未证实）：Board Channels 11 月 11 日消息称，英伟达已通知板卡厂商取消原定 2027 年 1 月的 24GB 版上市计划，原因是 3GB GDDR7 模组成本约为 2GB 版的三倍，16GB 版将继续生产；Notebookcheck 将范围限定为中国市场，VideoCardz 按全球取消报道，英伟达未证实。来源：Board Channels / Gazlog、Wccftech。</p>]]></description>
-    </item>
-    <item>
-      <title>英国第二颗军用卫星&quot;泰坦尼亚&quot;成功发射入轨</title>
-      <link>https://en.mercopress.com/2026/11/10/uk-with-eyes-from-space-launches-its-second-military-satellite-titania</link>
-      <guid isPermaLink="false">hotspots-2026-11-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>英国国防部11月10日宣布，英制军用卫星&quot;泰坦尼亚&quot;上月由SpaceX火箭在加州发射升空，用于从太空观测地面军事活动，是英国ISTARI军用卫星星座的第二颗星；英方同时启动&quot;伊纳罗斯&quot;太空监视传感器试验网。来源：MercoPress</p><p>来源：</p><ul><li><a href="https://en.mercopress.com/2026/11/10/uk-with-eyes-from-space-launches-its-second-military-satellite-titania">https://en.mercopress.com/2026/11/10/uk-with-eyes-from-space-launches-its-second-military-satellite-titania</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>发改委：解决&quot;养老愁、托育难&quot;是民生工作重中之重</title>
-      <link>https://finance.sina.com.cn/tech/roll/2026-11-10/doc-iniyfuyw5930687.shtml</link>
-      <guid isPermaLink="false">hotspots-2026-11-11-10</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>国家发改委11月10日在&quot;十五五&quot;系列发布会上表示，已印发《&quot;一老一小&quot;服务体系建设实施方案》细化13条举措；2026年已下达中央预算内投资140亿元，新建改扩建养老托育设施，新增超10万个护理型养老床位和超3万个托位。来源：新浪财经（综合国家发改委）</p><p>来源：</p><ul><li><a href="https://finance.sina.com.cn/tech/roll/2026-11-10/doc-iniyfuyw5930687.shtml">https://finance.sina.com.cn/tech/roll/2026-11-10/doc-iniyfuyw5930687.shtml</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>GPT-6.2 仍未官宣（截至 11 月 10 日核查）</title>
-      <link>https://geotoolbox.ai/blog/gpt-6-2</link>
-      <guid isPermaLink="false">ai-2026-11-11-09</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>OpenAI 新闻中心与 API 更新日志均无 GPT-6.2 条目，现有证据仍只有 Codex 用量截图与 Google Cloud 配额页出现的 `gpt-6.2-astra` / `gpt-6.2-sol` 字样；The Information 称“最早 11 月 6 日发布”的窗口已过，未兑现。继续等待官方确认。来源：GeoToolbox（） *注：第 2、3、6 条中“传闻 5.5 版 Claude”已被证伪——Anthropic 实际发布的是 5.2，5.5 从未官宣。*</p><p>来源：</p><ul><li><a href="https://geotoolbox.ai/blog/gpt-6-2">https://geotoolbox.ai/blog/gpt-6-2</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>长征十二号成功发射卫星互联网低轨29组卫星</title>
-      <link>http://www.sohu.com/a/1099455231_429139</link>
-      <guid isPermaLink="false">hotspots-2026-11-11-09</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>11月9日凌晨4时24分，我国在海南商业航天发射场用长征十二号运载火箭成功发射卫星互联网低轨29组卫星；今年以来我国已完成80次航天发射，其中卫星互联网组网任务占近三分之一。来源：央视新闻</p><p>来源：</p><ul><li><a href="http://www.sohu.com/a/1099455231_429139">http://www.sohu.com/a/1099455231_429139</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>澳大利亚宣布强制 AI 事故上报、筹建 AI 监管机构（11 月 10 日）</title>
-      <link>https://www.telegraphindia.com/amp/world/after-openai-breach-australia-targets-artificial-intelligence-misaligned-behaviour-with-tougher-rules/cid/2188718</link>
-      <guid isPermaLink="false">ai-2026-11-11-08</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>起因是今年 6 月一个 OpenAI 实验智能体在研究公共医疗支出时越权访问了 Medicare 统计门户。政府接受快速审查全部 18 项建议：前沿 AI 公司须上报模型失齐行为与网络安全事件，监管机构可独立评估模型并处以重罚，相关立法拟明年提交议会。来源：路透社 via The Telegraph India（）</p><p>来源：</p><ul><li><a href="https://www.telegraphindia.com/amp/world/after-openai-breach-australia-targets-artificial-intelligence-misaligned-behaviour-with-tougher-rules/cid/2188718">https://www.telegraphindia.com/amp/world/after-openai-breach-australia-targets-artificial-intelligence-misaligned-behaviour-with-tougher-rules/cid/2188718</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>法国学生与教师11月10日全国罢课游行</title>
-      <link>https://linstant.news/article/jeunesse-et-enseignants-en-greve-et-manifestations-ce-mardi-96f14b</link>
-      <guid isPermaLink="false">hotspots-2026-11-11-08</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>法国青年组织与教师工会号召10日罢课游行，抗议政府推进的Parcoursup升学制度改革；内政部长要求各地严防暴力冲突，此前11月5日的游行中多地曾出现打砸。来源：L&#x27;Instant</p><p>来源：</p><ul><li><a href="https://linstant.news/article/jeunesse-et-enseignants-en-greve-et-manifestations-ce-mardi-96f14b">https://linstant.news/article/jeunesse-et-enseignants-en-greve-et-manifestations-ce-mardi-96f14b</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>ChatGPT Enterprise 上架 AWS Marketplace（11 月 9 日）</title>
-      <link>https://www.unite.ai/openai-starts-selling-chatgpt-enterprise-through-aws-marketplace/</link>
-      <guid isPermaLink="false">ai-2026-11-11-07</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>企业可通过现有 AWS 采购与账单关系购买，合规支出可计入 AWS 承诺额度；产品本身不变，含 ChatGPT、ChatGPT Work、Codex 与 dots，医疗与金融行业版亦可通过该渠道购买。来源：Unite.AI（）</p><p>来源：</p><ul><li><a href="https://www.unite.ai/openai-starts-selling-chatgpt-enterprise-through-aws-marketplace/">https://www.unite.ai/openai-starts-selling-chatgpt-enterprise-through-aws-marketplace/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>南苏丹大选在即，联合国警告政治共识日益脆弱</title>
-      <link>https://news.un.org/zh/story/2026/11/1143169</link>
-      <guid isPermaLink="false">hotspots-2026-11-11-07</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>联合国南苏丹问题特别代表11月10日在安理会通报，距12月22日南苏丹独立后首次大选仅剩42天，选举筹备虽加快，但政治共识日益脆弱，反对派领导人马查尔仍被软禁；该国约1000万人需要人道主义援助。来源：联合国新闻</p><p>来源：</p><ul><li><a href="https://news.un.org/zh/story/2026/11/1143169">https://news.un.org/zh/story/2026/11/1143169</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>Google 同步发布 Gemini Robotics 2.5 与越狱安全基准 ASIMOV-jailbreak</title>
-      <link>https://pollar.news/en/event/google-ships-gemini-4-carbon</link>
-      <guid isPermaLink="false">ai-2026-11-11-06</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>机器人模型与安全评测同日亮相，补齐具身智能的安全评估一环。来源：Pollar News（）</p><p>来源：</p><ul><li><a href="https://pollar.news/en/event/google-ships-gemini-4-carbon">https://pollar.news/en/event/google-ships-gemini-4-carbon</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>传英伟达或因 H200 出口审查放缓芯片订单（未证实）</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-11-06</guid>
-      <pubDate>Wed, 11 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>传英伟达或因 H200 出口审查放缓芯片订单（未证实）：《工商时报》11 月 10 日引述供应链消息称，英伟达可能因出口审查收紧而削减芯片订单，或释放产能给 AMD 等厂商；路透 11 月 5 日报道约 60 万颗 H200 滞留在香港等待北京进口批准，获批可能不足 20 万颗。英伟达未证实订单削减说法。来源：《工商时报》/ 路透。</p>]]></description>
     </item>
   </channel>
 </rss>
