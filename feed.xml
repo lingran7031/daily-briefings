@@ -5,8 +5,128 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻、电脑硬件新闻与事实热点简报合订本。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:54:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:32:58 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>【供应链消息】英伟达据报暂停四款合规 AI 芯片对华交付</title>
+      <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
+      <guid isPermaLink="false">hardware-2026-12-16-08</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>路透社 12 月 15 日援引两名知情人士称，英伟达已通知中国客户，暂停交付四款原本符合美国出口规定的 AI 芯片，已知型号包括 L20、RTX Pro 5000 和 RTX Pro 6000D；原定 12 月小批量交付的新款 RTX Pro 5500 也被取消。报道称，字节跳动、阿里巴巴和腾讯此前为 RTX Pro 5500 准备的采购金额合计超过 350 亿美元。为什么值得关注：这会直接收紧国内企业可合法采购的英伟达专业加速卡供应，并可能推高国产加速卡和现有库存的价格。但暂停原因、持续时间及第四款型号均未公布，英伟达也未立即回应，不能视为官方确认；报道没有涉及 GeForce 游戏显卡。（2026 年 12 月 15 日，来源：TechCrunch 转述路透社报道）</p><p>来源：</p><ul><li><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenAI 宣称证明 Beal 猜想，尚待评审（12 月 15 日公开，手稿日期为 12 月 14 日）</title>
+      <link>https://postcutoff.com/e/2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim/</link>
+      <guid isPermaLink="false">ai-2026-12-16-07</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>OpenAI 向公开数学仓库新增四篇手稿，头条论文声称证明了悬赏 100 万美元的 Beal 猜想，并附带用不同路线证明 Beal 猜想与费马大定理的 Lean 形式化。目前没有外部数学家评审记录，百万奖金也要求同行评审，因此这仍是“宣称”，不是已确认的成果。（2026 年 12 月 15 日，来源：宣称与核查状态整理）</p><p>来源：</p><ul><li><a href="https://postcutoff.com/e/2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim/">https://postcutoff.com/e/2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】海光深算四号发布：288GB 显存、7.2TB/s 带宽</title>
+      <link>https://news.mydrivers.com/1/1173/1173585.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-16-07</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>海光信息 12 月 15 日在北京举行的 HAIC 2026 上正式发布深算四号（DCU-4G）。它采用多芯粒 Chiplet 架构和金刚石均热材料，延续 FP16、FP8 原生支持，并新增 MXFP4、NVFP4 计算；最高显存容量为 288GB，带宽达 7.2TB/s。产品形态覆盖标准加速卡、风冷模组和液冷模组，海光还展示了 HySwitch 2.0 高速互连交换芯片、HSL 2.0 总线及 C86-4G/H CPU。为什么值得关注：在英伟达对华专业卡供应进一步收紧的背景下，深算四号的显存容量、互连和整机生态将直接影响国产超节点能否承接大模型训练与高并发推理需求。厂商尚未公布价格、具体算力数值和量产交付时间，实际性能仍需第三方实测。（2026 年 12 月 15 日，来源：快科技）</p><p>来源：</p><ul><li><a href="https://news.mydrivers.com/1/1173/1173585.htm">https://news.mydrivers.com/1/1173/1173585.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenAI：企业智能体输出占比达 76%，领先企业差距扩大到 8.1 倍（12 月 15 日）</title>
+      <link>https://openai.com/index/enterprise-ai-in-2027/</link>
+      <guid isPermaLink="false">ai-2026-12-16-06</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>OpenAI 数据显示，到 2026 年 11 月底，ChatGPT Work、Codex 和 Dots 等智能体产品占企业输出 token 的 76%，六个月前为 38%。头部 10% 企业的人均输出量已达典型企业的 8.1 倍，高于 5 月的 4.9 倍；不过这衡量的是用量，不是生产率或收益。（2026 年 12 月 15 日，来源：OpenAI 官方报告）</p><p>来源：</p><ul><li><a href="https://openai.com/index/enterprise-ai-in-2027/">https://openai.com/index/enterprise-ai-in-2027/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方预告｜48小时内补充】华硕 ROG 将在 CES 2027 展示“下一代显卡”</title>
+      <link>http://windowsforum.com/news/asus-rog-teases-next-generation-graphics-cards-at-ces-2027-but-gpu-details-remain-unclear.457040/</link>
+      <guid isPermaLink="false">hardware-2026-12-16-06</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>华硕 ROG 12 月 14 日宣布，将于太平洋时间 2027 年 1 月 5 日 19:00 举行 Explore the ROG Lab 线上发布会，即北京时间 1 月 6 日 11:00。官方预告明确提到“下一代显卡和电源方案”、新款 ROG Zephyrus 笔记本及 ROG Swift 显示器。为什么值得关注：这是目前 CES 2027 前最明确的显卡新品信号之一，但华硕没有透露采用英伟达、AMD 还是英特尔芯片，也未公布型号、显存、价格和上市时间。因此现阶段只能确认华硕会展示新卡，不能据此判断新一代 GPU 架构即将零售上市。（2026 年 12 月 14 日，来源：Windows Forum）</p><p>来源：</p><ul><li><a href="http://windowsforum.com/news/asus-rog-teases-next-generation-graphics-cards-at-ces-2027-but-gpu-details-remain-unclear.457040/">http://windowsforum.com/news/asus-rog-teases-next-generation-graphics-cards-at-ces-2027-but-gpu-details-remain-unclear.457040/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Anthropic 内部智能体工时增长约 500 倍（12 月 15 日）</title>
+      <link>https://cryptobriefing.com/anthropic-ai-agent-work-hours-500-fold/</link>
+      <guid isPermaLink="false">ai-2026-12-16-05</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Anthropic Institute 报告称，自 2025 年末以来，公司内部 AI 智能体的工作时长增长约 500 倍；2026 年 10 月其最常用平台同时运行约 43,000 个智能体，而员工约 5,300 人。Anthropic 同时提醒，消息和代码量“几乎肯定高估”了实际生产率提升。（2026 年 12 月 15 日，来源：报告报道）</p><p>来源：</p><ul><li><a href="https://cryptobriefing.com/anthropic-ai-agent-work-hours-500-fold/">https://cryptobriefing.com/anthropic-ai-agent-work-hours-500-fold/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】飞利浦 Evnia 32 英寸 4K QD-OLED 显示器亮相</title>
+      <link>https://www.thehindubusinessline.com/brandhub/pr-release/philips-evnia-combines-4k-uhd-clarity-and-180hz-performance-in-a-cutting-edge-qd-oled-penta-tandemtm-32-inch-display/article71817145.ece</link>
+      <guid isPermaLink="false">hardware-2026-12-16-05</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>飞利浦 Evnia 12 月 15 日发布 32M4N6801Z：32 英寸、3840×2160、180Hz，采用 QD-OLED Penta Tandem 面板，峰值亮度 450 尼特，通过 VESA DisplayHDR True Black 400；接口包括 DisplayPort 2.1、双 HDMI 2.1，以及带 15W 充电的 USB-C。产品计划在亚太地区上市，价格和具体日期尚未公布。为什么值得关注：新面板主打寿命和抗反射，但 180Hz、True Black 400 的定位低于市面上已有的 32 英寸 4K 240Hz QD-OLED。最终是否有竞争力，关键取决于国内售价和烧屏保修政策。（2026 年 12 月 15 日，来源：飞利浦 Evnia 新闻稿）</p><p>来源：</p><ul><li><a href="https://www.thehindubusinessline.com/brandhub/pr-release/philips-evnia-combines-4k-uhd-clarity-and-180hz-performance-in-a-cutting-edge-qd-oled-penta-tandemtm-32-inch-display/article71817145.ece">https://www.thehindubusinessline.com/brandhub/pr-release/philips-evnia-combines-4k-uhd-clarity-and-180hz-performance-in-a-cutting-edge-qd-oled-penta-tandemtm-32-inch-display/article71817145.ece</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google 与 NVIDIA 同日发布“决策模型”（12 月 15 日）</title>
+      <link>https://alfw.ai/article/gemini-decision-2-79-same-price-open-rival/</link>
+      <guid isPermaLink="false">ai-2026-12-16-04</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Google 的 Gemini Decision 2 不生成长文本，而是对文本、图片、音频、视频和 PDF 直接给出选项概率，延迟 120–170 毫秒，输入价格为每百万 token 0.10 美元、输出免费。NVIDIA 同日开源 8B 参数的 Nemotron 3.5 Decision，面向智能体内部的路由、工具选择和动作校验，可在自有硬件上运行。（2026 年 12 月 15 日，来源：两款模型对比）</p><p>来源：</p><ul><li><a href="https://alfw.ai/article/gemini-decision-2-79-same-price-open-rival/">https://alfw.ai/article/gemini-decision-2-79-same-price-open-rival/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体报道】同德首款迷你主机采用英伟达 RTX Spark N1X，最高 128GB 统一内存</title>
+      <link>https://www.gamersky.com/hardware/202612/2268222.shtml</link>
+      <guid isPermaLink="false">hardware-2026-12-16-04</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>据 12 月 15 日报道，Palit（同德）推出品牌首款 Mini PC，搭载英伟达 RTX Spark N1X：20 核 Grace CPU 与 Blackwell RTX GPU 集成，GPU 含 6144 个 CUDA 核心，CPU 与 GPU 共享最高 128GB LPDDR5X 统一内存，FP4 AI 性能最高约 1 PFLOPS，预装 Windows 11。为什么值得关注：128GB 统一内存让这类迷你主机能本地运行参数规模更大的模型，同时兼顾视频编辑、3D 渲染和游戏；但售价、上市时间及完整接口尚未公布，内存与整机价格将决定其实际吸引力。（2026 年 12 月 15 日，来源：游民星空转引快科技）</p><p>来源：</p><ul><li><a href="https://www.gamersky.com/hardware/202612/2268222.shtml">https://www.gamersky.com/hardware/202612/2268222.shtml</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenAI 游说设立美国联邦 AI 机构（12 月 15 日）</title>
+      <link>https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/</link>
+      <guid isPermaLink="false">ai-2026-12-16-03</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Sam Altman 与 Greg Brockman 前往华盛顿，向国会和特朗普政府提议设立专门的联邦 AI 机构，并配套一个国际机构；拟议权力包括为最强模型设定能力上限、设置安全检查点、检查开发过程，并要求不达标者先解决风险再继续。目前这只是提案，尚无具体法案和时间表。（2026 年 12 月 15 日，来源：Nextgov 报道）</p><p>来源：</p><ul><li><a href="https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/">https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】联想 ThinkCentre X Ultra 在日本开售：Ryzen AI Max+、最高 128GB 统一内存</title>
+      <link>https://www.itmedia.co.jp/pcuser/articles/2612/15/news068.html</link>
+      <guid isPermaLink="false">hardware-2026-12-16-03</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>联想日本 12 月 15 日发布并开售 ThinkCentre X Ultra，机身约 183×183×51mm，采用 AMD Ryzen AI Max+ PRO 495，最高支持 128GB 统一内存，整机 AI 性能最高 132 TOPS，起价 820,600 日元含税。联想还计划通过 Thunderbolt 4 连接多台机器组建集群，但该功能要等后续 AMD AI OS。为什么值得关注：它与同德 RTX Spark 迷你主机形成直接对照：AMD 路线已经给出明确售价和开售状态，英伟达路线则更强调 CUDA 生态。两者都说明，大容量统一内存正在取代传统独显显存，成为本地 AI PC 的核心规格。（2026 年 12 月 15 日，来源：ITmedia）</p><p>来源：</p><ul><li><a href="https://www.itmedia.co.jp/pcuser/articles/2612/15/news068.html">https://www.itmedia.co.jp/pcuser/articles/2612/15/news068.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google 把 Mac 版 Gemini 电脑操作开放给免费用户（12 月 15 日）</title>
+      <link>https://9to5google.com/2026/12/15/gemini-mac-messages-mail/</link>
+      <guid isPermaLink="false">ai-2026-12-16-02</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Gemini for Mac 的 Computer Use 不再需要付费订阅，先向美国、印度、日本和韩国的成年个人账号免费开放；它在后台虚拟窗口里点击、输入和填表，不占用用户自己的屏幕和鼠标。这是昨天 OpenAI Skydive 发布后，桌面智能体竞争的直接跟进。（2026 年 12 月 15 日，来源：9to5Google 报道）</p><p>来源：</p><ul><li><a href="https://9to5google.com/2026/12/15/gemini-mac-messages-mail/">https://9to5google.com/2026/12/15/gemini-mac-messages-mail/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】联想 AI 主机 P7 今日首发，采用双芯异构设计</title>
+      <link>https://m.itbear.com.cn/html/2026-12/1628336.html</link>
+      <guid isPermaLink="false">hardware-2026-12-16-02</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>联想 12 月 15 日宣布，AI 主机 P7 将于 12 月 16 日在联想官网首发。报道称其组合了此芯 P1 SoC 与后摩漫界 M50 dNPU：P1 提供 12 核 CPU 和 45 TOPS NPU，M50 的 INT8 算力为 160 TOPS，并配备独立内存；整机宣称可本地运行 100B 规模模型。为什么值得关注：这是国产 SoC 与独立 AI 加速芯片组合进入消费级迷你主机的又一案例。需要留意正式售价、内存容量、模型量化精度和实际生成速度，避免只看 TOPS 与“100B”宣传口径。（2026 年 12 月 15 日宣布，12 月 16 日首发，来源：ITBear）</p><p>来源：</p><ul><li><a href="https://m.itbear.com.cn/html/2026-12/1628336.html">https://m.itbear.com.cn/html/2026-12/1628336.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google DeepMind 发布音乐模型 Lyria 4（12 月 15 日）</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
+      <guid isPermaLink="false">ai-2026-12-16-01</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Lyria 4 会先规划带时间戳的歌曲结构，再生成音频；可围绕用户自己的录音创作，并单独修改某个段落或乐器，而不必整首重做。它已在 Google Flow Music、Gemini API 和 AI Studio 推出，Gemini 应用内先向部分 Google AI Ultra 订阅用户预览。（2026 年 12 月 15 日，来源：Google 官方发布）</p><p>来源：</p><ul><li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】DAIV 推出 1.68kg 16 英寸独显创意本</title>
+      <link>https://www.ithome.com/1/042/104.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-16-01</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>日本厂商 mouse 旗下 DAIV 推出 Z6-I9G70SR-B：厚度约 19mm、重量约 1.68kg，搭载 Intel Core Ultra 9 285H 与 GeForce RTX 5070 Laptop GPU（8GB GDDR7），屏幕为 16 英寸 2560×1600、240Hz、500 尼特、100% DCI-P3，并提供 Wi-Fi 7、Thunderbolt 4、SD 读卡器和 75Wh 电池。16GB+500GB 版含税 47.98 万日元，32GB+1TB 版 56.98 万日元。为什么值得关注：它把高刷新率独显平台压进 1.68kg 机身，适合移动创作；但 8GB 显存和较高售价仍是明显限制，持续性能与散热噪声也需要实测验证。（2026 年 12 月 15 日报道，来源：IT之家）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/042/104.htm">https://www.ithome.com/1/042/104.htm</a></li></ul>]]></description>
+    </item>
     <item>
       <title>DeepSeek 更新 V4.1-Flash-1214（12 月 14 日）</title>
       <link>https://api-docs.deepseek.com/updates/</link>
@@ -2286,126 +2406,6 @@
       <pubDate>Fri, 13 Nov 2026 08:30:00 +0800</pubDate>
       <category>电脑硬件新闻</category>
       <description><![CDATA[<p>内存厂拟再涨价，企业先动、消费暂缓：TrendForce 11 月 12 日称，多家内存厂商已口头通知经销商上调企业级内存价格，正式涨价通知尚未发出，渠道价已先涨；企业级 SSD Q4 合约价预计涨 15–20%，韩国厂商计划 2027 年将 PC DRAM 产量削减 20% 以上。来源：TrendForce / 蓝鲸新闻。</p>]]></description>
-    </item>
-    <item>
-      <title>TrendForce 11 月 11 日</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-13-02</guid>
-      <pubDate>Fri, 13 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>TrendForce 11 月 11 日：PC DRAM Q4 预计涨 13–18%，但 PC 需求在走弱：笔记本 Q3 出货环比降 15.8%，OEM 内存库存从 6–9 周升至 7–10 周，部分厂商正在调整 Q4 与 2027 年 Q1 采购计划；消费级 SSD 合约价 Q4 预计涨幅不到 5%，明显低于上一季度。来源：TrendForce。</p>]]></description>
-    </item>
-    <item>
-      <title>黄仁勋辞任英伟达 CEO</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-13-01</guid>
-      <pubDate>Fri, 13 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>黄仁勋辞任英伟达 CEO：英伟达 11 月 12 日公告，董事会 11 月 11 日接受黄仁勋辞去总裁、CEO 及董事职务，即刻生效，结束 33 年掌舵；CFO Colette Kress 任临时 CEO，董事会启动继任者遴选，并任命 Harvey C. Jones 为公司首任董事长。SEC 8-K 文件未说明辞职原因，Q3 财报仍定于 11 月 17 日发布。来源：英伟达 SEC 8-K / The Register。</p>]]></description>
-    </item>
-    <item>
-      <title>MiniMax H3-Image 与 ElevenLabs Scribe v3 上线（11 月 10 日）</title>
-      <link>https://thehype.news/calendar/releases/</link>
-      <guid isPermaLink="false">ai-2026-11-12-11</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>本周模型日历上最新发布的两款模型，分别覆盖图像生成与语音转写。来源：The Hype（）</p><p>来源：</p><ul><li><a href="https://thehype.news/calendar/releases/">https://thehype.news/calendar/releases/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>DeepMind 发布 AlphaGenome 2（11 月 12 日）</title>
-      <link>https://global1.news/google-deepmind-releases-alphagenome-2-for-cell-type-specific-variant-effects</link>
-      <guid isPermaLink="false">ai-2026-11-12-10</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>可读入 1Mb DNA 序列、预测细胞类型特异的基因变异效应，新增 CpG 甲基化预测；目前仅通过 API 开放，模型权重后续以非商业许可发布。来源：Global1 News（）</p><p>来源：</p><ul><li><a href="https://global1.news/google-deepmind-releases-alphagenome-2-for-cell-type-specific-variant-effects">https://global1.news/google-deepmind-releases-alphagenome-2-for-cell-type-specific-variant-effects</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>AI 训练数据公司 Mercor 完成 7.5 亿美元 D 轮，估值 200 亿美元（11 月 11 日）</title>
-      <link>https://techstartups.com/2026/11/11/startup-funding-news-today-november-11-2026-alta-mercor-path-robotics-clara-reflect-orbital-more/</link>
-      <guid isPermaLink="false">ai-2026-11-12-09</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>估值较一年前翻倍，是当日最大一笔 AI 相关融资；同日 AI 相关初创融资总额超 16 亿美元。来源：TechStartups（）</p><p>来源：</p><ul><li><a href="https://techstartups.com/2026/11/11/startup-funding-news-today-november-11-2026-alta-mercor-path-robotics-clara-reflect-orbital-more/">https://techstartups.com/2026/11/11/startup-funding-news-today-november-11-2026-alta-mercor-path-robotics-clara-reflect-orbital-more/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>英国 AI 芯片初创 Fractile 完成 7.2 亿美元 C 轮，估值 70 亿美元（11 月 11 日）</title>
-      <link>https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/</link>
-      <guid isPermaLink="false">ai-2026-11-12-08</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>由 Thrive、Founders Fund 等领投，英国主权 AI 基金参投；公司专注 AI 推理芯片，首款商用芯片计划明年推出。来源：路透社、TechCrunch（）</p><p>来源：</p><ul><li><a href="https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/">https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>内存现货 11 月 11 日更新</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-12-08</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>内存现货 11 月 11 日更新：MemoryIndex 显示 DDR5 16Gb 芯片现货 60.99 美元，30 天涨 5.79%、同比涨 484%；5 个追踪品种篮子平均 30 天涨 13.12%、同比涨 349.8%。来源：MemoryIndex。</p>]]></description>
-    </item>
-    <item>
-      <title>纽约 RAISE 法案注册通道开启（11 月 10 日）</title>
-      <link>https://opentools.ai/news/new-york-raise-act-ai-safety-law-openai-anthropic-2027</link>
-      <guid isPermaLink="false">ai-2026-11-12-07</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>年收入超 5 亿美元的前沿 AI 开发者（包括 OpenAI、Anthropic）须在 2027 年 1 月 1 日前完成注册、公开安全框架并在 72 小时内上报重大安全事件，首违最高罚 100 万美元、再犯 300 万美元。来源：TechCrunch 经 OpenTools（）</p><p>来源：</p><ul><li><a href="https://opentools.ai/news/new-york-raise-act-ai-safety-law-openai-anthropic-2027">https://opentools.ai/news/new-york-raise-act-ai-safety-law-openai-anthropic-2027</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>AMD EPYC Embedded 9006 同步推出</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-12-07</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>AMD EPYC Embedded 9006 同步推出：AMD 在 11 月 10 日的 EPYC 9006 发布中同步推出嵌入式版本，最高 256 核，用于芯片测试设备、存储阵列与网络防火墙，本月晚些时候向客户出货。来源：MLQ / AMD。</p>]]></description>
-    </item>
-    <item>
-      <title>英伟达对华芯片风波升级（11 月 11 日）</title>
-      <link>https://www.reuters.com/world/china/how-nvidia-ceo-jensen-huang-got-entangled-china-chip-spy-scandal-2026-11-11/</link>
-      <guid isPermaLink="false">ai-2026-11-12-06</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>路透披露，与解放军关联的西北工业大学 10 月购入两颗 H200 芯片；三名共和党众议院委员会主席要求黄仁勋 11 月 18 日接受闭门简报，董事会已聘外部律师展开独立调查，英伟达市值两日内蒸发约 4300 亿美元。来源：路透社（）</p><p>来源：</p><ul><li><a href="https://www.reuters.com/world/china/how-nvidia-ceo-jensen-huang-got-entangled-china-chip-spy-scandal-2026-11-11/">https://www.reuters.com/world/china/how-nvidia-ceo-jensen-huang-got-entangled-china-chip-spy-scandal-2026-11-11/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>AMD 与 Intel 发布 ACE v2 与 AVX10.3 规范</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-12-06</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>AMD 与 Intel 发布 ACE v2 与 AVX10.3 规范：x86 生态咨询组 11 月 10 日发布 ACE v2 与 AVX10.3，加入 4-bit 数据格式与新的 FP8/BF16 转换，GCC 补丁同日上邮件列表；目前没有在售芯片支持 ACE v1，首批支持 ACE v2 的 CPU 预计在 2028–2029 年。来源：HW Busters / Phoronix。</p>]]></description>
-    </item>
-    <item>
-      <title>英伟达与 ElevenLabs 扩大语音智能体合作（11 月 11 日）</title>
-      <link>https://theagenttimes.com/articles/nvidia-and-elevenlabs-expand-voice-agents-with-nemotron-and--dd7a0bba</link>
-      <guid isPermaLink="false">ai-2026-11-12-05</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>Nemotron 3.5 Super VL 进入 ElevenAgents 平台，ElevenLabs 新增 15MW 基于 Blackwell Ultra 与 Vera Rubin 的算力；首个落地是波兰国家电子健康平台的语音预约助手。来源：ElevenLabs、The Agent Times（）</p><p>来源：</p><ul><li><a href="https://theagenttimes.com/articles/nvidia-and-elevenlabs-expand-voice-agents-with-nemotron-and--dd7a0bba">https://theagenttimes.com/articles/nvidia-and-elevenlabs-expand-voice-agents-with-nemotron-and--dd7a0bba</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>传 Intel Nova Lake-S 超过 90°C 限频 5.1GHz（未证实）</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-12-05</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>传 Intel Nova Lake-S 超过 90°C 限频 5.1GHz（未证实）：爆料人 Jaykihn 11 月 4 日称，Nova Lake-S 桌面 CPU 超过 90°C 时将全系限制最高频率为 5.1GHz，与 100°C 的 TJMax 热节流分开，且阈值不可上调；Intel 未证实，正式频率尚未公布。来源：Jaykihn / Wccftech。</p>]]></description>
-    </item>
-    <item>
-      <title>Anthropic Claude Fable 5.2 / Mythos 5.2（11 月 9 日）</title>
-      <link>https://www.unite.ai/anthropics-fable-5-2-pairs-1m-token-context-with-faster-output/</link>
-      <guid isPermaLink="false">ai-2026-11-12-04</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>两者是同一底层模型，Fable 全面开放、Mythos 仅限通过审核的网络安全与生命科学机构；价格下调 20% 至 $8/$40 每百万 token，输出提速约 30%，上下文 100 万 token。来源：Anthropic、Unite.AI（）</p><p>来源：</p><ul><li><a href="https://www.unite.ai/anthropics-fable-5-2-pairs-1m-token-context-with-faster-output/">https://www.unite.ai/anthropics-fable-5-2-pairs-1m-token-context-with-faster-output/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>中国 RTX 50 系列 11 月出厂价再涨</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-12-04</guid>
-      <pubDate>Thu, 12 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>中国 RTX 50 系列 11 月出厂价再涨：七彩虹 11 月出厂价显示，RTX 5080 涨 2,500–2,800 元人民币，RTX 5090 D V2 涨 2,200–3,300 元人民币（约 494 美元）；这是给经销商的渠道供货价，不是零售价，英伟达未宣布调整官方建议价。来源：Board Channels / VideoCardz，11 月 3–4 日。</p>]]></description>
     </item>
   </channel>
 </rss>

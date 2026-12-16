@@ -5,8 +5,64 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:54:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:32:58 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI 宣称证明 Beal 猜想，尚待评审（12 月 15 日公开，手稿日期为 12 月 14 日）</title>
+      <link>https://postcutoff.com/e/2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim/</link>
+      <guid isPermaLink="false">ai-2026-12-16-07</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>OpenAI 向公开数学仓库新增四篇手稿，头条论文声称证明了悬赏 100 万美元的 Beal 猜想，并附带用不同路线证明 Beal 猜想与费马大定理的 Lean 形式化。目前没有外部数学家评审记录，百万奖金也要求同行评审，因此这仍是“宣称”，不是已确认的成果。（2026 年 12 月 15 日，来源：宣称与核查状态整理）</p><p>来源：</p><ul><li><a href="https://postcutoff.com/e/2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim/">https://postcutoff.com/e/2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenAI：企业智能体输出占比达 76%，领先企业差距扩大到 8.1 倍（12 月 15 日）</title>
+      <link>https://openai.com/index/enterprise-ai-in-2027/</link>
+      <guid isPermaLink="false">ai-2026-12-16-06</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>OpenAI 数据显示，到 2026 年 11 月底，ChatGPT Work、Codex 和 Dots 等智能体产品占企业输出 token 的 76%，六个月前为 38%。头部 10% 企业的人均输出量已达典型企业的 8.1 倍，高于 5 月的 4.9 倍；不过这衡量的是用量，不是生产率或收益。（2026 年 12 月 15 日，来源：OpenAI 官方报告）</p><p>来源：</p><ul><li><a href="https://openai.com/index/enterprise-ai-in-2027/">https://openai.com/index/enterprise-ai-in-2027/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Anthropic 内部智能体工时增长约 500 倍（12 月 15 日）</title>
+      <link>https://cryptobriefing.com/anthropic-ai-agent-work-hours-500-fold/</link>
+      <guid isPermaLink="false">ai-2026-12-16-05</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Anthropic Institute 报告称，自 2025 年末以来，公司内部 AI 智能体的工作时长增长约 500 倍；2026 年 10 月其最常用平台同时运行约 43,000 个智能体，而员工约 5,300 人。Anthropic 同时提醒，消息和代码量“几乎肯定高估”了实际生产率提升。（2026 年 12 月 15 日，来源：报告报道）</p><p>来源：</p><ul><li><a href="https://cryptobriefing.com/anthropic-ai-agent-work-hours-500-fold/">https://cryptobriefing.com/anthropic-ai-agent-work-hours-500-fold/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google 与 NVIDIA 同日发布“决策模型”（12 月 15 日）</title>
+      <link>https://alfw.ai/article/gemini-decision-2-79-same-price-open-rival/</link>
+      <guid isPermaLink="false">ai-2026-12-16-04</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Google 的 Gemini Decision 2 不生成长文本，而是对文本、图片、音频、视频和 PDF 直接给出选项概率，延迟 120–170 毫秒，输入价格为每百万 token 0.10 美元、输出免费。NVIDIA 同日开源 8B 参数的 Nemotron 3.5 Decision，面向智能体内部的路由、工具选择和动作校验，可在自有硬件上运行。（2026 年 12 月 15 日，来源：两款模型对比）</p><p>来源：</p><ul><li><a href="https://alfw.ai/article/gemini-decision-2-79-same-price-open-rival/">https://alfw.ai/article/gemini-decision-2-79-same-price-open-rival/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenAI 游说设立美国联邦 AI 机构（12 月 15 日）</title>
+      <link>https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/</link>
+      <guid isPermaLink="false">ai-2026-12-16-03</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Sam Altman 与 Greg Brockman 前往华盛顿，向国会和特朗普政府提议设立专门的联邦 AI 机构，并配套一个国际机构；拟议权力包括为最强模型设定能力上限、设置安全检查点、检查开发过程，并要求不达标者先解决风险再继续。目前这只是提案，尚无具体法案和时间表。（2026 年 12 月 15 日，来源：Nextgov 报道）</p><p>来源：</p><ul><li><a href="https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/">https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google 把 Mac 版 Gemini 电脑操作开放给免费用户（12 月 15 日）</title>
+      <link>https://9to5google.com/2026/12/15/gemini-mac-messages-mail/</link>
+      <guid isPermaLink="false">ai-2026-12-16-02</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Gemini for Mac 的 Computer Use 不再需要付费订阅，先向美国、印度、日本和韩国的成年个人账号免费开放；它在后台虚拟窗口里点击、输入和填表，不占用用户自己的屏幕和鼠标。这是昨天 OpenAI Skydive 发布后，桌面智能体竞争的直接跟进。（2026 年 12 月 15 日，来源：9to5Google 报道）</p><p>来源：</p><ul><li><a href="https://9to5google.com/2026/12/15/gemini-mac-messages-mail/">https://9to5google.com/2026/12/15/gemini-mac-messages-mail/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google DeepMind 发布音乐模型 Lyria 4（12 月 15 日）</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
+      <guid isPermaLink="false">ai-2026-12-16-01</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Lyria 4 会先规划带时间戳的歌曲结构，再生成音频；可围绕用户自己的录音创作，并单独修改某个段落或乐器，而不必整首重做。它已在 Google Flow Music、Gemini API 和 AI Studio 推出，Gemini 应用内先向部分 Google AI Ultra 订阅用户预览。（2026 年 12 月 15 日，来源：Google 官方发布）</p><p>来源：</p><ul><li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</a></li></ul>]]></description>
+    </item>
     <item>
       <title>DeepSeek 更新 V4.1-Flash-1214（12 月 14 日）</title>
       <link>https://api-docs.deepseek.com/updates/</link>
