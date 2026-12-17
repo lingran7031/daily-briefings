@@ -5,8 +5,64 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:32:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:30:36 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Perplexity 开源 Hydra 1 Flash：321B MoE 研究模型（12 月 16 日）</title>
+      <link>https://huggingface.co/perplexity-ai/hydra-1-flash</link>
+      <guid isPermaLink="false">ai-2026-12-17-07</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>基于智谱 GLM-5.3-Flash 后训练的 321B 参数 MoE 模型，每层 288 个专家、每 token 激活 8 个，用大规模异步强化学习训练单/多智能体网页研究；权重为合并后的 FP8-GPTQ 格式，MIT 许可证。配套的 Rust harness 与 CLI 以 Apache-2.0 开源，权重可用 vLLM/SGLang 自行部署；API 价格为输入 0.15 美元、输出 0.50 美元/百万 token，上下文约 1M。注意其 benchmark 多为 Perplexity 自测口径。（2026 年 12 月 16 日，来源：Hugging Face 模型卡）</p><p>来源：</p><ul><li><a href="https://huggingface.co/perplexity-ai/hydra-1-flash">https://huggingface.co/perplexity-ai/hydra-1-flash</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>llama.cpp v1.2.0：MoE 缓存重做 + 服务模式（12 月 16 日）</title>
+      <link>https://fosswire.org/news/llamacpp-v120-adds-nemotron-35-decision-8b-cohere-transcribe</link>
+      <guid isPermaLink="false">ai-2026-12-17-06</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>新版把 MoE 专家查找与填充搬进计算图，加入流水线 direct I/O 和 prefill scratch 复用，让大于内存的 MoE 模型从磁盘流式读取专家更可用；同时新增 clef-2、Cohere Transcribe 2.0、Nemotron 3.5 Decision 8B 等架构支持。llama-server 新增 `--service-sock` 服务模式和 `llama service` 命令，ggml 更新到 v1.3.0；`--ui-agent` 已弃用。MIT 许可证。（2026 年 12 月 16 日，来源：发布整理）</p><p>来源：</p><ul><li><a href="https://fosswire.org/news/llamacpp-v120-adds-nemotron-35-decision-8b-cohere-transcribe">https://fosswire.org/news/llamacpp-v120-adds-nemotron-35-decision-8b-cohere-transcribe</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>NVIDIA Kumo-Labs TLP：把表格当作一种模态（12 月 15 日）</title>
+      <link>https://news.yushang.ai/en/2026/12/nvidia-combines-tabular-learning-and-nemotron-in-kumo-0a1684</link>
+      <guid isPermaLink="false">ai-2026-12-17-05</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>TLP 用 Kumo Tabular 表格基础模型编码器 + Nemotron 3 Nano，通过投影层把表格表示映射进 LLM 的 token 空间，专做最多 10 类的分类；仅用合成数据训练（100 万+ 样本、10,000 步），权重在 Hugging Face、代码在 GitHub，OpenMDW-1.1 许可证可商用。NVIDIA 自测称低上下文时 AUROC 最高比表格模型高 22%、比纯 LLM 高 12%，属厂商口径。（2026 年 12 月 15 日，来源：发布整理）</p><p>来源：</p><ul><li><a href="https://news.yushang.ai/en/2026/12/nvidia-combines-tabular-learning-and-nemotron-in-kumo-0a1684">https://news.yushang.ai/en/2026/12/nvidia-combines-tabular-learning-and-nemotron-in-kumo-0a1684</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>阿里巴巴开源 OpenGuardrail：智能体的“证据门”（12 月 16 日）</title>
+      <link>https://ai123.com/newshub/20916</link>
+      <guid isPermaLink="false">ai-2026-12-17-04</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Apache-2.0 的自托管服务，在危险动作触达真实系统前做 ALLOW/DENY 裁决，面向破坏性 MCP 工具调用、数据库变更和生产发布；它不做 prompt/输出过滤。Go 实现，带 CLI 和控制台，支持 Linux/macOS（amd64/arm64），数据存 SQLite 或 PostgreSQL；目前是 v0.1.0-alpha.1 预览版，尚无延迟/准确率 benchmark。（2026 年 12 月 16 日，来源：发布报道）</p><p>来源：</p><ul><li><a href="https://ai123.com/newshub/20916">https://ai123.com/newshub/20916</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Gradium 开源 Phonon 小模型：最小 11.5MB 的端侧 TTS（12 月 15 日发布）</title>
+      <link>https://glonce.com/gradium-open-sources-three-smaller-phonon-tts-models/</link>
+      <guid isPermaLink="false">ai-2026-12-17-03</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>三款英文 TTS 模型 4.5M/6.8M/13M 参数，q8 量化体积分别为 11.5MB、14.6MB、22.1MB，可离线跑在手机和浏览器里；4.5M 内置 9 个声音，6.8M/13M 支持自定义/克隆声音。权重在 Hugging Face，但许可证是 CC BY-NC 4.0，仅限研究与非商业用途，商用需另行安排。（2026 年 12 月 15 日发布，来源：发布整理）</p><p>来源：</p><ul><li><a href="https://glonce.com/gradium-open-sources-three-smaller-phonon-tts-models/">https://glonce.com/gradium-open-sources-three-smaller-phonon-tts-models/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>字节跳动发布 Seedance 2.6，但还用不上（12 月 16 日）</title>
+      <link>https://modelbrief.app/seedance-2-6/articles/launch-overview/</link>
+      <guid isPermaLink="false">ai-2026-12-17-02</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>火山引擎 FORCE 大会上同日发布旗舰版与 Flash 版：4–30 秒、24fps，旗舰最高原生 4K，参考素材上限 50 项（30 图 + 10 视频 + 10 音频）。但 API 与在线试用都还没开放，官方未公布价格，SOTA 之类说法暂无独立评测验证。（2026 年 12 月 16 日，来源：发布整理）</p><p>来源：</p><ul><li><a href="https://modelbrief.app/seedance-2-6/articles/launch-overview/">https://modelbrief.app/seedance-2-6/articles/launch-overview/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google 发布 Gemini Titanium：只给审查过的安全团队（12 月 16 日）</title>
+      <link>https://9to5google.com/2026/12/16/gemini-titanium/</link>
+      <guid isPermaLink="false">ai-2026-12-17-01</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>专为网络安全工作的前沿模型，覆盖漏洞发现、利用验证、渗透测试、补丁、逆向等七个领域；Google 自测 SEC-bench Pro 92.2%、ExploitBench PLUS 63.5%、CWE-Bench v2 76.9%。仅通过 Fairwind Beacon 向关键基础设施运营商、盟友政府和授权红队开放，价格为输入 6 美元、输出 30 美元/百万 token，暂无主流 Gemini 发布计划。（2026 年 12 月 16 日，来源：9to5Google 报道）</p><p>来源：</p><ul><li><a href="https://9to5google.com/2026/12/16/gemini-titanium/">https://9to5google.com/2026/12/16/gemini-titanium/</a></li></ul>]]></description>
+    </item>
     <item>
       <title>OpenAI 宣称证明 Beal 猜想，尚待评审（12 月 15 日公开，手稿日期为 12 月 14 日）</title>
       <link>https://postcutoff.com/e/2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim/</link>

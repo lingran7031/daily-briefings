@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:32:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:30:36 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>【官方预告】七彩虹 COLORFIRE Mini Pro 今日发布，最高 192GB 统一内存</title>
+      <link>https://www.notebookcheck.net/High-end-mini-PC-with-up-to-192-GB-RAM-and-16-core-AMD-Gorgon-Halo-processor-gets-launch-date.1479387.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-17-08</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>七彩虹将于 12 月 17 日 14:00 在北京与 AMD、京东举行 COLORFIRE Mini Pro 发布活动。该机搭载 AMD Ryzen AI Max+ PRO 495，具备 16 核 32 线程、最高 5.2GHz 加速频率、Radeon 8065S 核显和最高 55 TOPS NPU；最高支持 192GB LPDDR5X-8533 统一内存，其中最多 160GB 可分配给核显。价格、正式开售时间和海外上市计划尚未公布。为什么值得关注：192GB 统一内存让迷你主机能够本地运行更大规模的模型，也能承担视频剪辑、3D 渲染等需要大显存的工作。真正的决定因素仍是售价、持续功耗释放和散热表现。（2026 年 12 月 16 日报道，12 月 17 日发布，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/High-end-mini-PC-with-up-to-192-GB-RAM-and-16-core-AMD-Gorgon-Halo-processor-gets-launch-date.1479387.0.html">https://www.notebookcheck.net/High-end-mini-PC-with-up-to-192-GB-RAM-and-16-core-AMD-Gorgon-Halo-processor-gets-launch-date.1479387.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】影驰将在中国大陆销售同德 RTX Spark 迷你主机</title>
+      <link>https://www.ithome.com/1/042/672.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-17-07</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>影驰 12 月 16 日宣布，将在中国大陆销售母公司同德推出的 RTX Spark 迷你主机，并展示了此前未公布的黑色版本，确认支持 140W TDP 性能释放。该机搭载 NVIDIA N1X 超级芯片，FP4 稀疏 AI 算力最高 1 PFLOPS，系统共享内存最高 128GB；国内售价和准确开售时间尚未公布。为什么值得关注：与 AMD 路线相比，RTX Spark 的主要优势是 CUDA 生态和英伟达软件工具链。128GB 统一内存、140W 释放和最终售价，将决定它与 192GB AMD 迷你主机之间的竞争力。（2026 年 12 月 16 日，来源：IT之家）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/042/672.htm">https://www.ithome.com/1/042/672.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商公告／媒体报道】美光多款企业级 SSD 通电 65,535 小时后可能严重掉速</title>
+      <link>https://hwbusters.com/news/micron-5x00-sata-ssds-slow-to-a-crawl-at-65535-power-on-hours-and-the-5300-fix-isnt-out-yet/</link>
+      <guid isPermaLink="false">hardware-2026-12-17-06</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>美光 5100、5200、5300、5400 系列 SATA SSD 被曝存在固件问题：内部 16 位工作日志计数器在通电时间达到 65,535 小时、约 7.5 年连续运行后达到上限，固件随后持续写入调试信息并占用控制器资源。思科称性能可能下降 50% 至 90% 以上，部分用户报告吞吐量降至约 1MB/s。重启只能暂时恢复，约一小时后问题可能再次出现。为什么值得关注：这不是普通消费级 SSD，而是大量仍在服务器中服役的企业级 SATA 盘。管理员应检查 SMART 通电时间，并通过服务器厂商渠道升级到对应修复固件；不同 OEM 的固件编号并不相同，不能混刷。（2026 年 12 月 16 日报道，来源：Hardware Busters）</p><p>来源：</p><ul><li><a href="https://hwbusters.com/news/micron-5x00-sata-ssds-slow-to-a-crawl-at-65535-power-on-hours-and-the-5300-fix-isnt-out-yet/">https://hwbusters.com/news/micron-5x00-sata-ssds-slow-to-a-crawl-at-65535-power-on-hours-and-the-5300-fix-isnt-out-yet/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方数据】Backblaze 新增硬盘 96% 为 20TB 以上</title>
+      <link>https://www.businesswire.com/news/home/20261215041321/en/Backblaze-Q3-Drive-Stats-96-of-New-Drives-Are-20TB-Moving-the-Storage-Challenge-From-Hardware-to-Software</link>
+      <guid isPermaLink="false">hardware-2026-12-17-05</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Backblaze 12 月 15 日发布 2026 年第三季度硬盘统计：本季度共部署 17,320 块硬盘，其中 16,607 块、即 96% 为 20TB 或更大容量。其数据中心共追踪 369,682 块数据盘，季度年化故障率为 1.30%；20TB 以上硬盘已占全部硬盘数量的 30.84%，占约 6.1EB 总容量的 41.41%。为什么值得关注：这说明云存储厂商正在优先采购单盘容量最大的型号，以提高机柜密度。与此同时，连续两个季度没有新硬盘型号进入其机队，也反映出大容量硬盘供货和型号选择仍然受限。（2026 年 12 月 15 日，来源：Backblaze 官方公告）</p><p>来源：</p><ul><li><a href="https://www.businesswire.com/news/home/20261215041321/en/Backblaze-Q3-Drive-Stats-96-of-New-Drives-Are-20TB-Moving-the-Storage-Challenge-From-Hardware-to-Software">https://www.businesswire.com/news/home/20261215041321/en/Backblaze-Q3-Drive-Stats-96-of-New-Drives-Are-20TB-Moving-the-Storage-Challenge-From-Hardware-to-Software</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【供应链消息】SK海力士据报考虑在日本建设封装测试厂</title>
+      <link>https://www.koreajoongangdaily.com/business/korean-chipmakers-turn-to-japan-as-advanced-packaging-becomes-next-competitive-advantage/13026386</link>
+      <guid isPermaLink="false">hardware-2026-12-17-04</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>《日经新闻》报道称，SK海力士正与韩国和日本政府讨论在日本宫城县建设半导体后端工厂，负责晶圆切割、封装和测试，投资可能达到数千亿日元；公司还考虑在东京附近设立研发中心。SK海力士回应称，正在研究包括新增生产基地在内的多种方案，但尚未最终决定。为什么值得关注：先进封装和 HBM 产能已成为内存厂商竞争的关键。如果项目落地，将是韩国芯片厂商首次在日本建设生产基地；但目前仍处于讨论阶段，建设时间和生产的具体内存类型均未确定。（2026 年 12 月 16 日报道，来源：Korea JoongAng Daily）</p><p>来源：</p><ul><li><a href="https://www.koreajoongangdaily.com/business/korean-chipmakers-turn-to-japan-as-advanced-packaging-becomes-next-competitive-advantage/13026386">https://www.koreajoongangdaily.com/business/korean-chipmakers-turn-to-japan-as-advanced-packaging-becomes-next-competitive-advantage/13026386</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【供应链消息｜后续进展】英伟达对华合规芯片暂停交付，256卡机架方案被取消</title>
+      <link>https://srnnews.com/exclusive-nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/</link>
+      <guid isPermaLink="false">hardware-2026-12-17-03</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>路透社 12 月 15 日援引知情人士称，英伟达已暂停向中国交付四款符合美国出口规定的 AI 芯片，已知包括 L20、RTX Pro 5000 和 RTX Pro 6000D，并取消原定 12 月小批量交付的 RTX Pro 5500。后续报道称，英伟达原计划销售由 256 张 RTX Pro 5500 组成的机架级系统，但因整体算力可能超过美国出口限制，该方案已被取消；单卡在 2027 年是否仍会交付尚不明确。英伟达尚未公开确认暂停原因和持续时间。为什么值得关注：这会进一步收紧国内企业合法采购英伟达专业加速卡的渠道，并可能推高现有库存和国产加速卡需求。报道未提及 GeForce 消费级游戏显卡，不能直接推断游戏卡供应也会受到同样影响。（2026 年 12 月 15 日首次报道，12 月 16 日有后续细节，来源：Reuters 报道转载）</p><p>来源：</p><ul><li><a href="https://srnnews.com/exclusive-nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/">https://srnnews.com/exclusive-nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【爆料】Intel Nova Lake 疑似芯片照片流出，大缓存版本受关注</title>
+      <link>https://wccftech.com/intel-nova-lake-desktop-cpu-die-shot-next-gen-28-core-chip-with-bfc-cache/</link>
+      <guid isPermaLink="false">hardware-2026-12-17-02</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>爆料者 Jaykihn 分享了疑似 Nova Lake 8P+16E 大缓存版本的芯片照片。报道根据低分辨率图片推测，单个计算模块包含 144MB BFC/bLLC 缓存；双计算模块版本理论上可达到 16 个性能核、32 个能效核和 288MB 缓存。相关工艺分配仍存在争议：爆料称高端计算模块采用台积电 N2P，而英特尔此前公开表示 Nova Lake 计算模块使用自家 18A-P。为什么值得关注：大缓存是英特尔回应 AMD X3D 的关键设计，但照片经过放大处理，核心布局、缓存容量和工艺分配都未经英特尔确认。工程样机跑分同样不能代表零售版性能，应等待 CES 2027 的官方信息。（2026 年 12 月 16 日报道，来源：Wccftech）</p><p>来源：</p><ul><li><a href="https://wccftech.com/intel-nova-lake-desktop-cpu-die-shot-next-gen-28-core-chip-with-bfc-cache/">https://wccftech.com/intel-nova-lake-desktop-cpu-die-shot-next-gen-28-core-chip-with-bfc-cache/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体实测】优派 VX2726：160美元的27英寸240Hz显示器</title>
+      <link>https://chipdispatch.com/articles/viewsonic-vx2726-delivers-240-hz-gaming-for-160-review-finds</link>
+      <guid isPermaLink="false">hardware-2026-12-17-01</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Tom’s Hardware 评测的优派 VX2726 售价约 160 美元，采用 27 英寸 1920×1080 IPS 面板，支持 240Hz 刷新率和 Adaptive-Sync。实测对比度约 1200:1，亮度峰值约 280 尼特，sRGB 色彩较准确，动态模糊控制和输入延迟表现突出；短板是 27 英寸 1080p 像素密度较低、只覆盖约 76% DCI-P3 色彩容积、HDR 效果有限，支架也只能俯仰调节。为什么值得关注：它把 240Hz IPS 电竞屏的价格压到入门级，适合主要玩竞技游戏、显卡又能稳定输出高帧率的用户；如果更重视文字清晰度、色彩范围或 HDR，2K 高刷屏仍更合适。（2026 年 12 月 16 日评测报道，来源：评测摘要）</p><p>来源：</p><ul><li><a href="https://chipdispatch.com/articles/viewsonic-vx2726-delivers-240-hz-gaming-for-160-review-finds">https://chipdispatch.com/articles/viewsonic-vx2726-delivers-240-hz-gaming-for-160-review-finds</a></li></ul>]]></description>
+    </item>
     <item>
       <title>【供应链消息】英伟达据报暂停四款合规 AI 芯片对华交付</title>
       <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
