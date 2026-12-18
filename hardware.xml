@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:30:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:34:11 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Radeon RX 9000 系列或在2027年1月再次涨价</title>
+      <link>https://thinkcomputers.org/radeon-rx-9000-prices-could-climb-again-in-january-2027/</link>
+      <guid isPermaLink="false">hardware-2026-12-18-08</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Board Channels 的消息经多家媒体转述称，AMD 已通知板卡伙伴，计划从2027年1月起上调 GPU 与 GDDR6 显存套件的供货价格；原计划据称在12月执行，后推迟至1月。消息称 GDDR6 报价可能由约 50 美元升至约 60 美元，涨幅约20%，但报道没有说明该数字对应的容量单位，因此不能据此推算单张显卡会涨多少，更不等于整卡涨价20%。受影响范围可能包括采用 GDDR6 的 RX 9070 XT、RX 9070、RX 9070 GRE 和 RX 9060 XT。另有报道称，华擎12月已在中国市场调整部分 Radeon 产品价格，其中 RX 9070 XT 16GB 上调 250 元、RX 9070 GRE 上调 350 元、RX 9060 XT 16GB 上调 50 元；这是否与1月调价直接相关尚不清楚。为什么值得关注：如果消息属实，近期有装机或升级计划的用户需要留意渠道报价变化；但在 AMD 或板卡厂商公布正式价格前，不宜把传闻当作确定涨幅。（发布日期：2026年12月17日，原始供应链消息为12月16日，来源：ThinkComputers）</p><p>来源：</p><ul><li><a href="https://thinkcomputers.org/radeon-rx-9000-prices-could-climb-again-in-january-2027/">https://thinkcomputers.org/radeon-rx-9000-prices-could-climb-again-in-january-2027/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Intel Nova Lake-S 渲染图曝光，指向 144MB L3 缓存</title>
+      <link>https://videocardz.com/newz/intel-nova-lake-s-bfc-die-image-leaks-showing-28-core-cpu-design-with-144mb-cache</link>
+      <guid isPermaLink="false">hardware-2026-12-18-07</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>爆料者 Jaykihn 公布了一张据称是 Intel Nova Lake-S 桌面处理器的封装渲染图。图中最高规格版本被解读为 8 个 P 核 + 16 个 E 核 + 4 个低功耗 E 核，共28核，并在计算模块内集成 144MB BFC/bLLC 大容量 L3 缓存。这与 AMD 3D V-Cache 的堆叠式实现不同，Intel 似乎选择把缓存直接做进计算模块。爆料还称，普通版计算模块面积约为 97.68mm²，大缓存版本约为 153.92mm²，面积增加约58%，L3 容量则由 36MB 增至 144MB。VideoCardz 预计 Core Ultra Series 4 可能在 CES 2027 亮相，但 Intel 尚未公布正式规格、频率、功耗、价格或上市时间。为什么值得关注：144MB 缓存若属实，将是 Intel 正面回应 AMD X3D 游戏处理器的关键设计；不过缓存面积大幅增加也会带来成本、功耗和良率压力，实际游戏收益仍需正式产品实测。（发布日期：2026年12月17日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/intel-nova-lake-s-bfc-die-image-leaks-showing-28-core-cpu-design-with-144mb-cache">https://videocardz.com/newz/intel-nova-lake-s-bfc-die-image-leaks-showing-28-core-cpu-design-with-144mb-cache</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>铭瑄 7 款 Intel Z990 主板完成注册，覆盖 ATX 至 Mini-ITX</title>
+      <link>https://www.geekfan.net/news/1217438033.html</link>
+      <guid isPermaLink="false">hardware-2026-12-18-06</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>据欧亚经济联盟备案信息，铭瑄已注册 7 款 Z990 主板，包括：MS-iCraft Z990 Vertex；MS-iCraft Z990 Arctic；MS-iCraft Z990 AIGA；MS-Terminator Z990 WIFI7；MS-Terminator Z990-A WIFI；MS-Terminator Z990M GKD5；MS-Terminator Z990I MCIO WIFI。产品覆盖 ATX、Micro-ATX 和 Mini-ITX。报道称，旗舰 MS-iCraft Z990 Vertex 此前已预热双路 80Gbps 高速接口和万兆网口；Z990 平台预计采用 LGA1954 插槽，面向 Nova Lake-S。完整供电规格、售价和上市时间尚未公布，备案也不等于立即开售，国内零售版本名称和配置仍可能调整。为什么值得关注：这说明主板厂商已经为 Intel 下一代桌面平台准备完整产品线，而非只有旗舰展示型号；但换平台意味着 CPU 与主板需要一并更换，升级成本值得提前评估。（发布日期：2026年12月17日，来源：极客范（转述 IT之家及备案信息））</p><p>来源：</p><ul><li><a href="https://www.geekfan.net/news/1217438033.html">https://www.geekfan.net/news/1217438033.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>服务器 DDR5 现货价下跌约38%，桌面内存零售价仍居高位</title>
+      <link>https://wccftech.com/consumer-memory-nand-ssd-spot-prices-fall-returning-to-levels-seen-a-year-ago/</link>
+      <guid isPermaLink="false">hardware-2026-12-18-05</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>TrendForce 数据显示，32GB DDR5-4800/5600 服务器 RDIMM 现货均价在12月7日约为 1,365 美元，单周下跌12.78%，较秋季约2,190—2,200美元的高点累计下跌约38%。同一时期，16GB 桌面 DDR5 UDIMM 现货均价约为 243.67 美元，仅下跌0.14%；美国零售市场 32GB DDR5 套装均价仍在约680美元，高于10月初约640美元的水平。报道认为，服务器现货价下跌与部分云服务商削减订单、年末清理库存有关；但内存厂商与大客户之间的合约价仍处于高位，现货价变化不会立刻传导到消费级内存条。为什么值得关注：这是一个供需转弱的早期信号，但还不是桌面装机内存降价的确认。短期内，32GB 及以上 DDR5 套装仍可能是整机预算中的主要压力来源。（发布日期：2026年12月17日，核心现货数据截至12月7日，来源：Wccftech）</p><p>来源：</p><ul><li><a href="https://wccftech.com/consumer-memory-nand-ssd-spot-prices-fall-returning-to-levels-seen-a-year-ago/">https://wccftech.com/consumer-memory-nand-ssd-spot-prices-fall-returning-to-levels-seen-a-year-ago/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Buffalo 在日本下调 30 款移动 SSD 价格，最高降幅约60.1%</title>
+      <link>https://www.notebookcheck.net/Flash-memory-price-drop-trickles-to-SSDs-as-30-portable-models-see-up-to-60-reduction.1481498.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-18-04</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Buffalo 自 2026年12月16日 起调整日本市场 30 款外置 SSD 的价格：18 款有建议零售价的型号降价0.9%—58.4%，12 款开放定价型号降价7.0%—60.1%，另有 3 款读卡器降价5.3%—10.7%。例如，4TB SSD-PHP4.0U3-BA 由 363,220 日元降至 174,350 日元，降幅52%；2TB 版本由182,820日元降至76,010日元，降幅58.4%。Buffalo 未公布调价原因；报道同时提到，512Gb TLC NAND 晶圆现货价此前连续下跌。需要注意，这批产品仅在日本销售，而且降价前价格曾大幅上涨，因此不能直接推断其他地区 SSD 会出现同等幅度降价。为什么值得关注：它表明 NAND 现货成本下降已经开始传导到部分消费产品，但传导速度和幅度仍高度依赖地区、库存和厂商定价策略。（调价生效日期：2026年12月16日；报道日期：2026年12月17日，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Flash-memory-price-drop-trickles-to-SSDs-as-30-portable-models-see-up-to-60-reduction.1481498.0.html">https://www.notebookcheck.net/Flash-memory-price-drop-trickles-to-SSDs-as-30-portable-models-see-up-to-60-reduction.1481498.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>LG 公布 45 英寸 5K2K Tandem OLED 显示器，峰值亮度1700尼特</title>
+      <link>https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/</link>
+      <guid isPermaLink="false">hardware-2026-12-18-03</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>LG 宣布将在 CES 2027 展示第三代 UltraGear evo GX9 游戏显示器 45GX950C。其主要规格包括：45英寸、21:9、800R 曲面；5120×2160（5K2K）分辨率；Tandem WOLED 面板；峰值亮度最高1700尼特；165Hz 刷新率；0.03ms GtG 响应时间；VESA DisplayHDR True Black 600。LG 还加入 SideStage 分屏功能，可把超宽屏识别为两个独立工作区；AIbyME 游戏助手则需要配合 PC 软件和第三方 AI 服务 API 密钥使用，可能产生额外费用。LG 尚未公布售价和上市时间，1700尼特也是峰值亮度，不代表全屏持续亮度。为什么值得关注：Tandem OLED 把大尺寸超宽 OLED 的 HDR 峰值亮度进一步推高，但 5120×2160、165Hz 对显卡性能和接口带宽要求都很高，购买前需确认显卡输出规格。（发布日期：2026年12月17日，来源：LG Global Newsroom）</p><p>来源：</p><ul><li><a href="https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/">https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>七彩虹灵创 Mini Pro 上市预售：最高192GB统一内存，售价59,999元</title>
+      <link>https://notebook.pconline.com.cn/2187/21877021.html</link>
+      <guid isPermaLink="false">hardware-2026-12-18-02</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>七彩虹 COLORFIRE 联合 AMD、京东发布灵创 Mini Pro 紧凑型主机，搭载 AMD Ryzen AI Max+ PRO 495，为16核32线程，集成 RDNA 3.5 架构40个计算单元 GPU 与 XDNA 2 NPU。整机体积约3.79L，最高配备 192GB 统一内存，其中最高可将160GB分配为显存，并提供全长 PCIe 扩展插槽。192GB内存+4TB存储版本售价 59,999元，已于12月17日在京东开启预售。厂商宣称其可运行3000亿参数级本地大模型；实际可用模型规模、量化方式、上下文长度和生成速度仍需独立实测验证，不能只看参数上限。为什么值得关注：从硬件角度看，这类产品把大容量统一内存塞进小型 x86 主机，价值主要在本地大模型、科研计算和专业工作站场景；但价格已远高于普通迷你主机，内存规格也决定了它更像专用计算设备。（发布日期：2026年12月17日，来源：太平洋科技）</p><p>来源：</p><ul><li><a href="https://notebook.pconline.com.cn/2187/21877021.html">https://notebook.pconline.com.cn/2187/21877021.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>美光、台积电、三星同日披露美国扩产，产能落地仍需数年</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/17/3423625/0/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html</link>
+      <guid isPermaLink="false">hardware-2026-12-18-01</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>美光宣布投资 250亿美元，在纽约州 Marcy 建设其首个美国 HBM 先进封装基地。公司计划2028年先在 Wolfspeed 现有洁净室建立研发和低量试点线，新基地的 HBM 生产预计2031年开始。台积电宣布在得克萨斯州 Brazos County 建设2纳米晶圆厂，预计资本开支约 226亿美元，直接创造2000多个高科技岗位。台积电官方公告未公布月产能和量产日期。三星则把得克萨斯州半导体投资上限提高至 1330亿美元，较此前增加约960亿美元，其中约750亿美元用于在 Taylor 新增三座晶圆厂，规划生产2纳米及以下逻辑芯片、HBM 基础裸片并支持先进封装；三座新厂尚未公布建设和量产时间。现有 Taylor 一厂计划2027年下半年量产，二厂目标为2030年。为什么值得关注：三项计划显示先进逻辑、HBM 和封装产能仍在加速向美国集中，但真正形成大规模供给普遍要等到2028年以后，对2027年的 CPU、GPU 和内存价格帮助有限。（发布/报道日期：2026年12月17日，三星扩产于12月16日宣布、12月17日集中报道，来源：美光公告（GlobeNewswire）；台积电官方公告；Korea JoongAng Daily）</p><p>来源：</p><ul><li><a href="https://www.globenewswire.com/news-release/2026/12/17/3423625/0/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html">https://www.globenewswire.com/news-release/2026/12/17/3423625/0/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html</a></li><li><a href="https://pr.tsmc.com/english/news/3364">https://pr.tsmc.com/english/news/3364</a></li><li><a href="https://www.koreajoongangdaily.com/business/samsung-commits-133-billion-to-texas-chip-expansion-as-tsmc-tesla-ramp-up-competition/13027722">https://www.koreajoongangdaily.com/business/samsung-commits-133-billion-to-texas-chip-expansion-as-tsmc-tesla-ramp-up-competition/13027722</a></li></ul>]]></description>
+    </item>
     <item>
       <title>【官方预告】七彩虹 COLORFIRE Mini Pro 今日发布，最高 192GB 统一内存</title>
       <link>https://www.notebookcheck.net/High-end-mini-PC-with-up-to-192-GB-RAM-and-16-core-AMD-Gorgon-Halo-processor-gets-launch-date.1479387.0.html</link>

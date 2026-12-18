@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:30:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:34:11 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mistral 5 Nano 与 Flash（NemoChonks）开放权重预览</title>
+      <link>https://gpujournal.ai/story/mistral-5-flash-nano-nemochonk-open-weights-dec-17</link>
+      <guid isPermaLink="false">ai-2026-12-18-08</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Mistral 与 NVIDIA 通过 Nemotron Coalition 联合预训练、Mistral 完成后训练。Nano 为 95.2B 总参数 / 6.7B 激活，MXFP4 权重约 63 GB，官方称单张 H100 或 H200 可运行；Flash 为 422.1B / 24.1B 激活，约 258 GB，需 8×H100、4×H200 或 2×B200/B300。两者均为 MoE（512 个路由专家、每 token 激活 10 个）、1,048,576 token 上下文、文本+图像输入、三档推理强度，部署需 Mistral 的 vLLM fork（代码 Apache 2.0）。权重采用 Mistral 5 Ecosystem Open-Weight 许可证（修改版 MIT）：模型即服务运营商及年收入超 10 亿美元的集团需另签商业许可。API 预览价 Flash 为 $0.21 / $0.60 每百万输入/输出 token，Nano 为其一半。Artificial Analysis Intelligence Index v5.0.2 上 Flash（Max）40.4、Nano（Max）35.7 为 Mistral 模型卡自报数据，尚无独立复现。（日期：2026-12-17，来源：GPUJournal 汇总模型卡与官方公告；Mistral 公告中文转载）</p><p>来源：</p><ul><li><a href="https://gpujournal.ai/story/mistral-5-flash-nano-nemochonk-open-weights-dec-17">https://gpujournal.ai/story/mistral-5-flash-nano-nemochonk-open-weights-dec-17</a></li><li><a href="https://todayforai.com/zh/items/art-43e2949b-2b8">https://todayforai.com/zh/items/art-43e2949b-2b8</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Sabi-Noema-1.5：27B Apache 2.0 模型中间层跑两遍</title>
+      <link>https://gpujournal.ai/story/sabi-noema-1-5-open-weights-dec-17</link>
+      <guid isPermaLink="false">ai-2026-12-18-07</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>基于 Qwen3.8-27B，262,144 token 上下文、多模态输入，BF16 约 55 GB、GGUF Q4_K_M 约 16 GB，Apache 2.0 开放权重。其 LoopRes（R=2）让中间层第二次路由通过，权重仍为 27B、有效层数达 96。注意部署陷阱：未打补丁的 vLLM、SGLang、llama.cpp 会静默跳过第二遍，模型能加载但实际变浅，需用官方插件/补丁。Terminal-Bench 2.1 78.7 等分数为 Sabi 自有 harness 自测，尚无独立评测。（日期：2026-12-17，来源：GPUJournal；i10X 本地运行说明）</p><p>来源：</p><ul><li><a href="https://gpujournal.ai/story/sabi-noema-1-5-open-weights-dec-17">https://gpujournal.ai/story/sabi-noema-1-5-open-weights-dec-17</a></li><li><a href="https://i10x.ai/news/sabi-noema-1-5-local-coding-model-loopres-llama-cpp-patch">https://i10x.ai/news/sabi-noema-1-5-local-coding-model-loopres-llama-cpp-patch</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Hugging Face tokenizers v1.0.0：最高 50 倍加速</title>
+      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+      <guid isPermaLink="false">ai-2026-12-18-06</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>时隔七年发布 1.0 版，官方称单线程编码最高比 0.23 快 50 倍（AMD EPYC 7R13、tokbench 自测），且在 99.99% 的 encode 中与 0.23 产生相同 token id；一致性普查覆盖 3,611 个 Hub tokenizer。新增 WebAssembly 绑定（解包 &lt;2 MB）、16 个平台预编译 Python wheel 与 Node.js 绑定，Llama 3 tokenizer 内存由 27.1 MiB 降至 9.8 MiB。限制同样明确：1.0 尚无训练 API，windowing、token byte offsets 等 0.23 功能未移植，transformers 仍依赖 0.23，升级前需自测。（日期：2026-12-16，来源：Hugging Face 官方博客）</p><p>来源：</p><ul><li><a href="https://huggingface.co/blog/tokenizers-v1-release">https://huggingface.co/blog/tokenizers-v1-release</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>无问芯穹 EvoInf 开源：算子、推理链路、引擎三层优化 Agent</title>
+      <link>https://logicfoundry.app/2026/12/17/infinigence-releases-evoinf-agents-for-tuning-kernels-inference-pipelines-and-engines/</link>
+      <guid isPermaLink="false">ai-2026-12-18-05</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>首批开源 EvoKernel（单算子优化）、EvoInfer（端到端计算/通信/调度联合优化）、EvoEngine（面向特定模型与硬件构建专属推理引擎），首日完成昇腾、沐曦、海光、摩尔线程四大国产芯片 Day 0 适配。官方自报数据：GLM-5.3-Flash 单并发场景端到端加速 2.2–4.2 倍；EvoInfer 约 40 小时自主优化使 Decode 吞吐最高提升 46%；EvoEngine 在 Jetson AGX Orin 上将 Pi0.5 延迟由 333.9ms 降至 190.3ms。加速比为厂商口径，值得关注的是把跨芯片调优的“搜索过程”做成可复用 Agent，而非只发布单点 kernel。（日期：2026-12-17，来源：Logic Foundry；EvoKernel；EvoInfer；EvoEngine）</p><p>来源：</p><ul><li><a href="https://logicfoundry.app/2026/12/17/infinigence-releases-evoinf-agents-for-tuning-kernels-inference-pipelines-and-engines/">https://logicfoundry.app/2026/12/17/infinigence-releases-evoinf-agents-for-tuning-kernels-inference-pipelines-and-engines/</a></li><li><a href="https://github.com/infinigence/EvoInf-EvoKernel">https://github.com/infinigence/EvoInf-EvoKernel</a></li><li><a href="https://github.com/infinigence/EvoInf-EvoInfer">https://github.com/infinigence/EvoInf-EvoInfer</a></li><li><a href="https://github.com/infinigence/EvoInf-EvoEngine">https://github.com/infinigence/EvoInf-EvoEngine</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenCode v2.6.0 弃用 Electron，桌面端改 Rust / Rune</title>
+      <link>https://opencode.ai/changelog/v2.6.0</link>
+      <guid isPermaLink="false">ai-2026-12-18-04</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>开源编程 Agent OpenCode 发布 v2.6.0，桌面与内嵌 Web UI 由 Electron/SolidJS 重写为 Rust + Rune，官方自测称最高快 100 倍、Windows 任务管理器下 UI 内存低至 40 MB（CPU 渲染）/ 90 MB（GPU 渲染）、安装包最高小 40%，且启动不再拉起 Chromium；v2.5.1 设置与会话自动迁移。另有零构建 JavaScript GUI 插件（Psychoscript，实验性）、Automations 工作台，以及 1M 上下文 Claude 模型自动压缩点由约 850k 改为约 367k token 等行为变更，升级长会话工作流时需留意。（日期：2026-12-17，来源：OpenCode 官方 changelog）</p><p>来源：</p><ul><li><a href="https://opencode.ai/changelog/v2.6.0">https://opencode.ai/changelog/v2.6.0</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google EmbeddingGemma for Biomedicine 开放权重</title>
+      <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
+      <guid isPermaLink="false">ai-2026-12-18-03</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>基于 Gemma 4 架构的生物医学多模态 embedding 模型，将医学影像、临床文本与单细胞谱映射到同一 768 维空间。模块化加载：纯文本 270M 参数（约 550 MB 权重内存）、文本+图像 440M（约 880 MB），统一 checkpoint 为 740M；8,192 token 上下文，Matryoshka 可将向量截断至 512/256 维，LiteRT-LM 端侧版 &lt;200 MB。权重在 Hugging Face、Gemini 平台与 Kaggle 提供，但采用 HAI-DEF Terms of Use 并需接受条款，并非标准开源许可证；官方亦提示输出未经开发者验证不得用于诊断或治疗决策。（日期：2026-12-17，来源：Google 官方博客）</p><p>来源：</p><ul><li><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Databricks Unity Ontology 开源进 Unity Catalog OSS</title>
+      <link>https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every</link>
+      <guid isPermaLink="false">ai-2026-12-18-02</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Unity Ontology 是面向企业 Agent 的开放、受治理业务上下文层，任何支持 MCP 的 Agent 均可经托管 MCP server 与 API 读取并回写业务上下文，权限继承 Unity Catalog。开源实现包含核心本体数据模型、Domains / Pages / Ontology Snippets API 与 Ontology MCP，支持 RDF、OWL、OKF、Apache Ossie 等开放标准导入导出；Ontology Manager 已 GA。其“业务问题正确率 91%”为 Databricks 与 Turing 构建的企业基准自报结果，对比对象与测试设计未公开，不宜当作独立评测。（日期：2026-12-16，来源：Databricks 官方新闻稿）</p><p>来源：</p><ul><li><a href="https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every">https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>LangChain raven-1：专评百万 token Agent 轨迹的 Trajectory Model</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="false">ai-2026-12-18-01</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>两阶段架构：70M 参数投影模型以 128 token 分块通读最长 500 万 token 轨迹并筛选相关片段，决策模型（基于 Qwen3.6-35B-A3B MoE、去掉 40 层中的 8 层）一次回答多个评测问题并给出证据片段；支持 OpenAI、Anthropic 与 ATIF 轨迹格式。LangChain 内部基准（23,767 个问答对、6 个内部 Agent）自报得分 77.3、建模成本 $1.14 / 千条轨迹，称以约 450 倍更低成本达到 Claude Opus 5.5 约 90% 的评测准确率。定价 $0.00075/请求 + $0.0025/百万输入 token，LangSmith Online Evaluators 中免费至 2026-12-31；权重未开放，属于闭源 API，但其“投影+决策”设计对自建轨迹评测有直接参考价值。（日期：2026-12-16，来源：LangChain 官方技术博客）</p><p>来源：</p><ul><li><a href="https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</a></li></ul>]]></description>
+    </item>
     <item>
       <title>Perplexity 开源 Hydra 1 Flash：321B MoE 研究模型（12 月 16 日）</title>
       <link>https://huggingface.co/perplexity-ai/hydra-1-flash</link>
