@@ -5,8 +5,376 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:34:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:31:09 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TrendForce：2027 年 NAND 或轻微供过于求，消费级内存降价可能要等到下半年</title>
+      <link>https://www.trendforce.com/research/download/RP261223FW</link>
+      <guid isPermaLink="false">hardware-2026-12-24-07</guid>
+      <pubDate>Thu, 24 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>类型：市场机构预测 TrendForce 在 12 月 23 日更新的 2027 年存储展望中表示，美国对中国 AI 实验室远程使用美国芯片的限制，正在压缩云服务商和 AI 新云厂商的采购意愿；与此同时，存储厂商仍在扩产。机构预计 NAND Flash 将在 2027 年转入轻微供过于求，合约价可能在上半年逐步下降；DRAM 供需也会改善，但消费级内存模组价格可能要到 2027 年下半年才开始下跌。企业级 SSD 相对坚挺，TrendForce 对 2027 年第一季度的判断是价格大致持平，而客户端 SSD、eMMC/UFS 和 NAND 晶圆价格承压。 这意味着“现货价已经松动”不等于零售内存和 SSD 马上便宜：渠道库存、合约价传导和厂商控产都会延迟降价。对近期装机者而言，SSD 可能先于 DDR5 出现更明显的促销空间。（发布日期：2026-12-23，来源：TrendForce《1Q27 Memory Price Forecast》）</p><p>来源：</p><ul><li><a href="https://www.trendforce.com/research/download/RP261223FW">https://www.trendforce.com/research/download/RP261223FW</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Intel Crescent Island 据报获中国客户逾 200 万颗采购意向，但确定订单仍有争议</title>
+      <link>https://chronicle.uz/en/ekonomika/news-63007/</link>
+      <guid isPermaLink="false">hardware-2026-12-24-06</guid>
+      <pubDate>Thu, 24 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>类型：供应链/媒体报道，尚未得到 Intel 官方确认 Reuters 12 月 22 日报道，字节跳动、阿里巴巴和腾讯等中国科技公司已表达采购超过 200 万颗 Intel Crescent Island（GPU D-Series/D270）AI 推理加速卡的意向。报道给出的单价约为 8,000–11,000 美元，对应潜在规模约 160 亿–220 亿美元；但不同消息人士对是否已经形成确定订单说法不一，Intel 也未公布具体客户和价格。 从硬件角度看，Crescent Island 的公开规格包括最高 480GB LPDDR5X、约 1.5TB/s 内存带宽和 350W TDP，Intel 自有 D270 卡的标准内存容量为 160GB。真正的瓶颈不只是芯片本身：量产据报要到 2027 年第二季度，年产能目标约 50 万–100 万颗，而且 200 万颗产品所需的 LPDDR5X 数量巨大，可能进一步挤压消费级内存供应。出口管制规则是否覆盖该产品，也仍是决定实际出货的关键变量。（发布日期：2026-12-22（Reuters 报道，12 月 23 日多家媒体跟进），来源：Chronicle 转述 Reuters 报道；SECTORON 对产能与出口管制的整理）</p><p>来源：</p><ul><li><a href="https://chronicle.uz/en/ekonomika/news-63007/">https://chronicle.uz/en/ekonomika/news-63007/</a></li><li><a href="https://sectoron.net/intel-crescent-island-china-ai-chip-demand/">https://sectoron.net/intel-crescent-island-china-ai-chip-demand/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Intel Nova Lake-S 28 核样品泄露：单核领先 270K Plus，多核略低</title>
+      <link>https://videocardz.com/newz/intel-core-ultra-9-4950k-at-5-4-ghz-trades-blows-with-core-ultra-7-270k-plus-in-geekbench-leak</link>
+      <guid isPermaLink="false">hardware-2026-12-24-05</guid>
+      <pubDate>Thu, 24 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>类型：未经证实的跑分泄露 VideoCardz 12 月 23 日报道，一颗名为 Core Ultra 9 4950K 的 Nova Lake-S 样品出现在 Geekbench 6 数据库中。记录显示其为 28 核、基础频率 3.4GHz、最高频率 5.4GHz，测试平台为 Intel 参考主板并配备 32GB DDR5；单核成绩 3,695 分，多核 23,804 分。 与数据库中的 Core Ultra 7 270K Plus 相比，这颗样品单核约快 4.1%，多核却慢约 1.7%；相对 Core Ultra 9 285K，单核和多核分别约高 13.3% 和 9.8%。这仍是单个未发布样品的结果，功耗上限、内存频率和持续频率均未知，不能据此判断零售版性能。Nova Lake-S 据称最高可达 52 核，因此 28 核型号更像是中高阶配置，而非完整旗舰。（发布日期：2026-12-23，来源：VideoCardz：Intel Core Ultra 9 4950K Geekbench 泄露）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/intel-core-ultra-9-4950k-at-5-4-ghz-trades-blows-with-core-ultra-7-270k-plus-in-geekbench-leak">https://videocardz.com/newz/intel-core-ultra-9-4950k-at-5-4-ghz-trades-blows-with-core-ultra-7-270k-plus-in-geekbench-leak</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>微星 Cyborg 15 C3M 取消独立显卡，全靠锐炫 B390 核显</title>
+      <link>https://diy.zol.com.cn/1287/12878373.html</link>
+      <guid isPermaLink="false">hardware-2026-12-24-04</guid>
+      <pubDate>Thu, 24 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>类型：厂商产品发布；帧率为厂商自测 微星官网 12 月 23 日公布 Cyborg 15 C3M。最高配置采用 Panther Lake 架构的酷睿 Ultra X7 358H，16 核、最高睿频 4.8GHz，集成 12 个 Xe3 单元、最高 2.5GHz 的锐炫 B390 核显；整机最高可选 64GB LPDDR5X-7500 板载内存，配备单个 PCIe 4.0 M.2 插槽、15.6 英寸 1080p 144Hz 屏幕、60Wh 电池和 120W 电源适配器，重量约 2kg。 微星宣称在 1080p 高画质、XeSS 平衡模式和 4 倍多帧生成开启时，《赛博朋克 2077》可达 201 FPS、《黑神话：悟空》125 FPS。需要注意，这些数字高度依赖帧生成，不代表核显原生渲染性能，微星也未公布关闭帧生成后的成绩。欧洲已上架 32GB 内存、512GB SSD、无预装系统版本，价格约 1,606 欧元。它的意义在于验证 Panther Lake 核显能否支撑“无独显游戏本”这一产品类别，但当前价格并不便宜。（发布日期：2026-12-23，来源：中关村在线：微星 Cyborg 15 C3M）</p><p>来源：</p><ul><li><a href="https://diy.zol.com.cn/1287/12878373.html">https://diy.zol.com.cn/1287/12878373.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>华擎推出 DDR4 版 B760 主板，并补上 PCIe 5.0 显卡插槽</title>
+      <link>https://hothardware.com/news/asrock-brings-back-ddr4-on-b760-boards-to-help-dodge-high-ddr5-costs</link>
+      <guid isPermaLink="false">hardware-2026-12-24-03</guid>
+      <pubDate>Thu, 24 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>类型：厂商新品/渠道上市信息；Raptor Lake Next 支持仍属传闻 华擎 B760 Pro RS/D4 Gen5 WiFi 与 B760M Pro RS/D4 Gen5 WiFi 近日在日本 Dospara 渠道上市。两款主板均为 LGA1700 平台，支持第 12–14 代酷睿处理器，配备 4 条 DDR4 插槽、最高 128GB 内存、8+1+1 相供电、Wi-Fi 6E、蓝牙 5.3 和 2.5GbE；ATX 版有 3 个 PCIe 4.0 M.2 插槽，Micro-ATX 版为 2 个。关键变化是显卡插槽由旧款的 PCIe 4.0 升级为 PCIe 5.0 x16。 ATX 版已于 12 月 18 日在日本以 19,980 日元上市，Micro-ATX 版计划 12 月 25 日以 18,980 日元上市，目前均为日本渠道独占。媒体推测它们也可能为 2027 年传闻中的 Raptor Lake Next 做准备，但华擎官方 CPU 支持列表目前只确认第 12–14 代，不能把未来支持写成既定事实。这类产品本质上是 DDR5 高价下的成本控制方案：复用旧 DDR4，同时避免显卡带宽成为明显短板。（发布日期：2026-12-23，来源：HotHardware：ASRock B760 DDR4 主板；OC3D 报道）</p><p>来源：</p><ul><li><a href="https://hothardware.com/news/asrock-brings-back-ddr4-on-b760-boards-to-help-dodge-high-ddr5-costs">https://hothardware.com/news/asrock-brings-back-ddr4-on-b760-boards-to-help-dodge-high-ddr5-costs</a></li><li><a href="https://overclock3d.net/news/cpu_mainboard/asrock-launches-new-ddr4-b760-motherboards-for-raptor-lake-next/">https://overclock3d.net/news/cpu_mainboard/asrock-launches-new-ddr4-b760-motherboards-for-raptor-lake-next/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>华硕公布五款 ROG OLED 显示器：4K 360Hz、最高 1,800 尼特与 750Hz 模式</title>
+      <link>https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027</link>
+      <guid isPermaLink="false">hardware-2026-12-24-02</guid>
+      <pubDate>Thu, 24 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>类型：官方发布（48 小时内补充） 华硕 ROG 于 12 月 22 日公布五款面向 CES 2027 的 OLED 游戏显示器。旗舰 ROG Swift OLED PG32UCDN 为 31.5 英寸 Tandem RGB QD-OLED，支持 4K 360Hz、QHD 520Hz 和 FHD 680Hz 三种模式；ROG Strix OLED XG32UCDMG 则是 4K 240Hz、QHD 360Hz、FHD 480Hz。26.5 英寸的 XG27AQDNG Gen2 可在 QHD 400Hz、FHD 520Hz 和 HD 750Hz 之间切换。系列最高峰值亮度达 1,800 尼特，但这是 HDR 小窗口峰值，不等于全屏亮度。 PG32UCDN 计划在 2027 年第一季度初上市，其余型号的价格和上市时间尚未公布。值得关注的是，OLED 显示器的竞争重点正从单纯刷新率转向 Tandem 面板亮度、散热、涂层和多分辨率模式；实际购买价值仍取决于 CES 后公布的价格，以及高刷新率模式下是否需要 DSC、色深是否受限等细节。（发布日期：2026-12-22，来源：ASUS 官方新闻稿；VideoCardz 规格整理）</p><p>来源：</p><ul><li><a href="https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027">https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027</a></li><li><a href="https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits">https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>铭凡 AtomMan G1 Pro 新增 Ryzen AI Max+ 392 版本，保留完整 Radeon 8060S</title>
+      <link>https://videocardz.com/newz/minisforum-adds-ryzen-ai-max-392-with-radeon-8060s-graphics-to-its-atomman-g1-pro-series</link>
+      <guid isPermaLink="false">hardware-2026-12-24-01</guid>
+      <pubDate>Thu, 24 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>类型：厂商 CES 2027 预告；价格与上市时间未公布 铭凡在 CES 2027 前确认 AtomMan G1 Pro-392，采用 AMD Ryzen AI Max+ 392。该处理器为 12 核 Zen 5、最高加速频率 5.0GHz，CPU 核心比 Ryzen AI Max+ 395 少 4 个，但集成显卡仍为完整的 40 CU Radeon 8060S；整机最高配备 64GB LPDDR5X-7500 板载统一内存，未提及独立显卡。 这款产品的定位很明确：牺牲一部分 CPU 多核性能，保留 Strix Halo 最有价值的大核显和统一内存带宽，适合迷你游戏主机与本地 AI 推理。铭凡尚未公布价格、上市时间和 APU 功耗上限，而这两项将决定它相对 395 机型、以及相对 RTX 5060 独显迷你主机的竞争力。（发布日期：2026-12-23，来源：VideoCardz：MINISFORUM AtomMan G1 Pro-392）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/minisforum-adds-ryzen-ai-max-392-with-radeon-8060s-graphics-to-its-atomman-g1-pro-series">https://videocardz.com/newz/minisforum-adds-ryzen-ai-max-392-with-radeon-8060s-graphics-to-its-atomman-g1-pro-series</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Intel Crescent Island据报获中国云厂商采购承诺，潜在规模达220亿美元【供应链报道】</title>
+      <link>https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html</link>
+      <guid isPermaLink="false">hardware-2026-12-23-08</guid>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>路透社12月22日援引三名知情人士报道，字节跳动、阿里巴巴和腾讯等中国云厂商已承诺采购合计超过200万颗Intel Crescent Island AI加速卡。报道给出的单价为8,000至11,000美元，对应潜在价值约160亿至220亿美元；Intel据称可年供50万颗以上，并以年产100万颗为目标，量产预计在2027年第二季度开始。 硬件上，Crescent Island面向AI推理，旗舰配置据报最高配备480GB LPDDR5X、1.5TB/s带宽，FP8峰值算力1.3 PFLOPS，整卡功耗350W。它放弃HBM、改用大容量LPDDR5X，是其成本与容量定位的关键。需要注意：报道明确称目前尚无正式订单，Intel此前公开确认的也只是单个客户约22亿美元的采购承诺，因此160亿至220亿美元仍是潜在规模，不是已落袋订单。（日期：2026年12月22日，来源：Business Standard转述路透社报道；GSMArena）</p><p>来源：</p><ul><li><a href="https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html">https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html</a></li><li><a href="https://www.gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php">https://www.gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>AMD EPYC 9006 SP8进入生产，最高128个Zen 6核心【官方发布｜48小时补充】</title>
+      <link>https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html</link>
+      <guid isPermaLink="false">hardware-2026-12-23-07</guid>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>AMD于12月21日宣布，EPYC 9006 SP8服务器处理器已进入生产，128核旗舰型号已达到量产就绪状态，合作伙伴平台预计2027年上半年开始出货。该系列覆盖8至128核、130W至400W，支持单路与双路配置。 SP8平台每插槽提供8通道DDR5内存和最高128条PCIe Gen 6通道；DDR5 RDIMM最高8,000 MT/s，MRDIMM最高12,800 MT/s。相比规模更大的SP7，SP8更偏主流企业、边缘与电信部署。它标志着Zen 6从路线图进入实际供货阶段，但目前尚无独立实测，AMD的性能/价格说法仍应视为厂商估算。（日期：2026年12月21日，来源：AMD官方博客；TweakTown报道）</p><p>来源：</p><ul><li><a href="https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html">https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html</a></li><li><a href="https://www.tweaktown.com/news/115414/amd-announces-sp8-socket-epyc-9006-zen-6-cpus-are-now-in-production/index.html">https://www.tweaktown.com/news/115414/amd-announces-sp8-socket-epyc-9006-zen-6-cpus-are-now-in-production/index.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>华硕公布五款ROG OLED显示器，最高750Hz、峰值1,800尼特【官方发布】</title>
+      <link>https://wccftech.com/asus-introduces-rog-swift-oled-pg32ucdn-and-strix-oled-xg32ucdmg/amp/</link>
+      <guid isPermaLink="false">hardware-2026-12-23-06</guid>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>华硕12月22日在CES 2027前公布五款ROG OLED电竞显示器，覆盖31.5英寸4K与26.5英寸QHD。旗舰ROG Swift OLED PG32UCDN支持4K@360Hz、QHD@520Hz和FHD@680Hz三档模式，预计2027年第一季度初上市；ROG Strix OLED XG32UCDMG则为4K@240Hz、QHD@360Hz、FHD@480Hz。 26.5英寸机型中，PG27AQWPR-W支持QHD@540Hz与HD@720Hz，XG27AQDNG Gen2最高可在HD分辨率下达到750Hz，XG27ACDMS Gen2为QHD@320Hz。部分型号峰值亮度达1,800尼特，但这是峰值而非全屏持续亮度。华硕尚未公布价格，实际可用性还要看显卡接口带宽与最终售价。（日期：2026年12月22日，来源：Wccftech）</p><p>来源：</p><ul><li><a href="https://wccftech.com/asus-introduces-rog-swift-oled-pg32ucdn-and-strix-oled-xg32ucdmg/amp/">https://wccftech.com/asus-introduces-rog-swift-oled-pg32ucdn-and-strix-oled-xg32ucdmg/amp/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>技嘉、惠普RTX Spark游戏本曝光，Arm超级芯片继续进军游戏本【爆料】</title>
+      <link>https://videocardz.com/newz/gigabyte-aero-aion-rtx-spark-laptop-pictured-ahead-of-ces-2027</link>
+      <guid isPermaLink="false">hardware-2026-12-23-05</guid>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12月22日，技嘉AERO AION RTX Spark笔记本照片被曝光；此前惠普HyperX OMEN Transcend 14的拆机资料也显示其可能放弃传统x86 CPU加独立显卡方案，改用NVIDIA RTX Spark。两家厂商均未正式确认具体配置，预计要到CES 2027才有官方信息。 RTX Spark旗舰平台最高包含20个Grace CPU核心、6,144个Blackwell GPU核心和128GB统一内存，FP4算力约1 PFLOPS。技嘉曝光机型配备140W USB-C电源、HDMI、SD读卡器及双USB-A接口。统一内存对本地AI有吸引力，但Windows on Arm游戏兼容性、反作弊支持和实际帧率仍需独立测试，不能只看纸面算力。（日期：2026年12月22日，来源：VideoCardz：技嘉AERO AION；Lowyat.NET：惠普HyperX OMEN Transcend 14）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/gigabyte-aero-aion-rtx-spark-laptop-pictured-ahead-of-ces-2027">https://videocardz.com/newz/gigabyte-aero-aion-rtx-spark-laptop-pictured-ahead-of-ces-2027</a></li><li><a href="https://www.lowyat.net/2026/412109/alleged-hp-hyperx-omen-transcend-14-with-nvidia-rtx-spark-coming-next-year/">https://www.lowyat.net/2026/412109/alleged-hp-hyperx-omen-transcend-14-with-nvidia-rtx-spark-coming-next-year/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>ComputerBase复测Arc B580：两年驱动带来光栅+16%、光追+29%【媒体实测】</title>
+      <link>https://wccftech.com/intel-arc-b580-is-aging-like-fine-wine-with-two-years-of-driver-updates-delivering-up-to-136-higher-gaming-performance/</link>
+      <guid isPermaLink="false">hardware-2026-12-23-04</guid>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>德国媒体ComputerBase于12月22日发布Intel Arc B580两年驱动复测，在1080p下测试19款游戏，对比2025年1月、2026年1月和2026年11月三版驱动。结果显示，平均光栅性能提升约16%，平均光线追踪性能提升约29%。 最夸张的单项是《Control Resonant》：开启光追时提升约136%，关闭光追时平均帧率也从62.7 FPS升至105.7 FPS。旧驱动下曾崩溃的五款游戏也得到兼容性修复。这说明Battlemage首发时驱动成熟度确实拖累了硬件表现；不过136%是单款游戏的极端值，判断二手或库存B580价值时应以16%与29%的平均提升为准。（日期：2026年12月22日，来源：Wccftech转述ComputerBase实测）</p><p>来源：</p><ul><li><a href="https://wccftech.com/intel-arc-b580-is-aging-like-fine-wine-with-two-years-of-driver-updates-delivering-up-to-136-higher-gaming-performance/">https://wccftech.com/intel-arc-b580-is-aging-like-fine-wine-with-two-years-of-driver-updates-delivering-up-to-136-higher-gaming-performance/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Nova Lake主流与高端计算Tile据传改用台积电N2P【未经证实爆料｜48小时补充】</title>
+      <link>https://asiadaily.org/news/23509/</link>
+      <guid isPermaLink="false">hardware-2026-12-23-03</guid>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12月21日的市场报道与爆料者Jaykihn的消息称，Intel Nova Lake只有小型4P+0E计算Tile继续使用Intel 18A-P，4P+8E、8P+16E及带bLLC大缓存的版本可能改用台积电N2P；HUB与小型Xe图形Tile据称仍为18A-P，I/O Tile为Intel 3。 这与Intel此前公开说法存在冲突：Intel高管在12月8日曾表示Nova Lake的CPU Tile采用18A-P。Intel与台积电均未确认新说法，因此目前只能视为供应链爆料。若属实，意味着Intel下一代主流与高端客户端CPU将更依赖外部代工，也会影响产能、成本与18A-P的实际出货规模；最终答案预计要等CES 2027。（日期：2026年12月21日，来源：Asia Daily）</p><p>来源：</p><ul><li><a href="https://asiadaily.org/news/23509/">https://asiadaily.org/news/23509/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>同德时隔17年重返AMD阵营，推出Ryzen AI Max+ 395迷你主机【厂商发布｜48小时补充】</title>
+      <link>https://videocardz.com/newz/palit-returns-to-amd-hardware-after-17-years-with-ryzen-ai-max-395-mini-pcs</link>
+      <guid isPermaLink="false">hardware-2026-12-23-02</guid>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>同德（Palit）于12月21日发布XTR Station 395与XTR Station 395 ELITE，两者均搭载AMD Ryzen AI Max+ 395，包含16个Zen 5核心、40个计算单元的Radeon 8060S核显和50 TOPS NPU，整机TDP最高120W。 标准版配备64GB LPDDR5X统一内存与1TB SSD，ELITE版升级至128GB内存与2TB SSD；两者均提供三个PCIe 4.0 x4 M.2插槽、双2.5GbE、双40Gbps USB4、Wi-Fi 7和蓝牙5.4。厂商自测Time Spy图形分分别为11,736与11,236，尚待独立验证。价格和上市时间均未公布，在内存昂贵的当下，128GB版本最终定价将决定其竞争力。（日期：2026年12月21日，来源：VideoCardz；Notebookcheck）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/palit-returns-to-amd-hardware-after-17-years-with-ryzen-ai-max-395-mini-pcs">https://videocardz.com/newz/palit-returns-to-amd-hardware-after-17-years-with-ryzen-ai-max-395-mini-pcs</a></li><li><a href="https://www.notebookcheck.net/Palit-reveals-three-new-AMD-powered-mini-PCs-with-up-to-Ryzen-AI-Max-395-and-128-GB-RAM.1484964.0.html">https://www.notebookcheck.net/Palit-reveals-three-new-AMD-powered-mini-PCs-with-up-to-Ryzen-AI-Max-395-and-128-GB-RAM.1484964.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>ThinkBook新款同价却降配，内存涨价开始改变笔记本换代逻辑【媒体实测与行业观察｜48小时补充】</title>
+      <link>https://www.notebookcheck.net/Downgrade-crisis-How-AI-makes-your-laptops-worse.1485144.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-23-01</guid>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Notebookcheck在12月21日的分析中指出，联想ThinkBook 14 G10 IWC售价约1,080欧元，与直接前代基本相同，但处理器由Panther Lake酷睿Ultra 5换成定位更低的Wildcat Lake酷睿5，内存也从32GB降至16GB，SSD仍为512GB。 与一年前的机型相比，该系列价格上涨约20%，同时出现CPU、内存等配置退步。Notebookcheck认为，AI服务器建设推高内存采购成本后，厂商正同时用涨价和削减配置来保住毛利。对近期准备买笔记本的人来说，不能只看型号年份与处理器代际，必须逐项核对内存容量、通道数和接口是否被悄悄降级。（日期：2026年12月21日，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Downgrade-crisis-How-AI-makes-your-laptops-worse.1485144.0.html">https://www.notebookcheck.net/Downgrade-crisis-How-AI-makes-your-laptops-worse.1485144.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【爆料】HP HyperX OMEN Transcend 14 改用 RTX Spark</title>
+      <link>https://www.notebookcheck.net/HP-Omen-Transcend-14-mini-gaming-laptop-leaks-with-ARM-chip.1485390.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-22-07</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>HP 下一代 HyperX OMEN Transcend 14 的外观与拆解照片曝光。报道称，新款不再采用上一代的 Intel Core Ultra 9 285H 加 RTX 5070 Laptop GPU，而是改用 NVIDIA RTX Spark。上一代独立显卡最高可达100W，新款 RTX Spark 在笔记本中的 CPU 与 GPU 合计功耗预算最高约95W；机器仍采用双风扇散热，并保留可更换 M.2 SSD。HP 尚未公布具体芯片配置、内存容量和售价，预计 CES 2027 正式发布。 为什么值得关注：RTX Spark 的优势可能在能效、统一内存和 CPU 性能，但游戏性能未必能超过100W RTX 5070 Laptop。最终表现取决于内存容量、持续功耗释放和 Windows on Arm 游戏兼容性。（发布日期：2026年12月21日，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/HP-Omen-Transcend-14-mini-gaming-laptop-leaks-with-ARM-chip.1485390.0.html">https://www.notebookcheck.net/HP-Omen-Transcend-14-mini-gaming-laptop-leaks-with-ARM-chip.1485390.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布】同德发布 Ryzen AI Max+ 395 迷你主机，最高128GB统一内存</title>
+      <link>https://www.notebookcheck.net/Palit-reveals-three-new-AMD-powered-mini-PCs-with-up-to-Ryzen-AI-Max-395-and-128-GB-RAM.1484964.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-22-06</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>同德发布 XTR Station 395 与 XTR Station 395 ELITE，两款均搭载 AMD Ryzen AI Max+ 395，具备16个 Zen 5 核心、最高5.1GHz、50 TOPS NPU 和40个计算单元的 Radeon 8060S 核显。标准版配备64GB LPDDR5X统一内存和1TB PCIe 4.0 SSD，ELITE 版提升至128GB内存和2TB SSD。另有一款 ENT A3 入门主机，采用 Ryzen 5 3500U、16GB DDR4-2400 和512GB PCIe 3.0 SSD，可同时驱动三台4K 60Hz显示器。三款产品均未公布售价与上市时间。 为什么值得关注：128GB统一内存使这类 x86 迷你主机适合本地大模型、视频制作和小型工作站；但价格、持续功耗和散热表现仍是决定其竞争力的关键。（发布日期：2026年12月21日，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Palit-reveals-three-new-AMD-powered-mini-PCs-with-up-to-Ryzen-AI-Max-395-and-128-GB-RAM.1484964.0.html">https://www.notebookcheck.net/Palit-reveals-three-new-AMD-powered-mini-PCs-with-up-to-Ryzen-AI-Max-395-and-128-GB-RAM.1484964.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商预热】MSI MEG Z990 ACE 主板亮相</title>
+      <link>https://videocardz.com/newz/msi-teases-meg-z990-ace-motherboard-for-intel-nova-lake-cpus</link>
+      <guid isPermaLink="false">hardware-2026-12-22-05</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>MSI 预热面向 Intel Nova Lake-S 的 MEG Z990 ACE 主板，这是现有 Z890 ACE 的继任型号。此前 MSI 已展示 MAG Z990 TOMAHAWK WIFI7 与 MPG Z990 CARBON WIFI7，此次确认高端 MEG 系列也将进入 LGA1954 平台。新主板重新设计了 VRM、芯片组和 M.2 散热装甲，完整规格预计在 CES 2027 公布。 为什么值得关注：MSI、技嘉、铭瑄等厂商密集预热 Z990，说明 Nova Lake-S 平台已进入发布前准备阶段。但在 Intel 公布 CPU 型号、功耗和内存支持前，不宜仅凭主板外观判断升级价值。（发布日期：2026年12月21日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/msi-teases-meg-z990-ace-motherboard-for-intel-nova-lake-cpus">https://videocardz.com/newz/msi-teases-meg-z990-ace-motherboard-for-intel-nova-lake-cpus</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商上架｜后续进展】MSI 也推出 RTX 3070 Ti VENTUS PLUS</title>
+      <link>https://videocardz.com/newz/msi-lists-new-geforce-rtx-3070-ti-ventus-plus-cards-based-on-ga102-gpu</link>
+      <guid isPermaLink="false">hardware-2026-12-22-04</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>MSI 在全球官网列出 GeForce RTX 3070 Ti VENTUS 3X PLUS 8G 与 OC 版，两款额定功耗均为 320W，高于原版 VENTUS 的290W。德国零售商已列出 OC 版，含税价格分别为620欧元和664.90欧元，但尚未确认库存。MSI 也未确认新卡使用的 GPU 型号和正式开售时间；报道根据近期多家厂商的同类产品判断，它可能同样采用 GA102 芯片。 为什么值得关注：耕升、技嘉之后，MSI 也加入 RTX 3070 Ti 重新上架行列，说明库存芯片清理正在扩大。但620欧元以上的价格对8GB显存旧架构显卡并不便宜，购买前应与现款中端显卡实际成交价比较。（发布日期：2026年12月21日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/msi-lists-new-geforce-rtx-3070-ti-ventus-plus-cards-based-on-ga102-gpu">https://videocardz.com/newz/msi-lists-new-geforce-rtx-3070-ti-ventus-plus-cards-based-on-ga102-gpu</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】Linux 7.4 默认启用 AMD Radeon HDMI 2.1</title>
+      <link>https://videocardz.com/newz/linux-7-4-officially-released-with-amd-radeon-hdmi-2-1-support-enabled-by-default</link>
+      <guid isPermaLink="false">hardware-2026-12-22-03</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Linux 7.4 已于12月20日正式发布。开源 AMDGPU 驱动现在默认启用 HDMI 2.1 Fixed Rate Link（FRL），并支持 HDMI VRR、AMD FreeSync 与 Auto Low Latency Mode（ALLM）。新内核还加入 AMD IOMMU Performance Optimization，面向部分集成 GPU。 为什么值得关注：这对使用 Radeon 显卡连接高刷新率电视、4K高刷显示器或家庭影院设备的 Linux 用户最直接，可减少手动启用 HDMI 2.1 功能的需要。实际可用模式仍取决于显卡、线缆和显示设备。（内核发布日期：2026年12月20日；报道日期：2026年12月21日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/linux-7-4-officially-released-with-amd-radeon-hdmi-2-1-support-enabled-by-default">https://videocardz.com/newz/linux-7-4-officially-released-with-amd-radeon-hdmi-2-1-support-enabled-by-default</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【社区项目】FSR 4 多帧生成被移植到 RDNA 2、3、4 显卡</title>
+      <link>https://videocardz.com/newz/modder-brings-6x-fsr-4-ml-based-multi-frame-generation-to-three-radeon-generations-before-amd-does-calls-it-noexcuse</link>
+      <guid isPermaLink="false">hardware-2026-12-22-02</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>开发者发布名为 NoExcuse 的社区 Mod，尝试把基于机器学习的 FSR Frame Generation 4.0.2 多帧生成带到 RDNA 2、RDNA 3 与 RDNA 4 显卡，支持2倍至6倍固定倍率及根据显示器刷新率自动调整。演示平台为 RX 7800 XT，在1440p、FSR Quality 与 Anti-Lag 2 开启时运行《红色沙漠》。开发者还发布了 NoExcuse-SR，将 RDNA 4 的 FP8 超分辨率模型适配到 RDNA 2、3；其合成测试显示超分辨率执行时间最高减少40.9%。这些工具未经 AMD 官方支持，媒体也未独立验证。 为什么值得关注：它显示旧 Radeon 显卡在硬件上可能具备运行新帧生成算法的能力，但画质、延迟、稳定性和游戏兼容性仍需独立测试。安装第三方 Mod 前应备份游戏文件，并留意反作弊风险。（发布日期：2026年12月21日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/modder-brings-6x-fsr-4-ml-based-multi-frame-generation-to-three-radeon-generations-before-amd-does-calls-it-noexcuse">https://videocardz.com/newz/modder-brings-6x-fsr-4-ml-based-multi-frame-generation-to-three-radeon-generations-before-amd-does-calls-it-noexcuse</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布】联想百应 AI 主机 D50 上市，售价2,999元</title>
+      <link>https://www.notebookcheck.net/Lenovo-launches-new-AI-desktop-with-Ryzen-5-and-DDR4-RAM-for-under-450.1484549.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-22-01</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>联想在中国推出百应 AI 主机 D50，售价 2,999元。该机采用8L机箱，搭载 AMD Ryzen 5 3500U、16GB DDR4内存和500GB SSD；处理器为4核8线程，最高加速3.7GHz，集成 Radeon Vega 8 核显，本身没有专用 NPU。联想为其预装面向中小企业的百应 Claw AI 智能体平台。海外上市计划尚未公布。 为什么值得关注：它的硬件规格明显偏向低成本办公，卖点主要在预装软件与整机服务，而不是本地 AI 算力。购买前应确认智能体功能是否依赖云端、后续订阅费用以及三年保修的具体范围。（发布日期：2026年12月21日，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Lenovo-launches-new-AI-desktop-with-Ryzen-5-and-DDR4-RAM-for-under-450.1484549.0.html">https://www.notebookcheck.net/Lenovo-launches-new-AI-desktop-with-Ryzen-5-and-DDR4-RAM-for-under-450.1484549.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体实测】联想 ThinkBook 14 同时采用长鑫内存与长江存储 SSD</title>
+      <link>https://www.notebookcheck.net/China-memory-Lenovo-ThinkBook-14-first-mainstream-laptop-reviewed-with-CXMT-RAM-and-YMTC-SSD.1484622.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-21-08</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Notebookcheck 在评测联想 ThinkBook 14 G10 IWC 时发现，该机同时使用 长鑫存储（CXMT）DRAM 和 长江存储（YMTC）SSD。报道称，这是该媒体评测过的主流品牌笔记本中，首次同时出现中国厂商的内存与固态硬盘；上一代 ThinkBook 14 G9 已使用长江存储 SSD，但内存仍来自三星。报道认为，2025年末开始的内存短缺为中国存储厂商进入主流 PC 供应链创造了机会。 为什么值得关注：这不只是单个型号的物料变化，而是品牌厂商开始把国产 DRAM、NAND 作为正式供应来源。后续关键在于长期稳定性、固件支持、售后更换政策，以及不同地区销售版本是否使用相同物料。（发布日期：2026年12月20日，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/China-memory-Lenovo-ThinkBook-14-first-mainstream-laptop-reviewed-with-CXMT-RAM-and-YMTC-SSD.1484622.0.html">https://www.notebookcheck.net/China-memory-Lenovo-ThinkBook-14-first-mainstream-laptop-reviewed-with-CXMT-RAM-and-YMTC-SSD.1484622.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布】华擎推出 DDR4 版 B760 主板，保留 PCIe 5.0 显卡插槽</title>
+      <link>https://www.ithome.com/1/044/832.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-21-07</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>华擎在日本市场推出 B760 Pro RS/D4 Gen5 WiFi 与 B760M Pro RS/D4 Gen5 WiFi，分别为 ATX 与 Micro-ATX 板型。两款主板采用 LGA1700 插槽，支持第12至14代 Intel Core 处理器，配备四条 DDR4 插槽，最高128GB内存；同时提供 PCIe 5.0 x16 显卡插槽。B760 版本有三个 PCIe 4.0 x4 M.2 接口，B760M 版本有两个；两者均提供四个 SATA、Wi-Fi 6E、蓝牙5.3和2.5GbE网口。 为什么值得关注：在 DDR5 价格高企时，保留现有 DDR4 内存、只升级 CPU 与显卡可以显著降低换平台成本。不过 LGA1700 已无后续桌面 CPU 升级路线，适合明确以性价比为优先的用户。（发布日期：2026年12月20日，来源：IT之家）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/044/832.htm">https://www.ithome.com/1/044/832.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布】铭瑄 Arc Pro B65 Super 32G Turbo 上市信息公布</title>
+      <link>https://finance.sina.cn/tech/2026-12-20/detail-inkeufmy3611404.d.html?vt=4</link>
+      <guid isPermaLink="false">hardware-2026-12-21-06</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>铭瑄推出 Intel Arc Pro B65 Super 32G Turbo，采用20个 Xe2 核心、20个光追单元和160个 XMX AI 引擎，GPU 频率2680MHz，整卡功耗260W。显卡配备 32GB GDDR6 ECC 显存、256-bit位宽和608GB/s带宽，采用双槽涡轮散热与 PCIe 5.0 x16 接口，面向工作站多卡部署。显示输出包括一个 DP 2.1 UHBR20、两个 DP 2.1 UHBR10 和一个 HDMI 2.1a；公开报道未给出国内售价。 为什么值得关注：32GB ECC 显存和涡轮散热使它更适合多卡工作站、本地推理和专业渲染，而不是普通游戏。实际价值取决于驱动、软件兼容性、持续功耗释放和最终售价。（发布日期：2026年12月20日，来源：快科技报道转载）</p><p>来源：</p><ul><li><a href="https://finance.sina.cn/tech/2026-12-20/detail-inkeufmy3611404.d.html?vt=4">https://finance.sina.cn/tech/2026-12-20/detail-inkeufmy3611404.d.html?vt=4</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【爆料】Intel Nova Lake 或限制 eCLK 超频范围</title>
+      <link>https://videocardz.com/newz/intel-nova-lake-reportedly-drops-soc-base-clock-overclocking-support</link>
+      <guid isPermaLink="false">hardware-2026-12-21-05</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>爆料者 Jaykihn 称，Intel Nova Lake 将锁定内部 BCLK，外部时钟发生器 eCLK 只能影响计算模块中的性能核、能效核、Ring 总线和 L3 缓存；SoC Fabric、核显与低功耗核心将固定在100MHz参考时钟。报道还称，Z990 与 Z970 都支持 CPU 和内存超频，但只有 Z990 支持基础时钟超频。以上信息未经 Intel 确认。 为什么值得关注：如果属实，Nova Lake 的超频方式会比 Arrow Lake 更受限制，主板是否带独立时钟发生器也将成为高端型号的重要区别。普通用户更应关注倍频、电压和内存超频能力，而非只看 BCLK 功能。（发布日期：2026年12月20日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/intel-nova-lake-reportedly-drops-soc-base-clock-overclocking-support">https://videocardz.com/newz/intel-nova-lake-reportedly-drops-soc-base-clock-overclocking-support</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商回应】AMD 调查新驱动视频播放异常</title>
+      <link>https://videocardz.com/newz/amd-investigates-video-playback-issues-affecting-its-latest-radeon-driver</link>
+      <guid isPermaLink="false">hardware-2026-12-21-04</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>AMD Adrenalin 26.12.1 驱动发布后，部分 Radeon RX 6000 与 RX 7000 用户报告硬件加速视频播放出现卡顿，或反复播放同一段一至两秒画面，而音频仍正常。AMD 代表已在 Reddit 回应，称其 Vanguard 测试项目中的 RDNA 3 用户也遇到了类似的 Firefox 视频循环问题。报道称，回退到 Adrenalin 26.11.2 后，开启硬件加速的视频播放可恢复正常。 为什么值得关注：如果你的 RX 6000/7000 显卡在更新驱动后出现视频异常，优先回退驱动比排查浏览器或显示器更有效。AMD 尚未公布修复版本和具体受影响范围。（发布日期：2026年12月20日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/amd-investigates-video-playback-issues-affecting-its-latest-radeon-driver">https://videocardz.com/newz/amd-investigates-video-playback-issues-affecting-its-latest-radeon-driver</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【渠道开售】蚂蚁电竞 4K 240Hz RGB OLED 显示器售价5,499元</title>
+      <link>https://videocardz.com/newz/antgamer-ant272tue-launches-with-lg-displays-rgb-stripe-oled-panel</link>
+      <guid isPermaLink="false">hardware-2026-12-21-03</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>蚂蚁电竞 ANT272TUE 已在国内京东开售，限时价格为 5,499元，低于此前公布的6,999元。该显示器采用26.5英寸 LG Display Tandem OLED 面板，分辨率3840×2160、刷新率240Hz，并使用 RGB Stripe 子像素排列而非带白色子像素的传统 WOLED 结构。海外上市计划尚未公布。 为什么值得关注：RGB Stripe 有助于改善 OLED 显示文字时的彩边，4K 240Hz 则同时覆盖办公清晰度与高刷游戏。购买前仍需确认接口带宽、HDR 亮度、烧屏保修和面板校准表现。（开售日期：2026年12月18日；报道日期：2026年12月20日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/antgamer-ant272tue-launches-with-lg-displays-rgb-stripe-oled-panel">https://videocardz.com/newz/antgamer-ant272tue-launches-with-lg-displays-rgb-stripe-oled-panel</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【渠道促销】日本零售商逆势降价 RX 9060 XT 16GB</title>
+      <link>https://videocardz.com/newz/japanese-retailer-responds-to-rumored-january-radeon-rx-9000-price-hikes-by-slashing-prices-rx-9060-xt-16gb-for-just-247</link>
+      <guid isPermaLink="false">hardware-2026-12-21-02</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>面对2027年1月 Radeon 显卡可能涨价的传闻，日本零售商 Applied 反而推出圣诞促销：华硕 PRIME RX 9060 XT 16GB 售价39,800日元，约合247美元；华硕 PRIME RX 9070 XT OC 售价149,800日元，约929美元；开箱版华擎 RX 9070 XT Steel Legend 售价139,800日元，约867美元。报道称，RX 9060 XT 与开箱版 RX 9070 XT 在数小时内售罄。1月涨价及 GDDR6 成本上涨约20%仍属于供应链传闻，AMD 未确认。 为什么值得关注：这说明零售价格仍受库存和门店策略影响，传闻中的成本上涨不会同步反映到所有地区。单店促销不能代表整体市场降价，但对近期购卡者而言，实际库存价格比传闻更重要。（发布日期：2026年12月20日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/japanese-retailer-responds-to-rumored-january-radeon-rx-9000-price-hikes-by-slashing-prices-rx-9060-xt-16gb-for-just-247">https://videocardz.com/newz/japanese-retailer-responds-to-rumored-january-radeon-rx-9000-price-hikes-by-slashing-prices-rx-9060-xt-16gb-for-just-247</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商公布】HP 34英寸 QD-OLED 商务显示器定价899美元</title>
+      <link>https://videocardz.com/newz/hps-first-34-inch-qd-oled-business-monitor-features-120hz-refresh-rate-and-costs-899</link>
+      <guid isPermaLink="false">hardware-2026-12-21-01</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>HP 公布 Series 7 Pro 734wx 的规格与上市信息，这是其首款34英寸 QD-OLED 商务显示器，采用 RGB V-Stripe 子像素排列和 Penta Tandem QD-OLED 面板，刷新率120Hz。HP 预计2027年1月通过美国官网销售，起价 899美元。 为什么值得关注：它把 QD-OLED 从游戏显示器进一步推向商务办公场景，RGB V-Stripe 有助于文字清晰度；但120Hz定位也说明其重点是色彩、对比度和办公体验，而非电竞高刷。（发布日期：2026年12月20日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/hps-first-34-inch-qd-oled-business-monitor-features-120hz-refresh-rate-and-costs-899">https://videocardz.com/newz/hps-first-34-inch-qd-oled-business-monitor-features-120hz-refresh-rate-and-costs-899</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【渠道数据】中国显卡11月出货量同比下降约56%</title>
+      <link>https://pccentral.net/china-gpu-shipments-drop-56-percent-november-2026/</link>
+      <guid isPermaLink="false">hardware-2026-12-20-08</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>ChannelGate 数据显示，2026年11月中国大陆显卡渠道出货量环比下降约22%、同比下降约56%。报道将原因归结为显卡价格过高、RTX 50系列供应有限以及终端需求疲弱；七彩虹仍是出货量最高的国内品牌，技嘉和华硕分列第二、第三。ChannelGate 预计，显卡供应偏紧至少持续到2027年第一季度。 为什么值得关注：出货量大跌并不等于价格会马上下降，它同时反映渠道进货意愿和消费者购买意愿都在减弱。近期装机仍应比较实际成交价，而不是只看厂商建议价或库存状态。（发布日期：2026年12月19日，来源：PC Central）</p><p>来源：</p><ul><li><a href="https://pccentral.net/china-gpu-shipments-drop-56-percent-november-2026/">https://pccentral.net/china-gpu-shipments-drop-56-percent-november-2026/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布】日本游戏整机开始使用“认证再生内存”</title>
+      <link>https://www.digitaltrends.com/computing/memory-shortage-new-gaming-pcs-used-ram/</link>
+      <guid isPermaLink="false">hardware-2026-12-20-07</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>日本厂商 Unitcom 旗下 LEVEL∞ 推出 ZETA DIVISION 联名游戏主机，整机中的内存采用经过公司标准检测的 16GB DDR4-3200 认证再生内存，CPU、显卡和 SSD 仍为全新配件。三款机型均搭载 Ryzen 7 5700X、B550主板和500GB NVMe SSD，分别配备 RTX 3050、RTX 3060 12GB 与 RTX 5060，售价为179,800日元、214,800日元和224,800日元。 为什么值得关注：这说明内存涨价已经迫使整机厂商改变物料策略。不过三款机器都只有单条16GB内存，无法组成双通道；购买时还应确认再生内存的保修范围和更换政策。（厂商宣布日期：2026年12月18日；报道日期：2026年12月19日，来源：Digital Trends）</p><p>来源：</p><ul><li><a href="https://www.digitaltrends.com/computing/memory-shortage-new-gaming-pcs-used-ram/">https://www.digitaltrends.com/computing/memory-shortage-new-gaming-pcs-used-ram/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商公布】HP 下一代 EliteBook 与 ZBook 曝光，最高64GB LPDDR5X-9600</title>
+      <link>https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/</link>
+      <guid isPermaLink="false">hardware-2026-12-20-06</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>HP 公布2027年 EliteBook X 与 ZBook 新品信息：Intel 版本将采用 Core Ultra Series 4，NPU 算力最高70 TOPS，部分页面还提到85 TOPS；最高配备 64GB LPDDR5X-9600 板载内存，并提供 PCIe 5.0 SSD 选项。EliteBook X Flip G3i 预计2027年3月上市。AMD 版本则采用 Ryzen AI 500，ZBook 机型预计2027年2月推出，其他型号计划在2027年夏季上市。 为什么值得关注：9600 MT/s 板载内存和更高 NPU 算力显示，下一代商务本的竞争重点正在从 CPU 核心数转向内存带宽与本地 AI 性能。但内存为板载设计，购买时需要一次选足容量。（发布日期：2026年12月19日，来源：Wccftech）</p><p>来源：</p><ul><li><a href="https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/">https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商上架｜后续进展】技嘉 RTX 3070 Ti Rev. 2.0 出现在欧洲渠道</title>
+      <link>https://videocardz.com/newz/gigabyte-officially-relaunches-geforce-rtx-3070-ti-gaming-oc-with-ga102-gpu</link>
+      <guid isPermaLink="false">hardware-2026-12-20-05</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>继耕升在中国市场推出 RTX 3070 Ti 后，技嘉 GeForce RTX 3070 Ti GAMING OC 8G Rev. 2.0 也出现在欧洲零售渠道。该卡具备6,144个 CUDA 核心、1830MHz加速频率、8GB GDDR6X显存和256-bit位宽，需要两个8-pin供电接口。法国零售商标价707欧元但暂无库存，德国经销商预计12月28日到货；其背板设计与 RTX 3080 Ti GAMING OC 相同，报道据此判断它可能采用 GA102 GPU。 为什么值得关注：这表明旧款 RTX 3070 Ti 的重新上架可能不只限于中国市场。但707欧元的价格明显偏高，且8GB显存已经成为限制，是否值得购买取决于最终成交价和保修。（发布日期：2026年12月19日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/gigabyte-officially-relaunches-geforce-rtx-3070-ti-gaming-oc-with-ga102-gpu">https://videocardz.com/newz/gigabyte-officially-relaunches-geforce-rtx-3070-ti-gaming-oc-with-ga102-gpu</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布】MSI 四款 QD-OLED 显示器改用 RGB Stripe，最高750Hz</title>
+      <link>https://pccentral.net/msi-qd-oled-monitors-rgb-stripe-subpixel-750hz/</link>
+      <guid isPermaLink="false">hardware-2026-12-20-04</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>MSI 公布四款 QD-OLED 显示器，全部采用 RGB Stripe 子像素排列，以改善传统 QD-OLED 的文字边缘彩边。31.5英寸 MPG OLED 322URDX36 支持4K 360Hz、2K 520Hz和1080p 680Hz多模式；两款26.5英寸 MAG 型号支持2K 400Hz、1080p 520Hz和720p 750Hz；49英寸超宽型号支持5120×1440 360Hz或低分辨率720Hz。较大尺寸型号配备 DisplayPort 2.1a UHBR20 和98W USB-C 供电。MSI 尚未公布售价与上市时间。 为什么值得关注：RGB Stripe 对办公文字显示比单纯提高刷新率更重要；多分辨率高刷模式则让同一台显示器兼顾3A游戏与竞技游戏。不过750Hz只在720p模式下实现，不能与原生分辨率刷新率混为一谈。（发布日期：2026年12月19日，来源：PC Central）</p><p>来源：</p><ul><li><a href="https://pccentral.net/msi-qd-oled-monitors-rgb-stripe-subpixel-750hz/">https://pccentral.net/msi-qd-oled-monitors-rgb-stripe-subpixel-750hz/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布】铭瑄 Z890 Vertex Pro 加入独立时钟发生器</title>
+      <link>https://videocardz.com/newz/maxsun-launches-z890-vertex-pro-motherboard-with-dedicated-clock-generator-for-overclocking</link>
+      <guid isPermaLink="false">hardware-2026-12-20-03</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>铭瑄发布 MS-iCraft Z890 Vertex Pro，面向 Intel LGA1851 平台和超频用户。新版加入独立时钟发生器，可进行外部 CPU BCLK 调节，并提供 SAFE MODE、BCLK+、BCLK- 三个实体按钮。主板保留8层 PCB、20+1+1相供电和双 DDR5 插槽，内存超频最高支持9200 MT/s；同时提供5GbE、Wi-Fi 7、两个 USB4 40Gbps 接口和九个 USB 10Gbps Type-A 接口。售价尚未公布。 为什么值得关注：双内存插槽和实体 BCLK 按钮明显面向极限超频，而非普通装机。LGA1851 已接近平台末期，购买前应确认它与现有 CPU、内存的兼容性及未来升级价值。（发布日期：2026年12月19日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/maxsun-launches-z890-vertex-pro-motherboard-with-dedicated-clock-generator-for-overclocking">https://videocardz.com/newz/maxsun-launches-z890-vertex-pro-motherboard-with-dedicated-clock-generator-for-overclocking</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布】全汉推出内置电池的 ATX 电源</title>
+      <link>https://videocardz.com/newz/fsp-launches-atx-power-supplies-with-built-in-batteries-for-desktop-pcs</link>
+      <guid isPermaLink="false">hardware-2026-12-20-02</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>全汉发布 EnerXCube 450-M 与 550-M 两款 ATX 电源，额定功率分别为450W和550W，内部集成 115.2Wh 磷酸铁锂电池。厂商测试称，250W负载下可提供最长约25分钟备电，450W负载下约12分钟。两款产品还提供65W USB-C PD 输出，尺寸为190×150×86mm，效率为80 Plus铜牌；价格和欧美上市时间尚未公布。 为什么值得关注：它把小型 UPS 直接整合进电源，适合办公机、工业电脑和低功耗主机在断电时保存文件。但450W至550W功率不适合高性能游戏主机，190mm深度也需要确认机箱兼容性。（发布日期：2026年12月19日，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/fsp-launches-atx-power-supplies-with-built-in-batteries-for-desktop-pcs">https://videocardz.com/newz/fsp-launches-atx-power-supplies-with-built-in-batteries-for-desktop-pcs</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【渠道上架】神舟战神 T10 新增 RTX 5070 Ti 配置，售价10,999元</title>
+      <link>https://ytcjzk.com/en/article/12616</link>
+      <guid isPermaLink="false">hardware-2026-12-20-01</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>神舟战神 T10 在京东自营店新增配置，搭载 Intel Core i7-13650HX、RTX 5070 Ti Laptop 12GB、16GB DDR5内存和1TB PCIe 4.0 SSD，售价 10,999元。CPU 为14核20线程，最高睿频4.9GHz，性能释放约120W；显卡性能释放140W。屏幕为16英寸2560×1600、180Hz、100% sRGB，并提供双内存插槽、双 M.2 接口、Wi-Fi 7和 HDMI 2.1。 为什么值得关注：它的核心卖点是140W RTX 5070 Ti 与较低售价，短板则是16GB内存和较旧的 CPU 平台。后续自行升级到32GB内存后，整体配置会更均衡。（发布日期：2026年12月19日，来源：IT之家报道转载）</p><p>来源：</p><ul><li><a href="https://ytcjzk.com/en/article/12616">https://ytcjzk.com/en/article/12616</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>RX 9000 涨价据报推迟至 2027 年 1 月，GDDR6 成本或升约 20%【供应链消息，未经 AMD 证实】</title>
+      <link>https://ntgame.com/hardware/amd-gpu-price-hike-2027/</link>
+      <guid isPermaLink="false">hardware-2026-12-19-08</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12 月 18 日的最新渠道消息称，AMD 显卡合作伙伴决定暂缓 12 月的 RX 9000 系列成本与价格上调，先消化库存，调价可能改到 2027 年 1 月，届时幅度可能更大。此前供应链报道称，GDDR6 供货报价可能由约 50 美元升至约 60 美元，涨幅约 20%，GPU 与显存套件成本也可能同步上调；受影响的主要是 RX 9070 XT、RX 9070、RX 9070 GRE 和 RX 9060 XT 等 GDDR6 型号。 需要注意：显存成本涨约 20% 不等于显卡零售价涨 20%，各型号具体涨幅尚未公布，AMD 也未公开确认。短期看，12 月可能留有购卡窗口；但如果 1 月调价落地，16GB 型号的成本压力会更明显。（发布日期：2026-12-18，来源：NTGame 渠道消息汇总；RigDaily）</p><p>来源：</p><ul><li><a href="https://ntgame.com/hardware/amd-gpu-price-hike-2027/">https://ntgame.com/hardware/amd-gpu-price-hike-2027/</a></li><li><a href="https://rigdaily.tech/posts/amd-radeon-price-hike-in-january-2027-buy-an-rx-9000-gpu-now">https://rigdaily.tech/posts/amd-radeon-price-hike-in-january-2027-buy-an-rx-9000-gpu-now</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>DDR5 芯片现货价回落，但桌面内存套装仍贵【媒体汇总 TrendForce 数据】</title>
+      <link>https://thinkcomputers.org/even-with-server-memory-prices-down-retail-ddr5-keeps-climbing/</link>
+      <guid isPermaLink="false">hardware-2026-12-19-07</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>ThinkComputers 12 月 18 日汇总的数据显示，16Gb DDR5 芯片平均现货价已从 10 月底约 61.50 美元降至 12 月 16 日约 52.50 美元，跌幅约 14.6%；服务器 32GB DDR5 RDIMM 现货价也较 2026 年秋季高点明显回落。但 RDIMM 不能用于普通消费级主板，桌面 UDIMM 与零售套装价格传导滞后：报道引用的追踪数据显示，32GB DDR5-6000 套装均价约 680 美元，高于 10 月初约 640 美元，日本最便宜的 32GB 套装也由约 65,000 日元升至约 70,000 日元。 这意味着「内存降价」目前主要发生在服务器和现货端，装机用户还很难直接受益。TrendForce 预期 DRAM 合约价涨幅会在 2027 年放缓，并可能在 2027 年末转跌，但这仍是预测而非已发生的零售降价。（发布日期：2026-12-18，来源：ThinkComputers）</p><p>来源：</p><ul><li><a href="https://thinkcomputers.org/even-with-server-memory-prices-down-retail-ddr5-keeps-climbing/">https://thinkcomputers.org/even-with-server-memory-prices-down-retail-ddr5-keeps-climbing/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>疑似 AMD 22 核 Zen 6「Medusa Point」APU 曝光，集成 Radeon 960M【爆料/工程样品】</title>
+      <link>https://www.guru3d.com/story/amd-medusa-point-apu-surfaces-with-22-zen-6-cores-and-radeon-960m/</link>
+      <guid isPermaLink="false">hardware-2026-12-19-06</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Geekbench 中出现一颗疑似 AMD 下一代移动 APU 工程样品：22 核 44 线程，基础频率 2.4GHz，记录到的最高频率约 3.95GHz，Geekbench 6 单核 3,105 分、多核 21,277 分。报道推测其结构为 10 核 APU 芯片（4 个 Zen 6 + 6 个 Zen 6c）再加一颗 12 核 Zen 6 CCD；核显被识别为 Radeon 960M，最高约 2.8GHz，OpenCL 得分 27,046，架构可能仍为 RDNA 3.5，但这一点存在不同解读。 这条消息的价值在于显示 AMD 可能把移动旗舰核心数大幅推高；但它仍是工程样品，功耗上限未知，Geekbench 显示的 192MB L3 也被普遍认为是误读，实际可能为 64MB。零售名称、发布时间和最终频率均未获 AMD 确认，不能直接与现有产品做严格性能结论。（发布日期：2026-12-18，来源：Guru3D）</p><p>来源：</p><ul><li><a href="https://www.guru3d.com/story/amd-medusa-point-apu-surfaces-with-22-zen-6-cores-and-radeon-960m/">https://www.guru3d.com/story/amd-medusa-point-apu-surfaces-with-22-zen-6-cores-and-radeon-960m/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>耕升 RTX 3070 Ti 在中国上架，约 3,648 元，指向 2022 年库存芯片【渠道上架＋媒体报道】</title>
+      <link>https://chipdispatch.com/articles/gainward-resurrects-the-rtx-3070-ti-in-china-at-544</link>
+      <guid isPermaLink="false">hardware-2026-12-19-05</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>耕升 RTX 3070 Ti「追风 X3 OC」已出现在拼多多、京东等中国渠道，报道价格约 3,648 元。规格为 6,144 个 CUDA 核心、8GB GDDR6X、256-bit 位宽、19Gbps 显存，带宽约 608GB/s，基础/加速频率约 1,575/1,785MHz。更关键的是，这批卡据报使用原用于 RTX 3080 Ti 的 GA102 芯片，芯片日期码指向 2022 年第 14 周，显示它更像库存芯片清理，而非 NVIDIA 重新投产；另有报道称其功耗额定为 320W，高于原版 RTX 3070 Ti。 在当前显卡价格环境下，旧架构、8GB 显存的卡仍能卖到接近 RTX 5060 的价位，本身就说明中端供货与定价仍不健康。是否值得买要看实际游戏/生产力需求、保修和功耗，不能只看核心数。（发布日期：2026-12-18，来源：Chip Dispatch；WindowsForum 规格汇总）</p><p>来源：</p><ul><li><a href="https://chipdispatch.com/articles/gainward-resurrects-the-rtx-3070-ti-in-china-at-544">https://chipdispatch.com/articles/gainward-resurrects-the-rtx-3070-ti-in-china-at-544</a></li><li><a href="https://windowsforum.com/news/gainward-rtx-3070-ti-returns-in-china-with-rtx-3080-ti-chip-and-320w-power-rating.457584/">https://windowsforum.com/news/gainward-rtx-3070-ti-returns-in-china-with-rtx-3080-ti-chip-and-320w-power-rating.457584/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>铠侠将接手东芝菲律宾 SSD 制造业务，计划 2027 年 11 月完成【官方发布】</title>
+      <link>https://www.global.toshiba/ww/news/corporate/2026/12/news-20261218-01.html</link>
+      <guid isPermaLink="false">hardware-2026-12-19-04</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>东芝与铠侠 12 月 18 日宣布达成协议：东芝信息设备菲律宾公司（TIP）的 SSD 制造业务将先转入一家新公司，随后全部股份转让给铠侠，使其成为铠侠全资子公司；交易预计在完成必要程序后于 2027 年 11 月完成。官方未披露交易价格。铠侠表示，此举旨在稳定 SSD 制造与供应能力。 这不会立刻改变消费级 SSD 价格，但它把原本外包的数据中心/企业级 SSD 组装产能进一步收回铠侠体系内。在 AI 数据中心持续拉动企业级闪存需求的背景下，产能控制权本身就是供应稳定性的重要变量。（发布日期：2026-12-18，来源：东芝官方公告；铠侠公告（Business Wire））</p><p>来源：</p><ul><li><a href="https://www.global.toshiba/ww/news/corporate/2026/12/news-20261218-01.html">https://www.global.toshiba/ww/news/corporate/2026/12/news-20261218-01.html</a></li><li><a href="https://www.businesswire.com/news/home/20261217768265/en/Kioxia-to-Strengthen-SSD-Manufacturing-and-Supply-Capabilities-to-Capture-Accelerating-AI-Market-Growth">https://www.businesswire.com/news/home/20261217768265/en/Kioxia-to-Strengthen-SSD-Manufacturing-and-Supply-Capabilities-to-Capture-Accelerating-AI-Market-Growth</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Supermicro 发布 4U、最高 20PB 全闪存服务器【官方发布，48 小时内补充】</title>
+      <link>https://www.prnewswire.com/news-releases/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-for-ai-data-centers-302970107.html</link>
+      <guid isPermaLink="false">hardware-2026-12-19-03</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Supermicro 12 月 17 日发布 Petascale 全闪存存储服务器：4U 机箱内最高支持 160 块 U.2 NVMe SSD 加 4 块 E1.S SSD，使用 122TB 盘时原始容量最高约 20PB；平台采用 AMD EPYC 9005 系列处理器（最高 96 核）、12 个 DDR5 DIMM 插槽、3 个 PCIe 5.0 x16 插槽和双 10GbE 网络，最大功耗 3,200W。厂商宣称它可整合传统 42U HDD 机柜的容量，并减少最高 90% 的空间与功耗需求——这是厂商口径，实际收益取决于对比基线和盘型配置。 从硬件角度看，这条消息说明企业级 SSD 的单盘容量和整机密度已经把「一机柜 HDD」压缩到「一台 4U」量级；后续对消费市场的影响更多体现在大容量 NAND 产能分配，而非直接产品下放。（发布日期：2026-12-17，来源：Supermicro / PR Newswire）</p><p>来源：</p><ul><li><a href="https://www.prnewswire.com/news-releases/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-for-ai-data-centers-302970107.html">https://www.prnewswire.com/news-releases/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-for-ai-data-centers-302970107.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>半高 RX 9050 8GB 公布日本售价，12 月 25 日开售【厂商/渠道公布】</title>
+      <link>https://videocardz.com/newz/radeon-rx-9050-8gb-low-profile-launches-in-japan-for-296</link>
+      <guid isPermaLink="false">hardware-2026-12-19-02</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Crowxis 公布了基于 PowerColor 设计的 Radeon RX 9050 8GB Low Profile 日本上市信息：12 月 25 日开售，预计含税价 47,800 日元（约 296 美元）。该卡采用 Navi 44 GPU、1,024 个流处理器和 8GB GDDR6，尺寸约 205 × 69 × 40mm，占双槽，需要单个 8-pin 供电，建议电源 400W，并提供 DisplayPort 2.1a 与 HDMI 2.1b 输出。 半高卡的关键不只是性能，而是能否塞进小机箱并满足供电条件；这张卡仍需 8-pin 外接供电，对部分品牌机/HTPC 升级并不算「即插即用」。其他市场价格与上市时间尚未确认。（发布日期：2026-12-18，来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/radeon-rx-9050-8gb-low-profile-launches-in-japan-for-296">https://videocardz.com/newz/radeon-rx-9050-8gb-low-profile-launches-in-japan-for-296</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>华硕 540Hz OLED 电竞显示器实测：动态表现强，但 1080p 与 699 美元是硬伤【媒体实测】</title>
+      <link>https://www.guru3d.com/review/asus-rog-strix-xg259qwpg-ace-review/</link>
+      <guid isPermaLink="false">hardware-2026-12-19-01</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Guru3D 12 月 18 日评测了 ASUS ROG Strix OLED XG259QWPG Ace：24.5 英寸 Tandem WOLED、1920×1080、原生 540Hz、标称 0.02ms GtG，美国售价 699 美元。实测认为其运动清晰度和 OLED 对比度非常突出，SDR 最大亮度约 345 尼特；但默认 FPS1 模式平均 Delta E 为 5.23、色彩准确性较差，切到 sRGB 模式后平均 Delta E 改善至 1.48。评测同时指出，约 90 PPI 的像素密度和 699 美元价格使它只适合极端追求刷新率的竞技玩家，普通用户更适合 27 英寸 2K 高刷方案。 这条实测的参考价值在于：540Hz OLED 已经能买到，但代价是分辨率、校准和价格三方面的明显取舍，不能只看刷新率数字。（发布日期：2026-12-18，来源：Guru3D 评测）</p><p>来源：</p><ul><li><a href="https://www.guru3d.com/review/asus-rog-strix-xg259qwpg-ace-review/">https://www.guru3d.com/review/asus-rog-strix-xg259qwpg-ace-review/</a></li></ul>]]></description>
+    </item>
     <item>
       <title>Radeon RX 9000 系列或在2027年1月再次涨价</title>
       <link>https://thinkcomputers.org/radeon-rx-9000-prices-could-climb-again-in-january-2027/</link>
