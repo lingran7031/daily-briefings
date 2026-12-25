@@ -5,8 +5,128 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻、电脑硬件新闻与事实热点简报合订本。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:31:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:30:51 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AMD EPYC 9006 SP8服务器CPU正式量产</title>
+      <link>https://money.udn.com/money/story/5612/9961092</link>
+      <guid isPermaLink="false">hardware-2026-12-25-08</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>AMD宣布新一代EPYC 9006 SP8服务器处理器正式量产，128核主力产品已达到量产就绪阶段，合作伙伴平台预计于2027年上半年陆续出货。该系列采用Zen 6架构，提供8至128核、130W至400W等不同功耗配置，支持单路和双路；每插槽配备8通道DDR5内存，并提供最高128条PCIe Gen 6 I/O通道。 AMD还把产品划分为面向多智能体隔离运行的“代理沙盒CPU”和负责数据库、应用及存储服务的通用型CPU。值得关注的是，服务器CPU正从单纯的通用计算部件，转向AI基础设施中负责任务调度、数据处理和系统协同的重要一环；不过，AMD所称相对Intel Xeon系统的性能／成本优势仍属于厂商口径，需等待第三方实测。（类型：厂商发布／媒体报道｜日期：2026年12月24日，来源：经济日报）</p><p>来源：</p><ul><li><a href="https://money.udn.com/money/story/5612/9961092">https://money.udn.com/money/story/5612/9961092</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>腾讯混元 Hy4.1 flash 开放权重：220B MoE、1M 上下文，带 INT4 版</title>
+      <link>https://hf-cdn.sufy.com/tencent/Hy4.1-flash</link>
+      <guid isPermaLink="false">ai-2026-12-25-07</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>腾讯在 Hugging Face、ModelScope、AtomGit 发布 Hy4.1 flash 及 INT4 量化版：总参 220B（含 63.5B Engram n-gram 表、155.5B 语言主干、0.43B ViT、0.85B DFly2.1 投机解码 drafter），每 token 激活约 12B（文本 11.3B+视觉 0.43B），文本+图像输入、1,048,576 token 上下文，首日有 vLLM/SGLang 支持。腾讯自报 OSWorld 2.1 电脑操作成功率 74.9%、较 Hy4 flash +6.8 个百分点，尚无独立复现；BF16 权重约 440.5GB、INT4 约 215.4GB，仍是多卡部署。许可证为 Tencent Hy License 1.0（基于 Apache 2.0，但年收入超 5000 万美元的 MaaS 或月活超 1 亿的产品需另行授权），API 定价据报与前代持平（输入 0.5 元、输出 2 元/百万 token）。（日期：2026-12-24，来源：模型卡镜像；发布梳理）</p><p>来源：</p><ul><li><a href="https://hf-cdn.sufy.com/tencent/Hy4.1-flash">https://hf-cdn.sufy.com/tencent/Hy4.1-flash</a></li><li><a href="https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/">https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>技嘉预热Z990 AORUS STEALTH DUO X ICE背插主板</title>
+      <link>https://www.ithome.com/1/047/019.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-25-07</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>技嘉AORUS公布Z990 AORUS STEALTH DUO X ICE主板预热，这是首款公开亮相的Intel 900系列背插主板，面向下一代Nova Lake-S处理器和LGA 1954插槽。主板采用ATX规格与银白色外观，仅设2条DDR5 UDIMM插槽，并可见2条全长PCIe插槽、多个M.2盘位及80数显诊断灯；主供电、前置USB-C 20Gbps、ARGB等非必需接口被移到PCB背面。 双内存插槽通常更有利于高频内存信号完整性，但也意味着容量扩展受限；背插设计还要求机箱预留对应开孔。完整供电、内存频率、价格和上市时间尚未公布，技嘉计划在2027年1月5日的CES 2027活动上进一步披露。（类型：厂商预热｜日期：2026年12月24日，来源：IT之家；VideoCardz）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/047/019.htm">https://www.ithome.com/1/047/019.htm</a></li><li><a href="https://videocardz.com/newz/gigabyte-teases-z990-aorus-stealth-duo-x-motherboard-with-two-ddr5-slots-and-hidden-connectors">https://videocardz.com/newz/gigabyte-teases-z990-aorus-stealth-duo-x-motherboard-with-two-ddr5-slots-and-hidden-connectors</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 Agent-Venus 开源双规格多模态 Agent：125BA6B 与 35BA3B</title>
+      <link>https://github.com/inclusionAI/Agent-Venus</link>
+      <guid isPermaLink="false">ai-2026-12-25-06</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>蚂蚁 Venus 团队（inclusionAI）发布面向工具、文件、浏览器与桌面操作的多模态 MoE：Agent-Venus-125BA6B（基座 Qwen3.8-Flash-Next，125B/6B激活，256K 上下文）与 Agent-Venus-35BA3B（基座 Qwen4-35B-A3B，35B/3B激活）。厂商称 125B 版在 20 项能力基准中 17 项第一、10 项行为安全基准均分 85.6（35B 版 81.6），评测 harness 与 CSV 已开源，但无独立复现，且官方注明端到端 GPU 推理未验证。注意许可证分裂：35B 为 Apache 2.0，125B 为 Qwen Community License 1.0；125B BF16 需 4 卡张量并行示例部署。（日期：2026-12-23（权重上传，12-24 集中报道），来源：GitHub 仓库；发布梳理）</p><p>来源：</p><ul><li><a href="https://github.com/inclusionAI/Agent-Venus">https://github.com/inclusionAI/Agent-Venus</a></li><li><a href="https://poixeai.github.io/blog/posts/en/agent-venus-open-weights/">https://poixeai.github.io/blog/posts/en/agent-venus-open-weights/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Intel Core Ultra 9 4950K Geekbench成绩曝光</title>
+      <link>https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-beats-AMD-Zen-6-CPU-by-8-4-in-single-core-test.1486989.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-25-06</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>一款被识别为Intel Core Ultra 9 4950K的Nova Lake-S样本出现在Geekbench 6.7.1数据库中。记录显示其为28核配置，包括8个性能核、16个能效核和4个低功耗能效核，基础频率3.4GHz、最高频率5.4GHz，并配备36MB L3缓存；单核成绩为3,695，多核成绩为23,804。 按Notebookcheck数据库换算，该样本单核比Core Ultra 9 285K高约13.3%，多核高约9.8%；但它在多核测试中仍略低于Core Ultra 7 270K Plus。测试平台、功耗限制、内存频率和散热条件均未完整披露，而且这不是大缓存版本，因此只能视为CES前的前瞻信号，不能据此判断零售版的游戏或生产力性能。（类型：未经证实的爆料／样本跑分｜日期：2026年12月24日，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-beats-AMD-Zen-6-CPU-by-8-4-in-single-core-test.1486989.0.html">https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-beats-AMD-Zen-6-CPU-by-8-4-in-single-core-test.1486989.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Tiiny OpenFrogNano-4B：4B 编码 Agent 全栈开源，SWE-bench Verified 自报 61.33%</title>
+      <link>https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/</link>
+      <guid isPermaLink="false">ai-2026-12-25-05</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Tiiny 以 Qwen3.5-4B 为起点、仅用可执行测试的 Loop RL（无 SFT、无教师轨迹蒸馏）训练 3 轮、794 个合成任务，发布顺序 checkpoint、任务集及 OpenFrogNano-RL/TaskPilot/Hermes 代码，Apache 2.0。厂商口径（128K 上下文、最多 150 轮、avg@3）：SWE-bench Verified 40.73%→61.33%（+20.60pp），SWE-bench Pro V2 51.61%，高于同 harness 下微软 FrogNano-4B-2609 的 49.22%；数字未经独立确认，但完整训练管线开源使复现门槛明显低于只放权重的同类工作。（日期：2026-12-24，来源：InfoQ 报道；模型与评测明细）</p><p>来源：</p><ul><li><a href="https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/">https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/</a></li><li><a href="https://friendli.ai/models/Tiiny/OpenFrogNano-4B">https://friendli.ai/models/Tiiny/OpenFrogNano-4B</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>内存大客户合同延长至7年，但现货价格开始回落</title>
+      <link>https://biz.chosun.com/en/en-it/2026/12/24/2BBPVTIN6FB53ASQSR7L35AURU/</link>
+      <guid isPermaLink="false">hardware-2026-12-25-05</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>据韩国媒体报道，三星电子与SK hynix的部分大客户正把内存供应合同从5年延长到7年，或在原有5年合同上再续2年，显示AI服务器和大型终端厂商仍在提前锁定产能。与此同时，内存现货价格已出现松动：TrendForce数据显示，16Gb DDR5现货均价在12月有所下降，512Gb TLC NAND晶圆价格也明显回落。 但现货走弱并不等于零售内存马上降价。TrendForce预计，2027年第一季度主流DRAM合约价仍将上涨3%–8%；NAND方面，消费级SSD、eMMC和UFS合约价可能率先下降，企业级SSD则大致持平。对装机用户而言，SSD可能比DDR5更早出现价格缓和，内存条零售价传导通常还会滞后数月。（类型：供应链消息／机构预测｜日期：2026年12月24日，来源：CHOSUNBIZ；Component Partner汇总TrendForce数据）</p><p>来源：</p><ul><li><a href="https://biz.chosun.com/en/en-it/2026/12/24/2BBPVTIN6FB53ASQSR7L35AURU/">https://biz.chosun.com/en/en-it/2026/12/24/2BBPVTIN6FB53ASQSR7L35AURU/</a></li><li><a href="https://componentpartner.com/blog/ram-prices-2027">https://componentpartner.com/blog/ram-prices-2027</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Nous Hermes Agent v1.1.0：插件 SDK、批量电脑操作，并封禁技能投毒源</title>
+      <link>https://github.com/NousResearch/hermes-agent/releases</link>
+      <guid isPermaLink="false">ai-2026-12-25-04</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>开源个人 Agent Hermes 发布 v1.1.0（MIT，自 v1.0 约 9,880 次提交、850+ 贡献者）：新增 beta 版 Python 插件 SDK hermes_sdk，电脑操作可一次规划最多 16 次点击/按键再回看（官方单次匹配测试称办公任务耗时 191.3s→159.4s、估算 API 成本 $1.218→$0.989，样本很小），视频生成目录扩至 49 个 FAL 模型。更值得注意的是供应链收紧：不再从 skills.sh/ClawHub 搜索、安装或更新技能，并拒绝 72 个已撤销的恶意技能。（日期：2026-12-23，来源：GitHub Releases；版本说明梳理）</p><p>来源：</p><ul><li><a href="https://github.com/NousResearch/hermes-agent/releases">https://github.com/NousResearch/hermes-agent/releases</a></li><li><a href="https://hermes-agent-lab.com/releases/v1-1-0/">https://hermes-agent-lab.com/releases/v1-1-0/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>微软确认把原生NVMe驱动带到Windows 11</title>
+      <link>https://forums.tomshardware.com/threads/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-%E2%80%94-new-driver-ships-alongside-imp.3903590/</link>
+      <guid isPermaLink="false">hardware-2026-12-25-04</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>在Windows Server引入原生NVMe驱动后，微软确认正在把该驱动带到Windows 11。Tom’s Hardware称，早期测试显示新驱动可显著改善SSD性能并降低CPU占用；新驱动还将与针对伪SLC缓存SSD的改进一同面向Windows Insider用户推进。 这项变化的意义在于，Windows长期沿用的存储栈没有充分发挥NVMe的并行队列优势，高速PCIe 4.0／5.0 SSD尤其可能受限。不过目前公开信息仍不足以判断正式版推送时间、默认启用条件和旧SSD兼容性，实际收益也需要独立测试验证。（类型：厂商确认／媒体报道｜日期：2026年12月24日，来源：Tom’s Hardware）</p><p>来源：</p><ul><li><a href="https://forums.tomshardware.com/threads/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-%E2%80%94-new-driver-ships-alongside-imp.3903590/">https://forums.tomshardware.com/threads/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-%E2%80%94-new-driver-ships-alongside-imp.3903590/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenAI Agents SDK for Python v0.30.0：运行中转向 + 24 小时可恢复推理</title>
+      <link>https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering</link>
+      <guid isPermaLink="false">ai-2026-12-25-03</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>开源 SDK 新增 RunInputQueue：add_input() 把补充信息排到下一轮，steer() 可打断可安全重放的在途模型请求做纠偏（已启动的工具调用不会被中止），队列上限 64 条/64KiB，未消费输入只在内存、需自行持久化。另有 beta 版持久推理期限（最长 24 小时，超时 checkpoint 后可续跑）与护栏输入格式配置。升级注意：新 RunState schema 1.29 无法被 v0.29.0 读取，应先升级读取方 worker。（日期：2026-12-24，来源：发布梳理；API 细节）</p><p>来源：</p><ul><li><a href="https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering">https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering</a></li><li><a href="https://www.developersdigest.tech/blog/openai-agents-python-0-30-run-input-queue-persistent-reasoning-2026">https://www.developersdigest.tech/blog/openai-agents-python-0-30-run-input-queue-persistent-reasoning-2026</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>海光澄清深算四号仍处于客户验证与量产准备阶段</title>
+      <link>https://feng.ifeng.com/c/8z7P0qadgqK</link>
+      <guid isPermaLink="false">hardware-2026-12-25-03</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>海光信息在投资者互动平台表示，深算四号（DCU-4G）已于2026年12月15日正式发布，目前处于客户验证与量产准备阶段，并非已经大规模量产交付。公司披露的规格包括288GB显存、7.2TB/s显存带宽，原生支持FP16、FP8，并新增MXFP4、NVFP4计算能力，同时配套HySwitch 2.0高速互连交换芯片。 从硬件角度看，288GB容量有助于承载更大模型和更长上下文，但量产进度还取决于HBM供应、良率、客户适配和软件生态。现阶段应把厂商公布的算力与集群能力视为发布口径，等待客户部署和独立基准测试。（类型：公司公开回复｜日期：2026年12月24日，来源：凤凰网转载格隆汇消息）</p><p>来源：</p><ul><li><a href="https://feng.ifeng.com/c/8z7P0qadgqK">https://feng.ifeng.com/c/8z7P0qadgqK</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 Ling-Harness 开源：面向数小时长编码任务的终端 Agent</title>
+      <link>https://imasters.com/tecnologia/ant-group-opens-ling-harness-terminal-coding-agent</link>
+      <guid isPermaLink="false">ai-2026-12-25-02</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>inclusionAI 以 MIT 许可证发布终端编码 Agent Ling-Harness（衍生自 pi 项目），目标是数小时、多文件、多次上下文压缩的长任务，把恢复、压缩、委派与可选验证做进代码而非依赖模型自觉；支持交互终端、headless、RPC 服务与 SDK 嵌入，预编译包覆盖 macOS/Linux/Windows 的 x64/arm64 且自带运行时，shell 命令默认超时 600 秒。明确短板：无内置权限系统，文件/进程/网络/凭据访问与启动用户同权，建议在容器或沙箱中试用。（日期：2026-12-24，来源：发布报道；项目梳理）</p><p>来源：</p><ul><li><a href="https://imasters.com/tecnologia/ant-group-opens-ling-harness-terminal-coding-agent">https://imasters.com/tecnologia/ant-group-opens-ling-harness-terminal-coding-agent</a></li><li><a href="https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs">https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>FEVM FNPH1超薄迷你主机开售，起价7,499元</title>
+      <link>https://www.ithome.com/1/046/662.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-25-02</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>FEVM FNPH1迷你主机已在电商平台销售，机身尺寸为120×175×20mm，重量456g，搭载Intel Core Ultra X7 358H，最高性能释放45W。它提供板载LPDDR5X内存、3个M.2 2280 PCIe插槽，其中包括Gen5×4、Gen4×4和Gen4×2，并配备Wi-Fi 7、蓝牙5.4、双USB-C 40Gbps、HDMI 2.1、DisplayPort 2.1、10GbE、2.5GbE和OCuLink接口。 国行共7档配置，32GB LPDDR5X-8533无硬盘版起价7,499元；64GB LPDDR5X-9600版本起价10,899元，最高64GB＋4TB版为14,599元。它的看点是把三盘位、万兆网口和OCuLink塞进2cm厚机身，但板载内存不可升级，且高负载下的持续功耗、噪音和SSD温度仍需实测。（类型：产品上市｜日期：2026年12月24日，来源：IT之家）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/046/662.htm">https://www.ithome.com/1/046/662.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Anthropic OSS Scanner 两月结果：85,077 份报告、21,337 个问题已被修复</title>
+      <link>https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</link>
+      <guid isPermaLink="false">ai-2026-12-25-01</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Anthropic 公布免费 opt-in 开源漏洞扫描服务 OSS Scanner 的阶段结果（数据截至 12-15）：594 个项目入驻，发送 85,077 份带建议补丁的报告，维护者已修复 21,337 个（约 25%）；12,253 个 critical/high 中修复 4,378 个（36%），中位修复时间 6.6 天（高危 4.7 天），估算 API 成本 870 万美元、约 79 美元/份。12 月版在相同代码库上发现 734 个漏洞、约为初版 369 个的两倍；新增 GitHub 私有 Security Advisory 投递、严重程度阈值与依赖风险通知。注意报告未经人工审核、重复运行结果约有 11% 波动，应作信号而非门禁。（日期：2026-12-22 更新，2026-12-24 集中报道，来源：SecurityWeek 报道；数据梳理）</p><p>来源：</p><ul><li><a href="https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/">https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</a></li><li><a href="https://helloaitech.com/blog/anthropic-oss-scanner">https://helloaitech.com/blog/anthropic-oss-scanner</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Crowxis推出单槽半高Arc A380显卡</title>
+      <link>https://www.ithome.com/1/046/779.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-25-01</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>日本PC硬件企业CFD旗下Crowxis推出Intel Arc A380显卡CXI-A380-6G/SF/LP/BK，尺寸仅146×69×18mm，采用单槽、半长设计，并附带半高挡板。显卡配备6GB GDDR6显存，GPU加速频率2,000MHz，显存等效速率15.5Gbps，提供1个DisplayPort和1个HDMI接口，无需外接供电，系统电源需求为350W；预计含税零售价47,800日元，约合人民币1,982元。 A380本身并非性能取向产品，但这种罕见的单槽半高形态适合小型服务器、迷你主机和多屏办公机。购买前仍需确认机箱挡板高度、PCIe插槽空间及Intel驱动对目标软件的兼容性。（类型：产品发布｜日期：2026年12月24日，来源：IT之家）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/046/779.htm">https://www.ithome.com/1/046/779.htm</a></li></ul>]]></description>
+    </item>
     <item>
       <title>GLM-5.4 开放权重：754B Loop Transformer，许可门槛当天收紧</title>
       <link>https://huggingface.co/zai-org/GLM-5.4</link>
@@ -2286,126 +2406,6 @@
       <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
       <category>电脑硬件新闻</category>
       <description><![CDATA[<p>散热新品：SilverStone 发布 Hailstone 420 一体水冷：11 月 17 日发布，420mm 冷排配 3 个 140mm 风扇，厂商标称支持最高 450W TDP，铜冷头覆盖 Threadripper PRO 等大面积顶盖，兼容 AM5/AM4 与 LGA1851/LGA1700 等接口；散热能力为厂商标称，未经独立验证。来源：Guru3D —</p><p>来源：</p><ul><li><a href="https://www.guru3d.com/archive/202611">https://www.guru3d.com/archive/202611</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>OpenAI 推出医疗智能体，可直接操作电子病历界面</title>
-      <link>https://kimkj.com/en/daily-briefing-en/?mod=document&amp;uid=22001</link>
-      <guid isPermaLink="false">ai-2026-11-18-11</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>11 月 17 日消息：该智能体能像人一样点击、输入，直接操作缺乏 API 的电子病历系统与保险公司门户，把 AI 助手推进到医院日常工作流；目前仍处公司内部测试与规划阶段，公开的效能数字尚未经独立验证。（来源：KimKJ 11 月 17 日晚间综合报告）</p><p>来源：</p><ul><li><a href="https://kimkj.com/en/daily-briefing-en/?mod=document&amp;uid=22001">https://kimkj.com/en/daily-briefing-en/?mod=document&amp;uid=22001</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>（传闻，未证实）Intel 下一代 Razor Lake 或为 12 个 P 核加 4 个低功耗核设计</title>
-      <link>https://www.guru3d.com/archive/202611</link>
-      <guid isPermaLink="false">hardware-2026-11-18-11</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>（传闻，未证实）Intel 下一代 Razor Lake 或为 12 个 P 核加 4 个低功耗核设计：11 月 16 日爆料称，Razor Lake 桌面处理器将采用 12 个性能核、4 个低功耗核与 bLLC 大缓存，基于 18A 工艺；Intel 未证实该产品、名称与平台。注意与 11 月 10 日简报推送的另一条传闻（Razor Lake-S 推迟至 2028 年）不同，两条均为爆料人消息。来源：Guru3D —</p><p>来源：</p><ul><li><a href="https://www.guru3d.com/archive/202611">https://www.guru3d.com/archive/202611</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>莫迪在东盟峰会提议对东盟游客实行免费电子签证，并推出海上合作计划</title>
-      <link>https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-november-18-2026-ms-dhoni-retires-ipl-becomes-csk-mentor-2027-season-10966619/</link>
-      <guid isPermaLink="false">hotspots-2026-11-18-11</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>印度总理莫迪17日在马尼拉出席东盟—印度峰会和东亚峰会，提出一系列加强与东盟在海事安全、核能、关键矿产、技术和教育领域合作的倡议。来源：印度快报、经济时报</p><p>来源：</p><ul><li><a href="https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-november-18-2026-ms-dhoni-retires-ipl-becomes-csk-mentor-2027-season-10966619/">https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-november-18-2026-ms-dhoni-retires-ipl-becomes-csk-mentor-2027-season-10966619/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>英国四大监管机构联合致信政府，要求收紧个人 AI 智能体监管</title>
-      <link>https://www.computerweekly.com/news/366654742/UK-regulators-call-for-tight-control-of-personal-AI-agents</link>
-      <guid isPermaLink="false">ai-2026-11-18-10</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>竞争与市场管理局、金融行为监管局、信息专员办公室与 Ofcom 于 11 月 17 日联名致信英国财政大臣与 AI 部门大臣，称个人 AI 智能体即将大规模上市，企业必须履行竞争、消费者、数据保护、在线安全与金融服务等现有法律义务，智能体的自主性不减免部署方的责任；这是四机构 10 月 30 日联合警告后的进一步施压。（来源：Computer Weekly）</p><p>来源：</p><ul><li><a href="https://www.computerweekly.com/news/366654742/UK-regulators-call-for-tight-control-of-personal-AI-agents">https://www.computerweekly.com/news/366654742/UK-regulators-call-for-tight-control-of-personal-AI-agents</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>NAND 拐点预期提前至 2027 年二季度</title>
-      <link>https://www.trendforce.com/news/2026/11/17/news-nand-spot-prices-reverse-course-sliding-20-in-2-weeks-amid-weak-consumer-demand-ymtc-competition/</link>
-      <guid isPermaLink="false">hardware-2026-11-18-10</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>NAND 拐点预期提前至 2027 年二季度：TrendForce 11 月 17 日称，中国云厂商大幅削减 2027 年企业级 SSD 订单，NAND 合约价转跌的时间由此提前一个季度至 2027 年 4–6 月；512Gb TLC 晶圆现货价 11 月 9 日为 14.267 美元，三周跌 23.3%。但企业级 SSD 合约价四季度仍预计上涨 15%–20%，消费级与企业级走势分化。来源：TrendForce —</p><p>来源：</p><ul><li><a href="https://www.trendforce.com/news/2026/11/17/news-nand-spot-prices-reverse-course-sliding-20-in-2-weeks-amid-weak-consumer-demand-ymtc-competition/">https://www.trendforce.com/news/2026/11/17/news-nand-spot-prices-reverse-course-sliding-20-in-2-weeks-amid-weak-consumer-demand-ymtc-competition/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>上海基因编辑试验致6岁女童死亡：两名研究人员被解职并列入科研失信名单</title>
-      <link>https://www.nature.com/articles/d41586-026-03752-2</link>
-      <guid isPermaLink="false">hotspots-2026-11-18-10</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>上海市政府13日公布调查结果：上海交大医学院邱子龙团队在未充分履行科学审查、未向家属告知死亡风险的情况下，对患罕见神经发育疾病的6岁女童实施碱基编辑治疗，女童于2025年3月31日死亡；团队还隐瞒了猴子安全性报告和死亡病例。邱子龙及另一名研究人员被解职，五年内不得承担科研项目。来源：Nature、Science</p><p>来源：</p><ul><li><a href="https://www.nature.com/articles/d41586-026-03752-2">https://www.nature.com/articles/d41586-026-03752-2</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>纽约州总检察长成立 AI 安全执法部门</title>
-      <link>https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and</link>
-      <guid isPermaLink="false">ai-2026-11-18-09</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>11 月 17 日宣布设立 ASSET 部门（AI 安全、标准、执法与透明度），牵头执行将于 2027 年 1 月 1 日生效的《负责任 AI 安全教育法》（RAISE 法案），要求大型前沿模型开发商公开安全措施并快速上报安全事件；同时覆盖数据隐私、AI 诈骗、网络安全与儿童聊天机器人安全等州法执法。（来源：纽约州总检察长办公室）</p><p>来源：</p><ul><li><a href="https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and">https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>DRAM 零售仍处高位，TrendForce 预计 2027 年一季度涨价加速</title>
-      <link>https://techunbloated.com/when-will-ram-prices-go-down/</link>
-      <guid isPermaLink="false">hardware-2026-11-18-09</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>DRAM 零售仍处高位，TrendForce 预计 2027 年一季度涨价加速：RamRadar 11 月 16 日数据显示，美国 32GB DDR5 套装中位价约 590 美元，一年前同规格约 100–200 美元；TrendForce 11 月 6 日预计 DRAM 涨价将在 2027 年一季度进一步加速。以上为美国渠道挂牌价中位数，非成交价；四季度 PC DRAM 合约价上涨 13%–18% 的预测已在 11 月 16 日简报推送。来源：TechUnbloated —</p><p>来源：</p><ul><li><a href="https://techunbloated.com/when-will-ram-prices-go-down/">https://techunbloated.com/when-will-ram-prices-go-down/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>俄军一架安-12运输机17日在西伯利亚坠毁，俄国防部称机上19人全部遇难</title>
-      <link>https://www.aljazeera.com/news/2026/11/17/russian-military-plane-crash-in-siberia-kills-19?traffic_source=rss</link>
-      <guid isPermaLink="false">hotspots-2026-11-18-09</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>飞机在克麦罗沃州无人区坠毁，初步原因认定为技术故障；个别媒体称17人遇难，数字尚未统一。来源：半岛电视台、路透社</p><p>来源：</p><ul><li><a href="https://www.aljazeera.com/news/2026/11/17/russian-military-plane-crash-in-siberia-kills-19?traffic_source=rss">https://www.aljazeera.com/news/2026/11/17/russian-military-plane-crash-in-siberia-kills-19?traffic_source=rss</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>IFM 开源 K2-Horizon 模型群：最大 375B MoE，训练数据全公开</title>
-      <link>https://www.explainx.ai/blog/k2-horizon-open-model-fleet-ifm-november-2026</link>
-      <guid isPermaLink="false">ai-2026-11-18-08</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>阿布扎比 IFM 于 11 月 15–17 日发布 6 个开源模型，从 0.9B 稠密模型到 375B-A23B 混合专家（MoE）旗舰，覆盖推理、编码与智能体任务；除权重外还公开了 22 万亿 token 共享预训练语料、中间检查点与训练代码，开放程度高于常规“只放权重”的开源发布。（来源：ExplainX / IFM）</p><p>来源：</p><ul><li><a href="https://www.explainx.ai/blog/k2-horizon-open-model-fleet-ifm-november-2026">https://www.explainx.ai/blog/k2-horizon-open-model-fleet-ifm-november-2026</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>AMD 明确 Venice-X</title>
-      <link>https://www.guru3d.com/archive/202611</link>
-      <guid isPermaLink="false">hardware-2026-11-18-08</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>AMD 明确 Venice-X：单插槽 1,152MB 三级缓存：11 月 17 日，AMD 在 SC26 上确认缓存型 EPYC 变体 Venice-X 每插槽提供 1,152MB L3 缓存，兼容 SP7 平台；所属的 EPYC 9006 系列最高 256 核、支持 PCIe Gen 6、内存带宽最高 1.6TB/s。来源：Guru3D —</p><p>来源：</p><ul><li><a href="https://www.guru3d.com/archive/202611">https://www.guru3d.com/archive/202611</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>英国17日宣布制裁8家以色列建筑企业和阻挠加沙援助的团体Tzav 9</title>
-      <link>https://www.freemalaysiatoday.com/category/world/2026/11/17/britain-sanctions-israeli-settlement-firms-in-push-to-protect-two-state-solution</link>
-      <guid isPermaLink="false">hotspots-2026-11-18-08</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>措施包括资产冻结和董事任职禁令，针对参与约旦河西岸定居点建设的企业，赶在E1定居点项目投标截止前出台；外交大臣米利班德称“保护两国方案是本届政府的北极星”。来源：路透社</p><p>来源：</p><ul><li><a href="https://www.freemalaysiatoday.com/category/world/2026/11/17/britain-sanctions-israeli-settlement-firms-in-push-to-protect-two-state-solution">https://www.freemalaysiatoday.com/category/world/2026/11/17/britain-sanctions-israeli-settlement-firms-in-push-to-protect-two-state-solution</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>可灵发布 Kling Image 4.0，支持原生 8K 生成</title>
-      <link>https://www.manilatimes.net/2026/11/18/tmt-newswire/media-outreach-newswire/kling-ai-launches-kling-image-40-with-photographic-realism-and-native-8k-generation/2472379</link>
-      <guid isPermaLink="false">ai-2026-11-18-07</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>11 月 17 日发布：主打照片级真实感、原生 8K 分辨率、更强的文字生成能力，单条提示可生成最多 10 张风格连贯的图片；据 Artificial Analysis 图像榜单，4.0 预览版在文生图与图像编辑两项均居前列。同日字节 Seedance 2.5 Flash、HeyGen Avatar 6 也上线。（来源：马尼拉时报 / Media OutReach、The Hype）</p><p>来源：</p><ul><li><a href="https://www.manilatimes.net/2026/11/18/tmt-newswire/media-outreach-newswire/kling-ai-launches-kling-image-40-with-photographic-realism-and-native-8k-generation/2472379">https://www.manilatimes.net/2026/11/18/tmt-newswire/media-outreach-newswire/kling-ai-launches-kling-image-40-with-photographic-realism-and-native-8k-generation/2472379</a></li><li><a href="https://thehype.news/calendar/releases/">https://thehype.news/calendar/releases/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>摩根大通</title>
-      <link>https://longbridge.com/en/news/305759586</link>
-      <guid isPermaLink="false">hardware-2026-11-18-07</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>摩根大通：英伟达 CUDA 护城河正在松动：11 月 17 日报告称，在 2026 年之后部署的前沿实验室算力协议中，英伟达 GPU 仅占约 28%（12.1GW/44GW），AMD 占 18%，其余流向谷歌等厂商；报告还称 AI 辅助迁移已把模型迁移到 AMD 平台的时间从 6–12 个月缩短到 3 天。这是分析师观点，非厂商官方数据。来源：Longbridge —</p><p>来源：</p><ul><li><a href="https://longbridge.com/en/news/305759586">https://longbridge.com/en/news/305759586</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>英伟达三季度营收1158亿美元、同比翻倍超预期，但董事会明确不恢复黄仁勋CEO职务</title>
-      <link>https://www.thenationalnews.com/business/markets/2026/11/17/nvidia-earnings-q3-jensen-huang/</link>
-      <guid isPermaLink="false">hotspots-2026-11-18-07</guid>
-      <pubDate>Wed, 18 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>财报显示营收同比增103%，每股收益2.68美元，均超预期；四季度营收指引1300亿美元。董事长哈维·琼斯在电话会上称，董事会一致接受黄仁勋11月12日的辞职，“无意恢复其CEO职务”，黄仁勋此前曾表示愿回归。来源：The National、NPR</p><p>来源：</p><ul><li><a href="https://www.thenationalnews.com/business/markets/2026/11/17/nvidia-earnings-q3-jensen-huang/">https://www.thenationalnews.com/business/markets/2026/11/17/nvidia-earnings-q3-jensen-huang/</a></li></ul>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:31:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:30:51 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AMD EPYC 9006 SP8服务器CPU正式量产</title>
+      <link>https://money.udn.com/money/story/5612/9961092</link>
+      <guid isPermaLink="false">hardware-2026-12-25-08</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>AMD宣布新一代EPYC 9006 SP8服务器处理器正式量产，128核主力产品已达到量产就绪阶段，合作伙伴平台预计于2027年上半年陆续出货。该系列采用Zen 6架构，提供8至128核、130W至400W等不同功耗配置，支持单路和双路；每插槽配备8通道DDR5内存，并提供最高128条PCIe Gen 6 I/O通道。 AMD还把产品划分为面向多智能体隔离运行的“代理沙盒CPU”和负责数据库、应用及存储服务的通用型CPU。值得关注的是，服务器CPU正从单纯的通用计算部件，转向AI基础设施中负责任务调度、数据处理和系统协同的重要一环；不过，AMD所称相对Intel Xeon系统的性能／成本优势仍属于厂商口径，需等待第三方实测。（类型：厂商发布／媒体报道｜日期：2026年12月24日，来源：经济日报）</p><p>来源：</p><ul><li><a href="https://money.udn.com/money/story/5612/9961092">https://money.udn.com/money/story/5612/9961092</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>技嘉预热Z990 AORUS STEALTH DUO X ICE背插主板</title>
+      <link>https://www.ithome.com/1/047/019.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-25-07</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>技嘉AORUS公布Z990 AORUS STEALTH DUO X ICE主板预热，这是首款公开亮相的Intel 900系列背插主板，面向下一代Nova Lake-S处理器和LGA 1954插槽。主板采用ATX规格与银白色外观，仅设2条DDR5 UDIMM插槽，并可见2条全长PCIe插槽、多个M.2盘位及80数显诊断灯；主供电、前置USB-C 20Gbps、ARGB等非必需接口被移到PCB背面。 双内存插槽通常更有利于高频内存信号完整性，但也意味着容量扩展受限；背插设计还要求机箱预留对应开孔。完整供电、内存频率、价格和上市时间尚未公布，技嘉计划在2027年1月5日的CES 2027活动上进一步披露。（类型：厂商预热｜日期：2026年12月24日，来源：IT之家；VideoCardz）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/047/019.htm">https://www.ithome.com/1/047/019.htm</a></li><li><a href="https://videocardz.com/newz/gigabyte-teases-z990-aorus-stealth-duo-x-motherboard-with-two-ddr5-slots-and-hidden-connectors">https://videocardz.com/newz/gigabyte-teases-z990-aorus-stealth-duo-x-motherboard-with-two-ddr5-slots-and-hidden-connectors</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Intel Core Ultra 9 4950K Geekbench成绩曝光</title>
+      <link>https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-beats-AMD-Zen-6-CPU-by-8-4-in-single-core-test.1486989.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-25-06</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>一款被识别为Intel Core Ultra 9 4950K的Nova Lake-S样本出现在Geekbench 6.7.1数据库中。记录显示其为28核配置，包括8个性能核、16个能效核和4个低功耗能效核，基础频率3.4GHz、最高频率5.4GHz，并配备36MB L3缓存；单核成绩为3,695，多核成绩为23,804。 按Notebookcheck数据库换算，该样本单核比Core Ultra 9 285K高约13.3%，多核高约9.8%；但它在多核测试中仍略低于Core Ultra 7 270K Plus。测试平台、功耗限制、内存频率和散热条件均未完整披露，而且这不是大缓存版本，因此只能视为CES前的前瞻信号，不能据此判断零售版的游戏或生产力性能。（类型：未经证实的爆料／样本跑分｜日期：2026年12月24日，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-beats-AMD-Zen-6-CPU-by-8-4-in-single-core-test.1486989.0.html">https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-beats-AMD-Zen-6-CPU-by-8-4-in-single-core-test.1486989.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>内存大客户合同延长至7年，但现货价格开始回落</title>
+      <link>https://biz.chosun.com/en/en-it/2026/12/24/2BBPVTIN6FB53ASQSR7L35AURU/</link>
+      <guid isPermaLink="false">hardware-2026-12-25-05</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>据韩国媒体报道，三星电子与SK hynix的部分大客户正把内存供应合同从5年延长到7年，或在原有5年合同上再续2年，显示AI服务器和大型终端厂商仍在提前锁定产能。与此同时，内存现货价格已出现松动：TrendForce数据显示，16Gb DDR5现货均价在12月有所下降，512Gb TLC NAND晶圆价格也明显回落。 但现货走弱并不等于零售内存马上降价。TrendForce预计，2027年第一季度主流DRAM合约价仍将上涨3%–8%；NAND方面，消费级SSD、eMMC和UFS合约价可能率先下降，企业级SSD则大致持平。对装机用户而言，SSD可能比DDR5更早出现价格缓和，内存条零售价传导通常还会滞后数月。（类型：供应链消息／机构预测｜日期：2026年12月24日，来源：CHOSUNBIZ；Component Partner汇总TrendForce数据）</p><p>来源：</p><ul><li><a href="https://biz.chosun.com/en/en-it/2026/12/24/2BBPVTIN6FB53ASQSR7L35AURU/">https://biz.chosun.com/en/en-it/2026/12/24/2BBPVTIN6FB53ASQSR7L35AURU/</a></li><li><a href="https://componentpartner.com/blog/ram-prices-2027">https://componentpartner.com/blog/ram-prices-2027</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>微软确认把原生NVMe驱动带到Windows 11</title>
+      <link>https://forums.tomshardware.com/threads/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-%E2%80%94-new-driver-ships-alongside-imp.3903590/</link>
+      <guid isPermaLink="false">hardware-2026-12-25-04</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>在Windows Server引入原生NVMe驱动后，微软确认正在把该驱动带到Windows 11。Tom’s Hardware称，早期测试显示新驱动可显著改善SSD性能并降低CPU占用；新驱动还将与针对伪SLC缓存SSD的改进一同面向Windows Insider用户推进。 这项变化的意义在于，Windows长期沿用的存储栈没有充分发挥NVMe的并行队列优势，高速PCIe 4.0／5.0 SSD尤其可能受限。不过目前公开信息仍不足以判断正式版推送时间、默认启用条件和旧SSD兼容性，实际收益也需要独立测试验证。（类型：厂商确认／媒体报道｜日期：2026年12月24日，来源：Tom’s Hardware）</p><p>来源：</p><ul><li><a href="https://forums.tomshardware.com/threads/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-%E2%80%94-new-driver-ships-alongside-imp.3903590/">https://forums.tomshardware.com/threads/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-%E2%80%94-new-driver-ships-alongside-imp.3903590/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>海光澄清深算四号仍处于客户验证与量产准备阶段</title>
+      <link>https://feng.ifeng.com/c/8z7P0qadgqK</link>
+      <guid isPermaLink="false">hardware-2026-12-25-03</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>海光信息在投资者互动平台表示，深算四号（DCU-4G）已于2026年12月15日正式发布，目前处于客户验证与量产准备阶段，并非已经大规模量产交付。公司披露的规格包括288GB显存、7.2TB/s显存带宽，原生支持FP16、FP8，并新增MXFP4、NVFP4计算能力，同时配套HySwitch 2.0高速互连交换芯片。 从硬件角度看，288GB容量有助于承载更大模型和更长上下文，但量产进度还取决于HBM供应、良率、客户适配和软件生态。现阶段应把厂商公布的算力与集群能力视为发布口径，等待客户部署和独立基准测试。（类型：公司公开回复｜日期：2026年12月24日，来源：凤凰网转载格隆汇消息）</p><p>来源：</p><ul><li><a href="https://feng.ifeng.com/c/8z7P0qadgqK">https://feng.ifeng.com/c/8z7P0qadgqK</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>FEVM FNPH1超薄迷你主机开售，起价7,499元</title>
+      <link>https://www.ithome.com/1/046/662.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-25-02</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>FEVM FNPH1迷你主机已在电商平台销售，机身尺寸为120×175×20mm，重量456g，搭载Intel Core Ultra X7 358H，最高性能释放45W。它提供板载LPDDR5X内存、3个M.2 2280 PCIe插槽，其中包括Gen5×4、Gen4×4和Gen4×2，并配备Wi-Fi 7、蓝牙5.4、双USB-C 40Gbps、HDMI 2.1、DisplayPort 2.1、10GbE、2.5GbE和OCuLink接口。 国行共7档配置，32GB LPDDR5X-8533无硬盘版起价7,499元；64GB LPDDR5X-9600版本起价10,899元，最高64GB＋4TB版为14,599元。它的看点是把三盘位、万兆网口和OCuLink塞进2cm厚机身，但板载内存不可升级，且高负载下的持续功耗、噪音和SSD温度仍需实测。（类型：产品上市｜日期：2026年12月24日，来源：IT之家）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/046/662.htm">https://www.ithome.com/1/046/662.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Crowxis推出单槽半高Arc A380显卡</title>
+      <link>https://www.ithome.com/1/046/779.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-25-01</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>日本PC硬件企业CFD旗下Crowxis推出Intel Arc A380显卡CXI-A380-6G/SF/LP/BK，尺寸仅146×69×18mm，采用单槽、半长设计，并附带半高挡板。显卡配备6GB GDDR6显存，GPU加速频率2,000MHz，显存等效速率15.5Gbps，提供1个DisplayPort和1个HDMI接口，无需外接供电，系统电源需求为350W；预计含税零售价47,800日元，约合人民币1,982元。 A380本身并非性能取向产品，但这种罕见的单槽半高形态适合小型服务器、迷你主机和多屏办公机。购买前仍需确认机箱挡板高度、PCIe插槽空间及Intel驱动对目标软件的兼容性。（类型：产品发布｜日期：2026年12月24日，来源：IT之家）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/046/779.htm">https://www.ithome.com/1/046/779.htm</a></li></ul>]]></description>
+    </item>
     <item>
       <title>TrendForce：2027 年 NAND 或轻微供过于求，消费级内存降价可能要等到下半年</title>
       <link>https://www.trendforce.com/research/download/RP261223FW</link>

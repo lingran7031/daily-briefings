@@ -5,8 +5,64 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:31:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:30:51 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>腾讯混元 Hy4.1 flash 开放权重：220B MoE、1M 上下文，带 INT4 版</title>
+      <link>https://hf-cdn.sufy.com/tencent/Hy4.1-flash</link>
+      <guid isPermaLink="false">ai-2026-12-25-07</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>腾讯在 Hugging Face、ModelScope、AtomGit 发布 Hy4.1 flash 及 INT4 量化版：总参 220B（含 63.5B Engram n-gram 表、155.5B 语言主干、0.43B ViT、0.85B DFly2.1 投机解码 drafter），每 token 激活约 12B（文本 11.3B+视觉 0.43B），文本+图像输入、1,048,576 token 上下文，首日有 vLLM/SGLang 支持。腾讯自报 OSWorld 2.1 电脑操作成功率 74.9%、较 Hy4 flash +6.8 个百分点，尚无独立复现；BF16 权重约 440.5GB、INT4 约 215.4GB，仍是多卡部署。许可证为 Tencent Hy License 1.0（基于 Apache 2.0，但年收入超 5000 万美元的 MaaS 或月活超 1 亿的产品需另行授权），API 定价据报与前代持平（输入 0.5 元、输出 2 元/百万 token）。（日期：2026-12-24，来源：模型卡镜像；发布梳理）</p><p>来源：</p><ul><li><a href="https://hf-cdn.sufy.com/tencent/Hy4.1-flash">https://hf-cdn.sufy.com/tencent/Hy4.1-flash</a></li><li><a href="https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/">https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 Agent-Venus 开源双规格多模态 Agent：125BA6B 与 35BA3B</title>
+      <link>https://github.com/inclusionAI/Agent-Venus</link>
+      <guid isPermaLink="false">ai-2026-12-25-06</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>蚂蚁 Venus 团队（inclusionAI）发布面向工具、文件、浏览器与桌面操作的多模态 MoE：Agent-Venus-125BA6B（基座 Qwen3.8-Flash-Next，125B/6B激活，256K 上下文）与 Agent-Venus-35BA3B（基座 Qwen4-35B-A3B，35B/3B激活）。厂商称 125B 版在 20 项能力基准中 17 项第一、10 项行为安全基准均分 85.6（35B 版 81.6），评测 harness 与 CSV 已开源，但无独立复现，且官方注明端到端 GPU 推理未验证。注意许可证分裂：35B 为 Apache 2.0，125B 为 Qwen Community License 1.0；125B BF16 需 4 卡张量并行示例部署。（日期：2026-12-23（权重上传，12-24 集中报道），来源：GitHub 仓库；发布梳理）</p><p>来源：</p><ul><li><a href="https://github.com/inclusionAI/Agent-Venus">https://github.com/inclusionAI/Agent-Venus</a></li><li><a href="https://poixeai.github.io/blog/posts/en/agent-venus-open-weights/">https://poixeai.github.io/blog/posts/en/agent-venus-open-weights/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Tiiny OpenFrogNano-4B：4B 编码 Agent 全栈开源，SWE-bench Verified 自报 61.33%</title>
+      <link>https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/</link>
+      <guid isPermaLink="false">ai-2026-12-25-05</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Tiiny 以 Qwen3.5-4B 为起点、仅用可执行测试的 Loop RL（无 SFT、无教师轨迹蒸馏）训练 3 轮、794 个合成任务，发布顺序 checkpoint、任务集及 OpenFrogNano-RL/TaskPilot/Hermes 代码，Apache 2.0。厂商口径（128K 上下文、最多 150 轮、avg@3）：SWE-bench Verified 40.73%→61.33%（+20.60pp），SWE-bench Pro V2 51.61%，高于同 harness 下微软 FrogNano-4B-2609 的 49.22%；数字未经独立确认，但完整训练管线开源使复现门槛明显低于只放权重的同类工作。（日期：2026-12-24，来源：InfoQ 报道；模型与评测明细）</p><p>来源：</p><ul><li><a href="https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/">https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/</a></li><li><a href="https://friendli.ai/models/Tiiny/OpenFrogNano-4B">https://friendli.ai/models/Tiiny/OpenFrogNano-4B</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Nous Hermes Agent v1.1.0：插件 SDK、批量电脑操作，并封禁技能投毒源</title>
+      <link>https://github.com/NousResearch/hermes-agent/releases</link>
+      <guid isPermaLink="false">ai-2026-12-25-04</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>开源个人 Agent Hermes 发布 v1.1.0（MIT，自 v1.0 约 9,880 次提交、850+ 贡献者）：新增 beta 版 Python 插件 SDK hermes_sdk，电脑操作可一次规划最多 16 次点击/按键再回看（官方单次匹配测试称办公任务耗时 191.3s→159.4s、估算 API 成本 $1.218→$0.989，样本很小），视频生成目录扩至 49 个 FAL 模型。更值得注意的是供应链收紧：不再从 skills.sh/ClawHub 搜索、安装或更新技能，并拒绝 72 个已撤销的恶意技能。（日期：2026-12-23，来源：GitHub Releases；版本说明梳理）</p><p>来源：</p><ul><li><a href="https://github.com/NousResearch/hermes-agent/releases">https://github.com/NousResearch/hermes-agent/releases</a></li><li><a href="https://hermes-agent-lab.com/releases/v1-1-0/">https://hermes-agent-lab.com/releases/v1-1-0/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenAI Agents SDK for Python v0.30.0：运行中转向 + 24 小时可恢复推理</title>
+      <link>https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering</link>
+      <guid isPermaLink="false">ai-2026-12-25-03</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>开源 SDK 新增 RunInputQueue：add_input() 把补充信息排到下一轮，steer() 可打断可安全重放的在途模型请求做纠偏（已启动的工具调用不会被中止），队列上限 64 条/64KiB，未消费输入只在内存、需自行持久化。另有 beta 版持久推理期限（最长 24 小时，超时 checkpoint 后可续跑）与护栏输入格式配置。升级注意：新 RunState schema 1.29 无法被 v0.29.0 读取，应先升级读取方 worker。（日期：2026-12-24，来源：发布梳理；API 细节）</p><p>来源：</p><ul><li><a href="https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering">https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering</a></li><li><a href="https://www.developersdigest.tech/blog/openai-agents-python-0-30-run-input-queue-persistent-reasoning-2026">https://www.developersdigest.tech/blog/openai-agents-python-0-30-run-input-queue-persistent-reasoning-2026</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 Ling-Harness 开源：面向数小时长编码任务的终端 Agent</title>
+      <link>https://imasters.com/tecnologia/ant-group-opens-ling-harness-terminal-coding-agent</link>
+      <guid isPermaLink="false">ai-2026-12-25-02</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>inclusionAI 以 MIT 许可证发布终端编码 Agent Ling-Harness（衍生自 pi 项目），目标是数小时、多文件、多次上下文压缩的长任务，把恢复、压缩、委派与可选验证做进代码而非依赖模型自觉；支持交互终端、headless、RPC 服务与 SDK 嵌入，预编译包覆盖 macOS/Linux/Windows 的 x64/arm64 且自带运行时，shell 命令默认超时 600 秒。明确短板：无内置权限系统，文件/进程/网络/凭据访问与启动用户同权，建议在容器或沙箱中试用。（日期：2026-12-24，来源：发布报道；项目梳理）</p><p>来源：</p><ul><li><a href="https://imasters.com/tecnologia/ant-group-opens-ling-harness-terminal-coding-agent">https://imasters.com/tecnologia/ant-group-opens-ling-harness-terminal-coding-agent</a></li><li><a href="https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs">https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Anthropic OSS Scanner 两月结果：85,077 份报告、21,337 个问题已被修复</title>
+      <link>https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</link>
+      <guid isPermaLink="false">ai-2026-12-25-01</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Anthropic 公布免费 opt-in 开源漏洞扫描服务 OSS Scanner 的阶段结果（数据截至 12-15）：594 个项目入驻，发送 85,077 份带建议补丁的报告，维护者已修复 21,337 个（约 25%）；12,253 个 critical/high 中修复 4,378 个（36%），中位修复时间 6.6 天（高危 4.7 天），估算 API 成本 870 万美元、约 79 美元/份。12 月版在相同代码库上发现 734 个漏洞、约为初版 369 个的两倍；新增 GitHub 私有 Security Advisory 投递、严重程度阈值与依赖风险通知。注意报告未经人工审核、重复运行结果约有 11% 波动，应作信号而非门禁。（日期：2026-12-22 更新，2026-12-24 集中报道，来源：SecurityWeek 报道；数据梳理）</p><p>来源：</p><ul><li><a href="https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/">https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</a></li><li><a href="https://helloaitech.com/blog/anthropic-oss-scanner">https://helloaitech.com/blog/anthropic-oss-scanner</a></li></ul>]]></description>
+    </item>
     <item>
       <title>GLM-5.4 开放权重：754B Loop Transformer，许可门槛当天收紧</title>
       <link>https://huggingface.co/zai-org/GLM-5.4</link>
