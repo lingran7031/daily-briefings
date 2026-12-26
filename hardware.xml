@@ -5,8 +5,64 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:30:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:13:38 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>【行业动态】特朗普称将签署芯片出口法案，Blackwell/Rubin对华许可证将被拒绝</title>
+      <link>https://dailybeltway.com/us-politics/trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-fears/</link>
+      <guid isPermaLink="false">hardware-2026-12-26-07</guid>
+      <pubDate>Sat, 26 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>特朗普12月24日接受NBC News采访时表示会签署《Export Controls Modernization Act》（S.6088）、不会否决。此前参议院于12月20日一致同意通过，众议院12月21日以331比0通过。媒体报道称，法案把英伟达Blackwell、Rubin等“受限级”芯片列入对中国、香港和澳门拒绝发证范围；H200、AMD MI325X等较低一档仍可申请许可证，但需提前15天通知国会，并受数量上限等条件约束。值得关注的是，这会把原先的行政管制进一步写成法律阈值，影响高端加速卡供货与合规成本；不过截至12月24日表态时，法案尚未正式签署，不能写成已经生效。（日期：2026年12月24日（表态）；12月25日媒体跟进，来源：NBC News表态及法案要点汇总）</p><p>来源：</p><ul><li><a href="https://dailybeltway.com/us-politics/trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-fears/">https://dailybeltway.com/us-politics/trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-fears/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【整机/迷你主机】影驰发布XTR Station 395 PLUS等三款主机，最高128GB统一内存</title>
+      <link>https://feng.ifeng.com/c/8z8nRJLBhsp</link>
+      <guid isPermaLink="false">hardware-2026-12-26-06</guid>
+      <pubDate>Sat, 26 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>影驰12月25日报道发布XTR Station 395 PLUS、XTR Station 395和ENT A1。两款XTR均搭载AMD Ryzen AI Max+ 395（16核32线程）、Radeon 8060S核显；PLUS为128GB LPDDR5X-8000＋2TB PCIe 4.0 SSD，最多96GB内存可动态分配给核显，普通版为64GB＋1TB、最多48GB。入门ENT A1约0.78L，搭载Ryzen 5 3501U、8GB DDR4和512GB SSD。三机预装腾讯WorkBuddy。影驰尚未公布价格与开售日期。硬件看点是Strix Halo的大统一内存适合本地大模型和创作负载，但最终性价比完全取决于128GB版本定价。（日期：2026年12月25日，来源：快科技/凤凰网；规格汇总）</p><p>来源：</p><ul><li><a href="https://feng.ifeng.com/c/8z8nRJLBhsp">https://feng.ifeng.com/c/8z8nRJLBhsp</a></li><li><a href="https://zglg.work/en/ai/news/2026-12-25-galax-debuts-three-ai-agent-pcs-xtr-station-tops-out-at-126-tops-ent-a1-bring">https://zglg.work/en/ai/news/2026-12-25-galax-debuts-three-ai-agent-pcs-xtr-station-tops-out-at-126-tops-ent-a1-bring</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【笔记本】LG gram Pro 17上架：16核Core Ultra X9、1.54kg，2,699.99美元</title>
+      <link>https://www.notebookcheck.net/LG-unveils-lightweight-17-inch-laptop-with-up-to-26-5-hours-of-battery-life-and-Intel-Core-Ultra-X9-processor.1488342.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-26-05</guid>
+      <pubDate>Sat, 26 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>LG新款gram Pro 17（17Z90UB-H.AU89U3）12月25日在美国列出，搭载16核16线程Intel Core Ultra X9 378H、32GB LPDDR5X和1TB NVMe SSD，取消独立显卡。屏幕为17英寸2560×1600 IPS触控屏，最高144Hz、99% DCI-P3；机身重1.54kg，77Wh电池由LG标称最长26.5小时。需要注意，26.5小时是低亮度、关闭无线等条件下的视频播放口径，并非独立实测；页面标价2,699.99美元，实际到货时间尚未明确。它显示Panther Lake一代核显正在替代轻薄本中的入门独显，但价格已进入高端区间。（日期：2026年12月25日，来源：Notebookcheck）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/LG-unveils-lightweight-17-inch-laptop-with-up-to-26-5-hours-of-battery-life-and-Intel-Core-Ultra-X9-processor.1488342.0.html">https://www.notebookcheck.net/LG-unveils-lightweight-17-inch-laptop-with-up-to-26-5-hours-of-battery-life-and-Intel-Core-Ultra-X9-processor.1488342.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【主板】技嘉预告Z990 AORUS Stealth Duo X Ice：LGA1954、双DDR5、背插设计</title>
+      <link>https://videocardz.com/newz/gigabyte-teases-z990-aorus-stealth-duo-x-motherboard-with-two-ddr5-slots-and-hidden-connectors</link>
+      <guid isPermaLink="false">hardware-2026-12-26-04</guid>
+      <pubDate>Sat, 26 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>技嘉12月24日通过短视频预告Z990 AORUS Stealth Duo X Ice，面向Intel Nova Lake-S与LGA1954插座。主板正面只露出插座、两条DDR5插槽和两条全长PCIe插槽，24-pin ATX、USB-C前置接口等移到背面，需要支持背插的机箱。内存插槽旁有CQDIMM标识，媒体推测可能支持单条128GB四rank模块、双槽最高256GB，但技嘉尚未公布内存频率、容量、M.2数量、供电和价格。完整展示预计在2027年1月5日CES活动。双槽设计有利于高频内存信号完整性，代价是扩容路径更窄。（日期：2026年12月24日（官方预告），来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/gigabyte-teases-z990-aorus-stealth-duo-x-motherboard-with-two-ddr5-slots-and-hidden-connectors">https://videocardz.com/newz/gigabyte-teases-z990-aorus-stealth-duo-x-motherboard-with-two-ddr5-slots-and-hidden-connectors</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【CPU｜爆料】10个Intel订购编号曝光：6个疑似Nova Lake-S，4个指向LGA1700</title>
+      <link>https://feng.ifeng.com/c/8z8hQt6SODh</link>
+      <guid isPermaLink="false">hardware-2026-12-26-03</guid>
+      <pubDate>Sat, 26 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>爆料者momomo_us公布的10个Intel处理器订购编号在12月25日被中文媒体跟进。6个以AT807773开头，媒体根据家族编号变化推测对应LGA1954平台的Nova Lake-S，并与此前传闻的6款125W不锁频型号数量吻合；另外4个以CM80715开头，沿用Alder Lake/Raptor Lake家族编号，可能对应传闻中的Raptor Lake Next，也可能只是OEM或嵌入式产品。Intel尚未确认型号、规格、价格或发布时间，不能把对应关系当成事实。若LGA1700新品属实，在DDR5价格高企时保留DDR4主板和内存会有实际升级价值。（日期：2026年12月25日（媒体分析爆料），来源：快科技/凤凰网；Notebookcheck）</p><p>来源：</p><ul><li><a href="https://feng.ifeng.com/c/8z8hQt6SODh">https://feng.ifeng.com/c/8z8hQt6SODh</a></li><li><a href="https://www.notebookcheck.net/Intel-Nova-Lake-S-ten-mystery-part-numbers-hint-at-what-Intel-is-lining-up-next.1486983.0.html">https://www.notebookcheck.net/Intel-Nova-Lake-S-ten-mystery-part-numbers-hint-at-what-Intel-is-lining-up-next.1486983.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【显卡】Crowxis推出单槽半高Arc A380，12月26日上市、约4.78万日元</title>
+      <link>https://k.sina.com.cn/article_5952915705_162d248f906703vf2d.html</link>
+      <guid isPermaLink="false">hardware-2026-12-26-02</guid>
+      <pubDate>Sat, 26 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Crowxis发布CXI-A380-6G/SF/LP/BK，采用Intel Arc A380的ACM-G11芯片，8个Xe核心、核心频率2,000MHz，配6GB 96-bit GDDR6，带宽186GB/s。显卡尺寸146×69×18mm，单槽半高、无需外接供电，提供一个DisplayPort和一个HDMI接口，并支持AV1等格式硬件编解码。日本售价约4.78万日元，计划12月26日上市，提供两年保修。它的卖点只有极小体积和兼容性；以旧入门芯片而言价格偏高，不适合按游戏性能选购。（日期：2026年12月25日发布，12月26日上市，来源：超能网/新浪新闻）</p><p>来源：</p><ul><li><a href="https://k.sina.com.cn/article_5952915705_162d248f906703vf2d.html">https://k.sina.com.cn/article_5952915705_162d248f906703vf2d.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【电源配件｜48小时补充】超频三RP200监测16针显卡接口六路12V电流</title>
+      <link>https://www.guru3d.com/story/pccooler-rp200-monitors-six-gpu-power-lines-with-audible-warnings/</link>
+      <guid isPermaLink="false">hardware-2026-12-26-01</guid>
+      <pubDate>Sat, 26 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>超频三12月22日发布RP200显卡供电预警盒，12月24—25日多家媒体跟进。设备串接在12+4针显卡供电线上，额定通过功率600W，分别监测六路12V电流；当电流分布不均且单路超过6A时，RGB光环变橙或红并触发蜂鸣。尺寸67×37×25mm，价格和海外上市时间未公布。关键限制是目前只确认“监测和报警”，没有确认能自动断电或重新平衡电流，因此不能替代合规线材和正确插接；其报警阈值也尚待独立实测。（日期：2026年12月22日发布；12月24—25日媒体报道，来源：Guru3D；Modders-Inc）</p><p>来源：</p><ul><li><a href="https://www.guru3d.com/story/pccooler-rp200-monitors-six-gpu-power-lines-with-audible-warnings/">https://www.guru3d.com/story/pccooler-rp200-monitors-six-gpu-power-lines-with-audible-warnings/</a></li><li><a href="https://www.modders-inc.com/pccooler-rp200/">https://www.modders-inc.com/pccooler-rp200/</a></li></ul>]]></description>
+    </item>
     <item>
       <title>AMD EPYC 9006 SP8服务器CPU正式量产</title>
       <link>https://money.udn.com/money/story/5612/9961092</link>
