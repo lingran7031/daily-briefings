@@ -5,8 +5,64 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:13:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:14:39 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>蚂蚁百灵开源 Ling-3.3-flash：560B 多模态 MoE，MIT 无营收门槛</title>
+      <link>https://huggingface.co/inclusionAI/Ling-3.3-flash</link>
+      <guid isPermaLink="false">ai-2026-12-27-07</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>12 月 26 日正式发布并开源（权重 12 月 24–25 日已上架 Hugging Face / ModelScope）。总参 560B、每 token 激活 25B，混合线性注意力（63 层 KDA + 9 层 CSA）+ 512 路由专家，原生支持文本/图像/视频输入，上下文 1M token，MIT 协议、无营收或月活门槛。模型卡引 Artificial Analysis Intelligence Index v5.1.1 得分 41（Ling-3.2-flash 为 30），Terminal-Bench-Science 0.1 从 19.1% 升至 39.0%，AA-Omniscience 幻觉率从 34.7% 降至 20.8%——这些均为厂商自报口径，暂无独立复现。API 公布定价为每百万 token 输入 2.2 元、输出 8.8 元、缓存命中 0.22 元（全面开放状态各报道口径不一）；自部署官方配方为 8×141GB 级 GPU（H200/B200，TP8）或 4×GB300，FP8 权重约 566.7GB，单卡/桌面基本无缘。（日期：2026-12-26，来源：Hugging Face 模型卡；36氪）</p><p>来源：</p><ul><li><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">https://huggingface.co/inclusionAI/Ling-3.3-flash</a></li><li><a href="https://36kr.com/newsflashes/4128555985692419">https://36kr.com/newsflashes/4128555985692419</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>OpenMOSS 开源 ETA-RL-27B：纯模拟 RL 训练的 27B 机器人智能体</title>
+      <link>https://huggingface.co/OpenMOSS-Team/ETA-RL-27B</link>
+      <guid isPermaLink="false">ai-2026-12-27-06</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>上海创智学院 OpenMOSS 团队发布 ETA-RL-27B，基于 Qwen3.8-27B 微调，端到端可验证奖励强化学习（RLVR）、无人类演示，完整 BF16 权重（约 54.7GB）以 Apache 2.0 无门槛公开，上下文 262,144 token。模型读取多视角 RGB/RGB-D 与机器人本体状态，经 Clean MCP 接口在 pi、Codex、Kimi Code、OpenCode、DeepSeek Harness 五个开源编码 harness 中驱动机器人，并附投机解码草稿模型。团队自报：Full-Bench 438 个模拟任务 / 2,190 episodes 成功率 79.27%；全分布外 VLABench 五赛道 190/250 = 76.00%，基座模型仅 59/247 = 23.89%。模型卡明确提醒：均为模拟结果，不保证实体机器人或量化版同等表现，长时程、接触密集与高精度任务仍困难。（日期：2026-12-26，来源：Hugging Face 模型卡；GPUJournal 报道）</p><p>来源：</p><ul><li><a href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B">https://huggingface.co/OpenMOSS-Team/ETA-RL-27B</a></li><li><a href="https://gpujournal.ai/story/openmoss-eta-rl-27b-open-weights-dec-26">https://gpujournal.ai/story/openmoss-eta-rl-27b-open-weights-dec-26</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code 0.32.0：实验性 Swarm 运行时 + webhook 触发任务</title>
+      <link>https://github.com/QwenLM/qwen-code/releases</link>
+      <guid isPermaLink="false">ai-2026-12-27-05</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>阿里 Qwen 团队发布稳定版 v0.32.0（相对 v0.31.1 共 275 commits、75 项功能、112 项修复）。核心新增实验性 Swarm 多智能体运行时与 Web Shell 的 Agent Team 实时面板（任务进度/负责人/阻塞，并把「已提交」与「已验证」分开计数）；qwen serve 的计划任务可由外部 webhook 触发（每任务独立密钥、可过滤事件，团队称尚未用 GitHub.com 等真实服务做端到端测试）；外部 fork 的 PR 审查改走宿主代理，不再把真实 API key 注入不可信容器。唯一 breaking change：Serve 模式不再每轮拷贝 Skills，改为从安装路径原地运行——依赖拷贝隔离的自定义 Skill 升级前需自测。（日期：2026-12-26，来源：GitHub Releases；AICoder 报道）</p><p>来源：</p><ul><li><a href="https://github.com/QwenLM/qwen-code/releases">https://github.com/QwenLM/qwen-code/releases</a></li><li><a href="https://aicoder.com/news/news-20261226-qwen-code-v0-32-0-swarm-skills-acp-managed-agent">https://aicoder.com/news/news-20261226-qwen-code-v0-32-0-swarm-skills-acp-managed-agent</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>DeepSeek Harness 0.4.0 首个候选版：会话全文搜索与多目录工作区</title>
+      <link>https://github.com/deepseek-ai/deepseek-harness/</link>
+      <guid isPermaLink="false">ai-2026-12-27-04</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>DeepSeek 发布开源智能体运行环境 Harness 的 v0.4.0-rc.1（北京时间 12 月 27 日 00:14 上架 GitHub，npm next 标签；latest 仍为 0.3.0-rc.5）。新增侧边栏会话全文搜索（标题/消息/推理/工具调用，与模型搜索工具共用索引）、标题/翻译/Timeline/Auto review 可分别指定辅助模型、单工作区多本地目录、从 Kimi Code / ZCode / Antigravity 导入 MCP 配置，上下文压缩延后且保留工具结果。注意：含插件 API 与配置的 breaking 迁移，工作区数据首次打开会被改写为新格式、旧版无法回读，升级前务必备份、先在测试工作区试。（日期：2026-12-27（凌晨，Asia/Shanghai），来源：GitHub 仓库；AI Tamer 报道）</p><p>来源：</p><ul><li><a href="https://github.com/deepseek-ai/deepseek-harness/">https://github.com/deepseek-ai/deepseek-harness/</a></li><li><a href="https://aitamer.news/posts/deepseek-harness-v0-4-0-rc-1-full-text-search-compaction-mcp-imports/">https://aitamer.news/posts/deepseek-harness-v0-4-0-rc-1-full-text-search-compaction-mcp-imports/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Project Cale 把 Qwen4-35B 剪到约 3B「推理核心」：零训练剪枝的早期实验</title>
+      <link>https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/</link>
+      <guid isPermaLink="false">ai-2026-12-27-03</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>开源项目 Cale 用「zero-SGD 几何剪枝」删掉 Qwen4-35B-A3B 约 97% 的路由 MoE 神经元、再以最小二乘重拟合剩余权重，全程无重训练/微调，发布两个原型：2.96B 纯 BF16 核心（36 层、5.65GB）与 5.9B MLX 版（可在 16GB Apple Silicon 上跑）；权重 Apache 2.0、研究代码 MIT。项目自测显示事实记忆基本被剪掉（13 道记忆类问题 0 泄漏、更倾向承认不知道），部分逻辑与工具使用保留：5.9B 版多轮编码/工具任务 8–9/12（完整模型 11/12）；但 2.96B 版在项目严格编码/逻辑电池上是 0/69，5.9B 版也常陷入循环。属早期研究原型，无独立复现，不应当作可用模型。（日期：2026-12-26（报道日；项目此前已在 X 上披露），来源：The Decoder）</p><p>来源：</p><ul><li><a href="https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/">https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Mistral 只更新 Vibe harness，Nano 编码智能体指数涨 11 分</title>
+      <link>https://growthengineer.ai/news/mistral-5-nano-climbs-11-points-on-coding-agent-index-after-vibe-update</link>
+      <guid isPermaLink="false">ai-2026-12-27-02</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Mistral 在模型发布约一周后更新其编码智能体 Vibe 的 harness（权重未变），Artificial Analysis Coding Agent Index v2.1（综合 FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA）上：Mistral 5 Nano 从 31 升至 42，Mistral 5 Flash 从 43 升至 47；每任务 API 成本 Nano $0.35→$0.42（token 用量约多三分之一）、Flash $0.67→$0.63，两者耗时均约降 20%，远低于榜单中位成本 $5.41/任务（分数仍低于中位 52）。这是「智能体分数测的是模型+harness 整个系统」的又一实证，比较编码智能体时必须标注 harness 版本。（日期：2026-12-26（报道日；harness 更新约在 12 月 24 日），来源：GrowthEngineer 报道）</p><p>来源：</p><ul><li><a href="https://growthengineer.ai/news/mistral-5-nano-climbs-11-points-on-coding-agent-index-after-vibe-update">https://growthengineer.ai/news/mistral-5-nano-climbs-11-points-on-coding-agent-index-after-vibe-update</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5 30B 的 2–3 bit 量化进 16GB 显存，HF 榜单实测接近 8-bit</title>
+      <link>https://local-ai.net/news/30b-model-16gb-card-gsq-rco/</link>
+      <guid isPermaLink="false">ai-2026-12-27-01</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>奥地利 ISTA 的 DASLab 发布 Meta Muse Glimmer 1.5 30B 的四款 GSQ-RCO 低比特 GGUF（按块敏感度分配比特），Hugging Face Local LLM Leaderboard 12 月 26 日更新的编码/终端智能体实测：IQ3_S（13.4GB）72.9 分、IQ3_XXS（12.6GB，262K 上下文估算显存 15.0GB）71.6 分、IQ2_XS（11.0GB）71.4 分，对照 Unsloth Q8_0（29.6GB）75.3 分——3-bit 版保留了约 99% 的分数且能进 16GB 卡（短上下文更宽裕；图像输入的 mmproj 另需 2–4GB，同卡基本放不下）。标准 GGUF，llama.cpp 可直接跑。（日期：2026-12-26（榜单数据更新日），来源：Local AI 报道）</p><p>来源：</p><ul><li><a href="https://local-ai.net/news/30b-model-16gb-card-gsq-rco/">https://local-ai.net/news/30b-model-16gb-card-gsq-rco/</a></li></ul>]]></description>
+    </item>
     <item>
       <title>蚂蚁 inclusionAI 开源 Ling-3.3-flash：560B 多模态 MoE、MIT 许可、1M 上下文</title>
       <link>https://huggingface.co/inclusionAI/Ling-3.3-flash</link>

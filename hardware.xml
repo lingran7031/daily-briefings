@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:13:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:14:39 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>【未经证实爆料】桌面 Zen 6 改用 N2P，或推迟至 2027 年 Q3</title>
+      <link>https://gazlog.jp/entry/zen6-ryzen-desktop-launch-q3-2027-below-6ghz/</link>
+      <guid isPermaLink="false">hardware-2026-12-27-08</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>爆料者 Zhangzhonghao 12 月 25 日更正称，AMD 桌面 Zen 6“Olympic Ridge”原为 TSMC N2X 设计，因 N2X 上量困难改走 N2P，需要调整 CCD 设计，上市因此推迟至 2027 年第三季度；最高频率预计比 N2X 方案低约 0.2GHz，落在 5.8GHz 左右，接近现款 Ryzen 9 9950X 的 5.7GHz。报道据同代 Zen 6c 同频测试推算，单核性能仍可能比 Zen 5 提升近两成；平台仍为 AM5，老用户可免换主板。以上规格、时间和性能均为爆料与推算，AMD 未确认。（日期：2026-12-26，来源：GazLog；游民星空转载报道）</p><p>来源：</p><ul><li><a href="https://gazlog.jp/entry/zen6-ryzen-desktop-launch-q3-2027-below-6ghz/">https://gazlog.jp/entry/zen6-ryzen-desktop-launch-q3-2027-below-6ghz/</a></li><li><a href="https://www.gamersky.com/hardware/202612/2280504.shtml">https://www.gamersky.com/hardware/202612/2280504.shtml</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方日程】CES 2027：AMD、Intel 同在 1 月 5 日发布，NVIDIA 未确认</title>
+      <link>https://mlarr.eu/en/morning-tech-update-2026-12-26-en/</link>
+      <guid isPermaLink="false">hardware-2026-12-27-07</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>CES 2027 于 2027 年 1 月 6–9 日在拉斯维加斯举行。已确认：AMD 由计算与图形业务负责人 Jack Huynh 于 1 月 5 日 10:00 PT（北京时间 1 月 6 日 02:00）发表主题演讲；Intel Global Flagship Event 于同日 15:00 PT（北京时间 1 月 6 日 07:00）举行。两家均未公布具体产品；Nova Lake、Zen 6、RDNA 5 等仍属预期或传闻。NVIDIA 1 月 5 日 12:00 PT 媒体活动仅有记者与消息源报道，截至 12 月 25 日核查未出现在官方日程中。近期装机若不急，可等 1 月 5 日看是否有型号、价格与上市日期。（日期：2026-12-26（日程核查截至 2026-12-25），来源：Morning Tech Update 2026-12-26；The Tech Drop 日程整理）</p><p>来源：</p><ul><li><a href="https://mlarr.eu/en/morning-tech-update-2026-12-26-en/">https://mlarr.eu/en/morning-tech-update-2026-12-26-en/</a></li><li><a href="https://thetechdrops.com/answers/amd-intel-qualcomm-ces-2027-keynotes-laptop-chips">https://thetechdrops.com/answers/amd-intel-qualcomm-ces-2027-keynotes-laptop-chips</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商宣布】“天胜一号”GPGPU 点亮：四层 DRAM + 两层逻辑垂直堆叠</title>
+      <link>https://circuitvibe.vip/2026/12/26/tiansheng-no-1-gpu-powers-up-with-four-dram-layers-stacked-over-two-logic-layers/</link>
+      <guid isPermaLink="false">hardware-2026-12-27-06</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>新紫光集团旗下智遨通宣布，其通用 GPU“天胜一号”已于 12 月 23 日在天津点亮，计划测试全部通过。厂商称其采用 3D 近存计算：本次点亮版本堆叠四层 DRAM 与两层逻辑芯片；“紫宸”架构最多支持六层 DRAM + 两层逻辑、共八层，单芯片内存最高 120GB，并组合计算、内存控制、内存与高速互联四类芯粒，厂商称等效集成逻辑面积超过 2,500mm²。暂无公开算力、功耗、制程、量产时间或第三方实测，现阶段价值主要在国产 GPGPU 的封装与近存架构验证。（日期：2026-12-26 宣布（12 月 23 日点亮），来源：Circuit Vibe）</p><p>来源：</p><ul><li><a href="https://circuitvibe.vip/2026/12/26/tiansheng-no-1-gpu-powers-up-with-four-dram-layers-stacked-over-two-logic-layers/">https://circuitvibe.vip/2026/12/26/tiansheng-no-1-gpu-powers-up-with-four-dram-layers-stacked-over-two-logic-layers/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体评选/实测】PC Gamer 年度最佳游戏 CPU：Core Ultra 7 270K Plus</title>
+      <link>https://www.hitcrit.com/hardware-tech/pc-gamer-names-the-intel-core-ultra-7-270k-plus-its-best-gaming-cpu-of-2026-327686</link>
+      <guid isPermaLink="false">hardware-2026-12-27-05</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>PC Gamer 将 2026 年 3 月推出的 Arrow Lake Refresh 型号 Core Ultra 7 270K Plus 评为年度最佳游戏 CPU：8P+16E 共 24 核、最高 5.5GHz、36MB L3、250W，首发价 299/300 美元，报道时 Amazon 约 290 美元，明显低于约 410 美元的 Ryzen 7 9800X3D。其 Cinebench 2024 单核 143、多核 2435；《赛博朋克 2077》1080p 光追 Ultra + DLSS Balanced 平均 119 FPS。媒体同时承认纯游戏仍是 9800X3D 更强，且 LGA 1851 已无后续升级空间，下一代 Nova Lake 需换主板；AM5 的长寿仍是 AMD 的优势。（日期：2026-12-26，来源：Hit Crit 报道）</p><p>来源：</p><ul><li><a href="https://www.hitcrit.com/hardware-tech/pc-gamer-names-the-intel-core-ultra-7-270k-plus-its-best-gaming-cpu-of-2026-327686">https://www.hitcrit.com/hardware-tech/pc-gamer-names-the-intel-core-ultra-7-270k-plus-its-best-gaming-cpu-of-2026-327686</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体报道】Windows 11 原生 NVMe 驱动临近 Insider 测试，SSD 随机读或大涨</title>
+      <link>https://aistringers.com/news/2026-12-26-windows-11-27h2-getting-native-nvme-iris-ledger/</link>
+      <guid isPermaLink="false">hardware-2026-12-27-04</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>微软计划把 Windows Server 的原生 NVMe 存储栈带到 Windows 11，消息源于 12 月下旬公开的 FMS 2026 演讲录像。StorageReview 早期测试经 Tom's Hardware 报道显示，4K 随机读由 6.1 GiB/s 提升至 10.058 GiB/s，约 +65%；但这属于特定测试环境，不能直接等同日常游戏或办公提升。微软未公布确切版本号与正式日期，媒体预计 Insider 预览在 2027 年 1–2 月，27H2 关联说法亦未获官方确认；使用厂商自有 NVMe 驱动的 SSD 可能不受影响。（日期：2026-12-26（原始报道 2026-12-23 至 12-24），来源：AI Stringers 汇总）</p><p>来源：</p><ul><li><a href="https://aistringers.com/news/2026-12-26-windows-11-27h2-getting-native-nvme-iris-ledger/">https://aistringers.com/news/2026-12-26-windows-11-27h2-getting-native-nvme-iris-ledger/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方上新】零刻 SER8 新增锐龙 5 8540U 版本，24GB 版 3299 元起</title>
+      <link>https://www.ithome.com/1/047/971.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-27-03</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>零刻 SER8 迷你主机新增 AMD Ryzen 5 8540U 版本：台积电 4nm、Zen 4、6 核 12 线程、最高 4.9GHz、16MB L3；标配 24GB LPDDR5X-6400 双通道，M.2 2280 PCIe 4.0×4 插槽最高支持 4TB SSD，接口含 USB4 40Gbps、HDMI 2.1 与 DP 1.4，可三屏异显、最高 4K 144Hz。价格为无硬盘 3299 元、500GB SSD 版 3959 元、1TB 版 4659 元。内存不可扩展性与核显性能需按具体 SKU 再核对，适合办公与轻度娱乐而非高负载游戏。（日期：2026-12-26，来源：IT之家）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/047/971.htm">https://www.ithome.com/1/047/971.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方上新】UNITCOM 饭山 PC 游戏本换装锐龙 AI 7 450 + RTX 5060</title>
+      <link>https://www.ithome.com/1/047/806.htm</link>
+      <guid isPermaLink="false">hardware-2026-12-27-02</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>日本 UNITCOM 旗下 iiyama PC 的 LEVEL∞ 游戏本于 12 月 24 日推出 AMD 版，12 月 26 日见报：锐龙 AI 7 450 + GeForce RTX 5060 笔记本 GPU，15.6 英寸 FHD 144Hz LCD，Wi-Fi 7，第二 M.2 盘位为 PCIe Gen4×2，机身尾部集成可折叠支架以改善输入角度与进排气。16GB + 1TB 版起价 314,800 日元（约合 12,998 元人民币）。该机目前为日本市场型号，国内购买需考虑保修、键盘布局与税费。（日期：2026-12-26 报道（2026-12-24 推出），来源：IT之家）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/047/806.htm">https://www.ithome.com/1/047/806.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【渠道行情】12 月 26 日国内配件价：上代 CPU 清库存，SSD 入门档小跌</title>
+      <link>https://baojia.yunzhuanmi.com/news/2026-12-26.html</link>
+      <guid isPermaLink="false">hardware-2026-12-27-01</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>渠道报价统计显示，1606 条报价中 46 条变动，39 条下跌、7 条上涨。跌幅最大为 i5-13600KF，由 1010 元降至 950 元（-5.9%）；威刚 S60P 1TB PCIe 4.0 NVMe 由 700 元降至 685 元（-2.1%），金士顿 SNV3 1TB、A400 480GB 亦约跌 2.1%。CPU 中位价仍为 568 元，说明松动主要集中在上代清库存型号，主力新品价格未明显下移；该数据为单一渠道参考价，不等同全网成交价。（日期：2026-12-26，来源：电脑报价网渠道行情日报）</p><p>来源：</p><ul><li><a href="https://baojia.yunzhuanmi.com/news/2026-12-26.html">https://baojia.yunzhuanmi.com/news/2026-12-26.html</a></li></ul>]]></description>
+    </item>
     <item>
       <title>【行业动态】特朗普称将签署芯片出口法案，Blackwell/Rubin对华许可证将被拒绝</title>
       <link>https://dailybeltway.com/us-politics/trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-fears/</link>
