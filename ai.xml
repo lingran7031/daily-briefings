@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:14:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:13:40 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LLM-jp-4.2-8B Thinking 开源：8.59B、65K 上下文，Apache-2.0，附后训练数据</title>
+      <link>https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking</link>
+      <guid isPermaLink="false">ai-2026-12-28-08</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>日本国立信息学研究所（NII）LLMC 发布 llm-jp-4.2-8b-thinking，稠密 8.59B 参数、65,536 token 上下文，权重开放（Apache-2.0），同时提供 FP8、GGUF（Q4_K_M 约 5.5 GB）和 EAGLE-3 投机解码草稿模型，并公开了许可允许范围内的 SFT/DPO/RL 后训练数据。官方自测五类平均分 67.14，高于上一代 8B 的 55.45 和旧 33B 的 65.16，与 Qwen3.5-9B 的 67.02 接近；官方同时说明这是研究模型、不建议直接用于生产，且推理类基准仍弱于同级部分模型。值得关注的是「只重做后训练、不重训基座」带来的增益，以及数据一并开放的做法。（日期：2026-12-25（扩展收录），来源：Hugging Face 模型卡）</p><p>来源：</p><ul><li><a href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking">https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 inclusionAI Agent-Venus：125B/6B 与 35B/3B 多模态 Agent，许可证分开看</title>
+      <link>https://huggingface.co/inclusionAI/Agent-Venus-35BA3B</link>
+      <guid isPermaLink="false">ai-2026-12-28-07</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Agent-Venus 是面向工具调用、终端编码、文件、浏览器与桌面操控的多模态 MoE 家族：125BA6B（总参 125B、激活 6B，Qwen Community License 1.0）和 35BA3B（总参 35B、激活 3B，Apache-2.0），vLLM 示例为 256K 上下文（125B 需 4 卡 BF16，35B 单卡示例）。官方自测称 125B 在 20 项能力基准中 17 项第一，10 项行为安全基准 85.6 分（35B 为 81.6）；无独立复现。注意实际下载体积大于名称暗示：HF 元数据中 125B 仓库约 360 GB、35B 约 113.6 GB，自部署先按文件体积算显存。12 月 25 日新增 CUA Skill 与 macOS 点击演示。（日期：权重 2026-12-22/23，CUA Skill 更新 2026-12-25（扩展收录，此前未报），来源：Hugging Face 35BA3B；GitHub）</p><p>来源：</p><ul><li><a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B">https://huggingface.co/inclusionAI/Agent-Venus-35BA3B</a></li><li><a href="https://github.com/inclusionAI/Agent-Venus">https://github.com/inclusionAI/Agent-Venus</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>GitHub 推送保护默认拦截 Anthropic OAuth 令牌</title>
+      <link>https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/</link>
+      <guid isPermaLink="false">ai-2026-12-28-06</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>GitHub secret scanning 新增 Anthropic OAuth access token、refresh token、client secret 三类检测器，并在开启 push protection 时默认在推送阶段拦截；另新增 Baseten API key 等检测。公开仓库免费，组织私有/内部仓库需 GitHub Secret Protection。用 Claude Code 等工具的机器如果把凭据写进了代码，现在会在 push 时被挡下，而不是入库后才告警；但前提是仓库已开启 push protection，未开启则只有告警。（日期：2026-12-26，来源：GitHub Changelog）</p><p>来源：</p><ul><li><a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/">https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Blood Browser 开源：26 MB 单文件无头浏览器，内置 MCP</title>
+      <link>https://github.com/context-dot-dev/blood-browser</link>
+      <guid isPermaLink="false">ai-2026-12-28-05</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Context.dev 以 MIT 开源 Blood Browser：不用 Chromium、从零写成的无头浏览器，单文件 26 MB，支持 Playwright/Puppeteer/Selenium 协议和内置 MCP server，可输出 HTML、Markdown、截图与 PDF。官方自测爬 933 页用 29 MB 内存、3.8 秒，对照 headless Chromium 的 1,011 MB；未经安全审计，官方明确提醒不要在存有密钥的机器上打开不可信页面，且不支持音视频播放。对 Agent 抓取场景是轻量替代选项，但成熟度仍早期。（日期：仓库创建 2026-12-25，v0.1.10 更新报道于 2026-12-27，来源：GitHub）</p><p>来源：</p><ul><li><a href="https://github.com/context-dot-dev/blood-browser">https://github.com/context-dot-dev/blood-browser</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>NVIDIA nano-code2video 开源：Agent 写代码生成可编辑 3D 场景，成本公开</title>
+      <link>https://aiaulis.com/en/juttu/nvidia-open-sources-tool-that-lets-ai-agents-code-editable-3d-scenes-a50879943ae2/</link>
+      <guid isPermaLink="false">ai-2026-12-28-04</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>NVIDIA Research 在 NVlabs/nanolize 中以 Apache-2.0 开源 nano-code2video：编码 Agent 写 Python/Blender 代码构建场景、灯光、相机与物理，再用 Cycles 渲染，产物是可再编辑的 3D 场景而非一次性像素视频。分单 Agent skill 与 Slurm 集群多 Agent harness 两部分，后者为 research preview，完整示例需 4 张 CUDA GPU 节点与付费模型会话。官方公开的成本很说明问题：40 秒拉力赛演示用了 515 个 Agent 会话、约 62.8 亿 token、模型费用约 4,518.60 美元（不含 GPU），且展示片依赖外部资产、无法仅凭仓库复现。（日期：2026-12-24/25（扩展收录），来源：AI Aulis 报道）</p><p>来源：</p><ul><li><a href="https://aiaulis.com/en/juttu/nvidia-open-sources-tool-that-lets-ai-agents-code-editable-3d-scenes-a50879943ae2/">https://aiaulis.com/en/juttu/nvidia-open-sources-tool-that-lets-ai-agents-code-editable-3d-scenes-a50879943ae2/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>RSIBench：冻结权重、Agent 改自己的 harness，未见任务平均 +3.75 个百分点</title>
+      <link>https://arxiv.org/abs/2612.41450v1</link>
+      <guid isPermaLink="false">ai-2026-12-28-03</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>arXiv 论文 RSIBench 让 7 个前沿模型在权重完全冻结的情况下，基于训练任务轨迹修订开源 Pi harness 的 18 个可编辑模块（提示、上下文、Agent loop、工具运行时等），5 轮后在 50 个未见的 held-out 任务上评测。7 个模型点估计全部为正，平均 RSI lift +3.75 个百分点（95% bootstrap 区间 +1.93 至 +5.80），Claude Opus 5 最高 +8.33（36.42→44.75），GPT-5.5 仅 +0.55 且在 Science 子集下降。局限也很清楚：每个模型-领域只有一次 5 轮搜索、held-out 子集仅 8–15 个任务、跨领域迁移不稳定，尚不能等同于递归自我改进。（日期：2026-12-24 提交 arXiv（扩展收录），来源：arXiv:2612.41450）</p><p>来源：</p><ul><li><a href="https://arxiv.org/abs/2612.41450v1">https://arxiv.org/abs/2612.41450v1</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Telegram TinyASR 走热：30–38 MiB 端侧语音识别，75 种语言，GPL-3.0</title>
+      <link>https://chipdispatch.com/articles/telegram-open-sources-tinyasr-35-mb-speech-models-for-75-languages</link>
+      <guid isPermaLink="false">ai-2026-12-28-02</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Telegram 在 Hugging Face 发布的 TinyASR 本周进入热门：INT4 量化模型每包约 30–38 MiB、加载约 46 MB 内存，覆盖 75 种语言/文字变体，Rust 库带 C API 与 WebAssembly，可在手机、桌面和浏览器端侧运行；官方数据称 Galaxy Z Fold7 上约 39 倍实时、Apple M5 Pro 约 120 倍实时（均为发布方自测）。许可证是 GPL-3.0-or-later，分发集成它的应用需开源自身代码，闭源商用集成前要先处理许可问题。（日期：2026-12 中旬发布，2026-12-27 报道走热，来源：Chip Dispatch 报道）</p><p>来源：</p><ul><li><a href="https://chipdispatch.com/articles/telegram-open-sources-tinyasr-35-mb-speech-models-for-75-languages">https://chipdispatch.com/articles/telegram-open-sources-tinyasr-35-mb-speech-models-for-75-languages</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>中国日均 AI token 调用量超 1200 万亿，2027 年推进计量与计费标准</title>
+      <link>https://aiaulis.com/en/juttu/china-says-its-ai-use-has-passed-1-200-trillion-tokens-a-day-b836d8952a90/</link>
+      <guid isPermaLink="false">ai-2026-12-28-01</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>国家数据局经新华社披露：2026 年 11 月底中国 AI 模型日均 token 调用量超 1200 万亿，为 6 月 500 万亿的 2.4 倍、2024 年初的约 1.2 万倍；12 月 25 日全国数据工作会议提出 2027 年制定 token 计量、计费与质量评估标准，并出台合法数据用于训练/推理的规则。报道未公开输入/输出、免费/付费拆分与统计方法，不同 tokenizer 如何归一化也不清楚，因此该数字只能看作处理量级信号，不能直接换算为用户数或收入。（日期：2026-12-26 披露，2026-12-27 报道，来源：AI Aulis；MK 报道）</p><p>来源：</p><ul><li><a href="https://aiaulis.com/en/juttu/china-says-its-ai-use-has-passed-1-200-trillion-tokens-a-day-b836d8952a90/">https://aiaulis.com/en/juttu/china-says-its-ai-use-has-passed-1-200-trillion-tokens-a-day-b836d8952a90/</a></li><li><a href="https://www.mk.co.kr/en/world/12243720">https://www.mk.co.kr/en/world/12243720</a></li></ul>]]></description>
+    </item>
     <item>
       <title>蚂蚁百灵开源 Ling-3.3-flash：560B 多模态 MoE，MIT 无营收门槛</title>
       <link>https://huggingface.co/inclusionAI/Ling-3.3-flash</link>

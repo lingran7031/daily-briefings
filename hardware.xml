@@ -5,8 +5,64 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:14:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:13:40 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SK 海力士完成 HBM4E 开发并提前量产 8 层 32GB 版本【官方发布】</title>
+      <link>https://en.yna.co.kr/view/AEN20261227000500320</link>
+      <guid isPermaLink="false">hardware-2026-12-28-07</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>SK 海力士 12 月 27 日宣布完成第七代高带宽内存 HBM4E 开发，并提前开始量产 8-High 32GB 版本（8 颗 32Gb DRAM 堆叠），称是业界首个进入量产的 8 层 HBM4E。官方规格：单引脚数据速率超过 16Gbps，能效较 HBM4 提升 20% 以上；采用第六代 10nm 级（1c）DRAM、12nm 基础裸片与 Advanced MR-MUF 封装。提前量产的理由是客户需求转向 8 层 32GB 配置，公司将先向多家全球客户供应量产级样品做验证与系统优化，后续再扩展 8 层与 12 层（48GB）标准品及定制 HBM。未公布出货量、价格与客户名单；有分析师认为真正放量要看下一代 AI 加速器平台节奏。硬件角度看，HBM 产能扩张仍会与消费级 DRAM 争夺晶圆，是内存价格高位的重要背景。（日期：2026-12-27，来源：韩联社；Korea Times）</p><p>来源：</p><ul><li><a href="https://en.yna.co.kr/view/AEN20261227000500320">https://en.yna.co.kr/view/AEN20261227000500320</a></li><li><a href="https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e">https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>华硕 CES 预告删去「下一代显卡」，新 GPU 期待降温【媒体报道】</title>
+      <link>https://www.hitcrit.com/hardware-tech/asus-softens-ces-2027-teaser-dropping-next-generation-graphics-card-claim-331856</link>
+      <guid isPermaLink="false">hardware-2026-12-28-06</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>TechPowerUp 12 月 27 日注意到，华硕 CES 2027 预告稿中原先的「next-generation graphics cards and power solutions（下一代显卡与电源方案）」已被悄悄改为「innovative graphics card and power solutions（创新显卡与电源方案）」，华硕未说明原因。媒体推测原措辞容易让人误以为 NVIDIA 或 AMD 将发布新一代游戏 GPU；在此前报道中，24GB 版 RTX 5080 与 RTX 50 Super 系列被传因 GDDR7/DRAM 价格高企而搁置或取消，AMD 新卡则被传要到 2028 年前后——这些均未经厂商证实。华硕 1 月 5 日「Explore the ROG Lab」虚拟发布仍会带来 ROG Zephyrus 笔记本更新（预计搭载 Intel Core Ultra 9 386H）、ROG Swift OLED 显示器与外设；显卡部分更可能是现有 RTX 50 / RX 9000 芯片的散热与外观更新。暂无型号、规格与售价公布，不必为 CES 新一代显卡推迟刚需购买。（日期：2026-12-27（TechPowerUp 报道；原预告稿为 12 月 14 日），来源：HitCrit 转述 TechPowerUp）</p><p>来源：</p><ul><li><a href="https://www.hitcrit.com/hardware-tech/asus-softens-ces-2027-teaser-dropping-next-generation-graphics-card-claim-331856">https://www.hitcrit.com/hardware-tech/asus-softens-ces-2027-teaser-dropping-next-generation-graphics-card-claim-331856</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>三星显示 CES 将展 1100Hz QD-OLED，另有 4K 360Hz 三模式与 5K 面板【官方预告】</title>
+      <link>https://en.sedaily.com/business/2026/12/27/samsung-display-to-unveil-1100hz-oled-monitor-panel-at-ces</link>
+      <guid isPermaLink="false">hardware-2026-12-28-05</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>三星显示 12 月 27 日宣布将在 CES 2027 首次展示 27 英寸 QD-OLED 游戏面板，支持双模式：高分辨率模式 600Hz、高刷新率模式最高 1100Hz，号称 OLED 显示器最高刷新率（具体分辨率组合未公布）。同场还有 31.5 英寸三模式 QD-OLED：原生 4K 360Hz，可切换 520Hz 与 680Hz；24.5 英寸 560Hz 电竞面板；31.5 英寸 5K（5120×2880）180PPI 面板，计划 2027 年下半年上市；以及面向办公/专业的 49 英寸 DQHD（32:9）超宽面板。这是面板厂商的展示预告，不等于零售显示器上市，价格与整机型号待 CES 及后续品牌发布。值得关注的是 4K 360Hz 三模式已与华硕等品牌新品参数对应，2027 年高端 OLED 显示器竞争将集中在多模式刷新率与文字清晰度。（日期：2026-12-27，来源：Seoul Economic Daily 英文版）</p><p>来源：</p><ul><li><a href="https://en.sedaily.com/business/2026/12/27/samsung-display-to-unveil-1100hz-oled-monitor-panel-at-ces">https://en.sedaily.com/business/2026/12/27/samsung-display-to-unveil-1100hz-oled-monitor-panel-at-ces</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>铭凡预热 AI 6000 半高单槽 96GB 算力卡与 GX4 模块化平台【厂商预告】</title>
+      <link>https://www.notebookcheck.net/Minisforum-teases-eight-GPU-AI-server-setup-in-a-10-inch-rack.1488908.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-28-04</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>铭凡（MINISFORUM）在 CES 2027 前预热本地 AI 硬件：AI 6000 为半高、单槽 PCIe 算力卡，单涡轮风扇，官方宣称 96GB 板载内存、240 TOPS 算力；GX4 模块化平台单台可装 4 张加速卡（PCIe 5.0 交换芯片连接），两台可装入 10 英寸迷你机架组成 8 卡系统，若全用 96GB 版 AI 6000，板载内存合计 768GB；另有 19 英寸 8 台 GX4 机架方案与 192GB 统一内存的 MS-S1 MAX-P495 迷你工作站。铭凡计划 2027 年 1 月 6 日在 CES 介绍，核心芯片、内存类型与带宽、功耗、软件支持及售价均未公布。单槽 96GB 对小机箱本地大模型很有吸引力，但在芯片与带宽揭晓前，240 TOPS 的精度口径也无法横向比较。（日期：2026-12-27，来源：Notebookcheck；快科技）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Minisforum-teases-eight-GPU-AI-server-setup-in-a-10-inch-rack.1488908.0.html">https://www.notebookcheck.net/Minisforum-teases-eight-GPU-AI-server-setup-in-a-10-inch-rack.1488908.0.html</a></li><li><a href="https://news.mydrivers.com/1/1176/1176364.htm">https://news.mydrivers.com/1/1176/1176364.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>摩尔线程「庐山」游戏 GPU 明日揭晓：厂商宣称光追 50 倍，64GB 显存未证实【厂商预告＋传闻】</title>
+      <link>https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance</link>
+      <guid isPermaLink="false">hardware-2026-12-28-03</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>摩尔线程确认将在 12 月 29–30 日北京 MUSA 开发者大会（MDC 2026）发布下一代桌面 GPU「庐山」（Huagang 架构），称其为中国首款支持硬件光线追踪的桌面显卡，并计划同场推出 10 余款新品，包括 S6000 AI 加速卡。厂商此前宣称庐山较上代 MTT S80 的 AAA 游戏性能提升 15 倍、光追性能约 50 倍、AI 算力 64 倍——均为厂商口径，未经独立实测。显存方面，厂商只说过容量为 S80（16GB）的 4 倍、为消费级显卡最大，媒体据此推算 64GB，但官方尚未确认容量、显存类型、功耗、售价与上市时间。明日发布会的关键看点是最终规格、驱动与游戏兼容性，以及大显存定价能否对本地 AI 用户形成实际吸引力。（日期：2026-12-26 至 2026-12-27（预告报道；正式发布为 12 月 29 日），来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance">https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>AMD RDNA 5（GFX13）进入 Mesa ACO 编译器，驱动先行于硬件【开源驱动动态】</title>
+      <link>https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement</link>
+      <guid isPermaLink="false">hardware-2026-12-28-02</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Phoronix 12 月 26 日报道，AMD 工程师 Mengyang Liu 已将下一代 GFX13 / RDNA 5 的初始支持合入 Mesa 的 ACO 着色器编译器（RADV Vulkan 与 RadeonSI OpenGL 的默认编译器），后续补丁仍在路上。此前 GFX13 已出现在 AMDGPU LLVM 后端、内核驱动补丁（含 DCN6 显示模块）与 RADV/RadeonSI 中。已曝光的架构变化包括计算着色器 User SGPR 由 16 个翻倍至 32 个、每 CU 最大 Local Data Share 由 64KB 增至 96KB（每 WGP 192KB）。初始支持将随 Mesa 27.0 于 2027 年第一季度发布，27.1/27.2 预计进一步打磨；RDNA 5 显卡预计 2027 年晚些时候才推出，AMD 尚未公布型号、价格与上市日期。这意味着 Linux 开源驱动会在硬件上市前数月就绪，对等 RDNA 5 的用户是积极信号，但不构成推迟当前购买的理由。（日期：2026-12-26（48 小时内补充），来源：Phoronix）</p><p>来源：</p><ul><li><a href="https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement">https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>DDR5 芯片现货价四周跌 17.7%，但内存条与整机价格未跟跌【供应链/价格数据】</title>
+      <link>https://ddrwatcher.com/briefs/week-2026-52</link>
+      <guid isPermaLink="false">hardware-2026-12-28-01</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>DDRWatcher 12 月 27 日更新的周报显示，DDR5 芯片现货周均价约 49.99 美元，周跌 5.1%、近四周跌 17.7%，12 月 24 日最新报价 49.17 美元，已低于 11 月约 51 美元的合约价，出现「现货低于合约」的倒挂；但同期 DDR5 内存条现货价近四周仅跌 0.3%，芯片跌幅传导到模组仅约 2%，且合约价数据仍停留在 10 月末、尚未重置。换言之，回调目前只发生在上游现货市场，零售内存条与整机价格并未松动。国内市场同样如此：12 月 27 日报道援引电脑城与线上数据称，半年前 1.7 万元的主机现约 2.5 万元，主流笔记本较 2025 年底涨 16%–64%，分析人士预计存储涨价动能或在 2027 年第二季度放缓、价格真正回落可能要到 2028 年前后（机构/商家观点，非承诺）。刚需购买仍应按现价决策，观望者可盯 2027 年第一季度合约价谈判结果。（日期：2026-12-27（周报更新；现货数据截至 12 月 24 日），来源：DDRWatcher 周报；凤凰网转 BRTV 报道）</p><p>来源：</p><ul><li><a href="https://ddrwatcher.com/briefs/week-2026-52">https://ddrwatcher.com/briefs/week-2026-52</a></li><li><a href="https://feng.ifeng.com/c/8zCWv7NDbog">https://feng.ifeng.com/c/8zCWv7NDbog</a></li></ul>]]></description>
+    </item>
     <item>
       <title>【未经证实爆料】桌面 Zen 6 改用 N2P，或推迟至 2027 年 Q3</title>
       <link>https://gazlog.jp/entry/zen6-ryzen-desktop-launch-q3-2027-below-6ghz/</link>

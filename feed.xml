@@ -5,8 +5,128 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻、电脑硬件新闻与事实热点简报合订本。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:14:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:13:40 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LLM-jp-4.2-8B Thinking 开源：8.59B、65K 上下文，Apache-2.0，附后训练数据</title>
+      <link>https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking</link>
+      <guid isPermaLink="false">ai-2026-12-28-08</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>日本国立信息学研究所（NII）LLMC 发布 llm-jp-4.2-8b-thinking，稠密 8.59B 参数、65,536 token 上下文，权重开放（Apache-2.0），同时提供 FP8、GGUF（Q4_K_M 约 5.5 GB）和 EAGLE-3 投机解码草稿模型，并公开了许可允许范围内的 SFT/DPO/RL 后训练数据。官方自测五类平均分 67.14，高于上一代 8B 的 55.45 和旧 33B 的 65.16，与 Qwen3.5-9B 的 67.02 接近；官方同时说明这是研究模型、不建议直接用于生产，且推理类基准仍弱于同级部分模型。值得关注的是「只重做后训练、不重训基座」带来的增益，以及数据一并开放的做法。（日期：2026-12-25（扩展收录），来源：Hugging Face 模型卡）</p><p>来源：</p><ul><li><a href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking">https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 inclusionAI Agent-Venus：125B/6B 与 35B/3B 多模态 Agent，许可证分开看</title>
+      <link>https://huggingface.co/inclusionAI/Agent-Venus-35BA3B</link>
+      <guid isPermaLink="false">ai-2026-12-28-07</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Agent-Venus 是面向工具调用、终端编码、文件、浏览器与桌面操控的多模态 MoE 家族：125BA6B（总参 125B、激活 6B，Qwen Community License 1.0）和 35BA3B（总参 35B、激活 3B，Apache-2.0），vLLM 示例为 256K 上下文（125B 需 4 卡 BF16，35B 单卡示例）。官方自测称 125B 在 20 项能力基准中 17 项第一，10 项行为安全基准 85.6 分（35B 为 81.6）；无独立复现。注意实际下载体积大于名称暗示：HF 元数据中 125B 仓库约 360 GB、35B 约 113.6 GB，自部署先按文件体积算显存。12 月 25 日新增 CUA Skill 与 macOS 点击演示。（日期：权重 2026-12-22/23，CUA Skill 更新 2026-12-25（扩展收录，此前未报），来源：Hugging Face 35BA3B；GitHub）</p><p>来源：</p><ul><li><a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B">https://huggingface.co/inclusionAI/Agent-Venus-35BA3B</a></li><li><a href="https://github.com/inclusionAI/Agent-Venus">https://github.com/inclusionAI/Agent-Venus</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>SK 海力士完成 HBM4E 开发并提前量产 8 层 32GB 版本【官方发布】</title>
+      <link>https://en.yna.co.kr/view/AEN20261227000500320</link>
+      <guid isPermaLink="false">hardware-2026-12-28-07</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>SK 海力士 12 月 27 日宣布完成第七代高带宽内存 HBM4E 开发，并提前开始量产 8-High 32GB 版本（8 颗 32Gb DRAM 堆叠），称是业界首个进入量产的 8 层 HBM4E。官方规格：单引脚数据速率超过 16Gbps，能效较 HBM4 提升 20% 以上；采用第六代 10nm 级（1c）DRAM、12nm 基础裸片与 Advanced MR-MUF 封装。提前量产的理由是客户需求转向 8 层 32GB 配置，公司将先向多家全球客户供应量产级样品做验证与系统优化，后续再扩展 8 层与 12 层（48GB）标准品及定制 HBM。未公布出货量、价格与客户名单；有分析师认为真正放量要看下一代 AI 加速器平台节奏。硬件角度看，HBM 产能扩张仍会与消费级 DRAM 争夺晶圆，是内存价格高位的重要背景。（日期：2026-12-27，来源：韩联社；Korea Times）</p><p>来源：</p><ul><li><a href="https://en.yna.co.kr/view/AEN20261227000500320">https://en.yna.co.kr/view/AEN20261227000500320</a></li><li><a href="https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e">https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>GitHub 推送保护默认拦截 Anthropic OAuth 令牌</title>
+      <link>https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/</link>
+      <guid isPermaLink="false">ai-2026-12-28-06</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>GitHub secret scanning 新增 Anthropic OAuth access token、refresh token、client secret 三类检测器，并在开启 push protection 时默认在推送阶段拦截；另新增 Baseten API key 等检测。公开仓库免费，组织私有/内部仓库需 GitHub Secret Protection。用 Claude Code 等工具的机器如果把凭据写进了代码，现在会在 push 时被挡下，而不是入库后才告警；但前提是仓库已开启 push protection，未开启则只有告警。（日期：2026-12-26，来源：GitHub Changelog）</p><p>来源：</p><ul><li><a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/">https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>华硕 CES 预告删去「下一代显卡」，新 GPU 期待降温【媒体报道】</title>
+      <link>https://www.hitcrit.com/hardware-tech/asus-softens-ces-2027-teaser-dropping-next-generation-graphics-card-claim-331856</link>
+      <guid isPermaLink="false">hardware-2026-12-28-06</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>TechPowerUp 12 月 27 日注意到，华硕 CES 2027 预告稿中原先的「next-generation graphics cards and power solutions（下一代显卡与电源方案）」已被悄悄改为「innovative graphics card and power solutions（创新显卡与电源方案）」，华硕未说明原因。媒体推测原措辞容易让人误以为 NVIDIA 或 AMD 将发布新一代游戏 GPU；在此前报道中，24GB 版 RTX 5080 与 RTX 50 Super 系列被传因 GDDR7/DRAM 价格高企而搁置或取消，AMD 新卡则被传要到 2028 年前后——这些均未经厂商证实。华硕 1 月 5 日「Explore the ROG Lab」虚拟发布仍会带来 ROG Zephyrus 笔记本更新（预计搭载 Intel Core Ultra 9 386H）、ROG Swift OLED 显示器与外设；显卡部分更可能是现有 RTX 50 / RX 9000 芯片的散热与外观更新。暂无型号、规格与售价公布，不必为 CES 新一代显卡推迟刚需购买。（日期：2026-12-27（TechPowerUp 报道；原预告稿为 12 月 14 日），来源：HitCrit 转述 TechPowerUp）</p><p>来源：</p><ul><li><a href="https://www.hitcrit.com/hardware-tech/asus-softens-ces-2027-teaser-dropping-next-generation-graphics-card-claim-331856">https://www.hitcrit.com/hardware-tech/asus-softens-ces-2027-teaser-dropping-next-generation-graphics-card-claim-331856</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Blood Browser 开源：26 MB 单文件无头浏览器，内置 MCP</title>
+      <link>https://github.com/context-dot-dev/blood-browser</link>
+      <guid isPermaLink="false">ai-2026-12-28-05</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Context.dev 以 MIT 开源 Blood Browser：不用 Chromium、从零写成的无头浏览器，单文件 26 MB，支持 Playwright/Puppeteer/Selenium 协议和内置 MCP server，可输出 HTML、Markdown、截图与 PDF。官方自测爬 933 页用 29 MB 内存、3.8 秒，对照 headless Chromium 的 1,011 MB；未经安全审计，官方明确提醒不要在存有密钥的机器上打开不可信页面，且不支持音视频播放。对 Agent 抓取场景是轻量替代选项，但成熟度仍早期。（日期：仓库创建 2026-12-25，v0.1.10 更新报道于 2026-12-27，来源：GitHub）</p><p>来源：</p><ul><li><a href="https://github.com/context-dot-dev/blood-browser">https://github.com/context-dot-dev/blood-browser</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>三星显示 CES 将展 1100Hz QD-OLED，另有 4K 360Hz 三模式与 5K 面板【官方预告】</title>
+      <link>https://en.sedaily.com/business/2026/12/27/samsung-display-to-unveil-1100hz-oled-monitor-panel-at-ces</link>
+      <guid isPermaLink="false">hardware-2026-12-28-05</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>三星显示 12 月 27 日宣布将在 CES 2027 首次展示 27 英寸 QD-OLED 游戏面板，支持双模式：高分辨率模式 600Hz、高刷新率模式最高 1100Hz，号称 OLED 显示器最高刷新率（具体分辨率组合未公布）。同场还有 31.5 英寸三模式 QD-OLED：原生 4K 360Hz，可切换 520Hz 与 680Hz；24.5 英寸 560Hz 电竞面板；31.5 英寸 5K（5120×2880）180PPI 面板，计划 2027 年下半年上市；以及面向办公/专业的 49 英寸 DQHD（32:9）超宽面板。这是面板厂商的展示预告，不等于零售显示器上市，价格与整机型号待 CES 及后续品牌发布。值得关注的是 4K 360Hz 三模式已与华硕等品牌新品参数对应，2027 年高端 OLED 显示器竞争将集中在多模式刷新率与文字清晰度。（日期：2026-12-27，来源：Seoul Economic Daily 英文版）</p><p>来源：</p><ul><li><a href="https://en.sedaily.com/business/2026/12/27/samsung-display-to-unveil-1100hz-oled-monitor-panel-at-ces">https://en.sedaily.com/business/2026/12/27/samsung-display-to-unveil-1100hz-oled-monitor-panel-at-ces</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>NVIDIA nano-code2video 开源：Agent 写代码生成可编辑 3D 场景，成本公开</title>
+      <link>https://aiaulis.com/en/juttu/nvidia-open-sources-tool-that-lets-ai-agents-code-editable-3d-scenes-a50879943ae2/</link>
+      <guid isPermaLink="false">ai-2026-12-28-04</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>NVIDIA Research 在 NVlabs/nanolize 中以 Apache-2.0 开源 nano-code2video：编码 Agent 写 Python/Blender 代码构建场景、灯光、相机与物理，再用 Cycles 渲染，产物是可再编辑的 3D 场景而非一次性像素视频。分单 Agent skill 与 Slurm 集群多 Agent harness 两部分，后者为 research preview，完整示例需 4 张 CUDA GPU 节点与付费模型会话。官方公开的成本很说明问题：40 秒拉力赛演示用了 515 个 Agent 会话、约 62.8 亿 token、模型费用约 4,518.60 美元（不含 GPU），且展示片依赖外部资产、无法仅凭仓库复现。（日期：2026-12-24/25（扩展收录），来源：AI Aulis 报道）</p><p>来源：</p><ul><li><a href="https://aiaulis.com/en/juttu/nvidia-open-sources-tool-that-lets-ai-agents-code-editable-3d-scenes-a50879943ae2/">https://aiaulis.com/en/juttu/nvidia-open-sources-tool-that-lets-ai-agents-code-editable-3d-scenes-a50879943ae2/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>铭凡预热 AI 6000 半高单槽 96GB 算力卡与 GX4 模块化平台【厂商预告】</title>
+      <link>https://www.notebookcheck.net/Minisforum-teases-eight-GPU-AI-server-setup-in-a-10-inch-rack.1488908.0.html</link>
+      <guid isPermaLink="false">hardware-2026-12-28-04</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>铭凡（MINISFORUM）在 CES 2027 前预热本地 AI 硬件：AI 6000 为半高、单槽 PCIe 算力卡，单涡轮风扇，官方宣称 96GB 板载内存、240 TOPS 算力；GX4 模块化平台单台可装 4 张加速卡（PCIe 5.0 交换芯片连接），两台可装入 10 英寸迷你机架组成 8 卡系统，若全用 96GB 版 AI 6000，板载内存合计 768GB；另有 19 英寸 8 台 GX4 机架方案与 192GB 统一内存的 MS-S1 MAX-P495 迷你工作站。铭凡计划 2027 年 1 月 6 日在 CES 介绍，核心芯片、内存类型与带宽、功耗、软件支持及售价均未公布。单槽 96GB 对小机箱本地大模型很有吸引力，但在芯片与带宽揭晓前，240 TOPS 的精度口径也无法横向比较。（日期：2026-12-27，来源：Notebookcheck；快科技）</p><p>来源：</p><ul><li><a href="https://www.notebookcheck.net/Minisforum-teases-eight-GPU-AI-server-setup-in-a-10-inch-rack.1488908.0.html">https://www.notebookcheck.net/Minisforum-teases-eight-GPU-AI-server-setup-in-a-10-inch-rack.1488908.0.html</a></li><li><a href="https://news.mydrivers.com/1/1176/1176364.htm">https://news.mydrivers.com/1/1176/1176364.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>RSIBench：冻结权重、Agent 改自己的 harness，未见任务平均 +3.75 个百分点</title>
+      <link>https://arxiv.org/abs/2612.41450v1</link>
+      <guid isPermaLink="false">ai-2026-12-28-03</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>arXiv 论文 RSIBench 让 7 个前沿模型在权重完全冻结的情况下，基于训练任务轨迹修订开源 Pi harness 的 18 个可编辑模块（提示、上下文、Agent loop、工具运行时等），5 轮后在 50 个未见的 held-out 任务上评测。7 个模型点估计全部为正，平均 RSI lift +3.75 个百分点（95% bootstrap 区间 +1.93 至 +5.80），Claude Opus 5 最高 +8.33（36.42→44.75），GPT-5.5 仅 +0.55 且在 Science 子集下降。局限也很清楚：每个模型-领域只有一次 5 轮搜索、held-out 子集仅 8–15 个任务、跨领域迁移不稳定，尚不能等同于递归自我改进。（日期：2026-12-24 提交 arXiv（扩展收录），来源：arXiv:2612.41450）</p><p>来源：</p><ul><li><a href="https://arxiv.org/abs/2612.41450v1">https://arxiv.org/abs/2612.41450v1</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>摩尔线程「庐山」游戏 GPU 明日揭晓：厂商宣称光追 50 倍，64GB 显存未证实【厂商预告＋传闻】</title>
+      <link>https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance</link>
+      <guid isPermaLink="false">hardware-2026-12-28-03</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>摩尔线程确认将在 12 月 29–30 日北京 MUSA 开发者大会（MDC 2026）发布下一代桌面 GPU「庐山」（Huagang 架构），称其为中国首款支持硬件光线追踪的桌面显卡，并计划同场推出 10 余款新品，包括 S6000 AI 加速卡。厂商此前宣称庐山较上代 MTT S80 的 AAA 游戏性能提升 15 倍、光追性能约 50 倍、AI 算力 64 倍——均为厂商口径，未经独立实测。显存方面，厂商只说过容量为 S80（16GB）的 4 倍、为消费级显卡最大，媒体据此推算 64GB，但官方尚未确认容量、显存类型、功耗、售价与上市时间。明日发布会的关键看点是最终规格、驱动与游戏兼容性，以及大显存定价能否对本地 AI 用户形成实际吸引力。（日期：2026-12-26 至 2026-12-27（预告报道；正式发布为 12 月 29 日），来源：VideoCardz）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance">https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Telegram TinyASR 走热：30–38 MiB 端侧语音识别，75 种语言，GPL-3.0</title>
+      <link>https://chipdispatch.com/articles/telegram-open-sources-tinyasr-35-mb-speech-models-for-75-languages</link>
+      <guid isPermaLink="false">ai-2026-12-28-02</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Telegram 在 Hugging Face 发布的 TinyASR 本周进入热门：INT4 量化模型每包约 30–38 MiB、加载约 46 MB 内存，覆盖 75 种语言/文字变体，Rust 库带 C API 与 WebAssembly，可在手机、桌面和浏览器端侧运行；官方数据称 Galaxy Z Fold7 上约 39 倍实时、Apple M5 Pro 约 120 倍实时（均为发布方自测）。许可证是 GPL-3.0-or-later，分发集成它的应用需开源自身代码，闭源商用集成前要先处理许可问题。（日期：2026-12 中旬发布，2026-12-27 报道走热，来源：Chip Dispatch 报道）</p><p>来源：</p><ul><li><a href="https://chipdispatch.com/articles/telegram-open-sources-tinyasr-35-mb-speech-models-for-75-languages">https://chipdispatch.com/articles/telegram-open-sources-tinyasr-35-mb-speech-models-for-75-languages</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>AMD RDNA 5（GFX13）进入 Mesa ACO 编译器，驱动先行于硬件【开源驱动动态】</title>
+      <link>https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement</link>
+      <guid isPermaLink="false">hardware-2026-12-28-02</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Phoronix 12 月 26 日报道，AMD 工程师 Mengyang Liu 已将下一代 GFX13 / RDNA 5 的初始支持合入 Mesa 的 ACO 着色器编译器（RADV Vulkan 与 RadeonSI OpenGL 的默认编译器），后续补丁仍在路上。此前 GFX13 已出现在 AMDGPU LLVM 后端、内核驱动补丁（含 DCN6 显示模块）与 RADV/RadeonSI 中。已曝光的架构变化包括计算着色器 User SGPR 由 16 个翻倍至 32 个、每 CU 最大 Local Data Share 由 64KB 增至 96KB（每 WGP 192KB）。初始支持将随 Mesa 27.0 于 2027 年第一季度发布，27.1/27.2 预计进一步打磨；RDNA 5 显卡预计 2027 年晚些时候才推出，AMD 尚未公布型号、价格与上市日期。这意味着 Linux 开源驱动会在硬件上市前数月就绪，对等 RDNA 5 的用户是积极信号，但不构成推迟当前购买的理由。（日期：2026-12-26（48 小时内补充），来源：Phoronix）</p><p>来源：</p><ul><li><a href="https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement">https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>中国日均 AI token 调用量超 1200 万亿，2027 年推进计量与计费标准</title>
+      <link>https://aiaulis.com/en/juttu/china-says-its-ai-use-has-passed-1-200-trillion-tokens-a-day-b836d8952a90/</link>
+      <guid isPermaLink="false">ai-2026-12-28-01</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>国家数据局经新华社披露：2026 年 11 月底中国 AI 模型日均 token 调用量超 1200 万亿，为 6 月 500 万亿的 2.4 倍、2024 年初的约 1.2 万倍；12 月 25 日全国数据工作会议提出 2027 年制定 token 计量、计费与质量评估标准，并出台合法数据用于训练/推理的规则。报道未公开输入/输出、免费/付费拆分与统计方法，不同 tokenizer 如何归一化也不清楚，因此该数字只能看作处理量级信号，不能直接换算为用户数或收入。（日期：2026-12-26 披露，2026-12-27 报道，来源：AI Aulis；MK 报道）</p><p>来源：</p><ul><li><a href="https://aiaulis.com/en/juttu/china-says-its-ai-use-has-passed-1-200-trillion-tokens-a-day-b836d8952a90/">https://aiaulis.com/en/juttu/china-says-its-ai-use-has-passed-1-200-trillion-tokens-a-day-b836d8952a90/</a></li><li><a href="https://www.mk.co.kr/en/world/12243720">https://www.mk.co.kr/en/world/12243720</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>DDR5 芯片现货价四周跌 17.7%，但内存条与整机价格未跟跌【供应链/价格数据】</title>
+      <link>https://ddrwatcher.com/briefs/week-2026-52</link>
+      <guid isPermaLink="false">hardware-2026-12-28-01</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>DDRWatcher 12 月 27 日更新的周报显示，DDR5 芯片现货周均价约 49.99 美元，周跌 5.1%、近四周跌 17.7%，12 月 24 日最新报价 49.17 美元，已低于 11 月约 51 美元的合约价，出现「现货低于合约」的倒挂；但同期 DDR5 内存条现货价近四周仅跌 0.3%，芯片跌幅传导到模组仅约 2%，且合约价数据仍停留在 10 月末、尚未重置。换言之，回调目前只发生在上游现货市场，零售内存条与整机价格并未松动。国内市场同样如此：12 月 27 日报道援引电脑城与线上数据称，半年前 1.7 万元的主机现约 2.5 万元，主流笔记本较 2025 年底涨 16%–64%，分析人士预计存储涨价动能或在 2027 年第二季度放缓、价格真正回落可能要到 2028 年前后（机构/商家观点，非承诺）。刚需购买仍应按现价决策，观望者可盯 2027 年第一季度合约价谈判结果。（日期：2026-12-27（周报更新；现货数据截至 12 月 24 日），来源：DDRWatcher 周报；凤凰网转 BRTV 报道）</p><p>来源：</p><ul><li><a href="https://ddrwatcher.com/briefs/week-2026-52">https://ddrwatcher.com/briefs/week-2026-52</a></li><li><a href="https://feng.ifeng.com/c/8zCWv7NDbog">https://feng.ifeng.com/c/8zCWv7NDbog</a></li></ul>]]></description>
+    </item>
     <item>
       <title>【未经证实爆料】桌面 Zen 6 改用 N2P，或推迟至 2027 年 Q3</title>
       <link>https://gazlog.jp/entry/zen6-ryzen-desktop-launch-q3-2027-below-6ghz/</link>
@@ -2286,126 +2406,6 @@
       <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
       <category>事实热点</category>
       <description><![CDATA[<p>他还称已与普京、习近平广泛讨论阻止伊朗拥有核武器的问题；伊朗外交部否认了特朗普关于伊朗可能研发化学和生物武器的说法。美方此前称正在探讨短期内再次打击伊朗的方案，时间表仍未确定。来源：CBS新闻、路透社（经冲突简报汇总）</p><p>来源：</p><ul><li><a href="https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589">https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>英伟达单日暴跌 14%，路透称 SEC 正调查其会计操作</title>
-      <link>https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-nvidia-s-usd2-5-trillion-rout-deepens-as-sec-accounting-probe-adds-to-wall-street-s-ai-sell-off/</link>
-      <guid isPermaLink="false">ai-2026-11-21-02</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>英伟达 11 月 20 日收跌 14.01% 至 125.53 美元，本周累计跌 23%，为金融危机以来最差单周；路透社报道美国 SEC 正在调查其会计操作，加州总检察长也已就先进芯片是否流入中国发出调查传票。两周来英伟达市值已蒸发约 2.5 万亿美元，叠加黄仁勋本月突然卸任 CEO 的余波。AMD 同日跌 13.3%，博通跌 12.2%，美光跌 13.9%。（来源：路透社、Motley Fool、Investopedia）</p><p>来源：</p><ul><li><a href="https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-nvidia-s-usd2-5-trillion-rout-deepens-as-sec-accounting-probe-adds-to-wall-street-s-ai-sell-off/">https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-nvidia-s-usd2-5-trillion-rout-deepens-as-sec-accounting-probe-adds-to-wall-street-s-ai-sell-off/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>AMD 发布 Adrenalin 26.11.2 驱动，扩大修复 SSD 写入与游戏崩溃</title>
-      <link>https://www.guru3d.com/archive/202611</link>
-      <guid isPermaLink="false">hardware-2026-11-21-02</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>AMD 发布 Adrenalin 26.11.2 驱动，扩大修复 SSD 写入与游戏崩溃：11 月 18 日更新的 26.11.2 在 26.11.1 基础上，把 SSD 过度写入修复扩展到更多老款 Radeon 显卡，并修复一批游戏崩溃问题。来源：Guru3D —</p><p>来源：</p><ul><li><a href="https://www.guru3d.com/archive/202611">https://www.guru3d.com/archive/202611</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>沙特主导联军20日警告也门红海港口荷台达周边平民撤离，胡塞武装则威胁袭击沙特红海港口</title>
-      <link>https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589</link>
-      <guid isPermaLink="false">hotspots-2026-11-21-02</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>同日，一艘驶出霍尔木兹海峡的油轮被不明飞行物击中起火，无人受伤；美军否认对伊朗格什姆岛发动新袭击。尽管地区紧张，国际油价20日下跌，布伦特原油料连续第三周周度下跌。来源：英国海上贸易行动办公室、路透社（经冲突简报汇总）</p><p>来源：</p><ul><li><a href="https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589">https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>美股 AI 抛售加剧：纳指单日跌 5.28%，标普进入技术性回调</title>
-      <link>https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11202026-12266027</link>
-      <guid isPermaLink="false">ai-2026-11-21-01</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>11 月 20 日纳斯达克综合指数跌 5.28%（逾 1200 点，史上第二大单日点数跌幅），抹去 2026 年全部涨幅；标普 500 跌 3.7%至 6902 点附近，跌破 7000 点并较历史高点回落 10%，进入技术性回调；纳指本周累计跌超 10%，为 2020 年 3 月以来最差一周。市场担忧 AI 投资回报与数据中心建设放缓。（来源：Investopedia、路透社、彭博社）</p><p>来源：</p><ul><li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11202026-12266027">https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11202026-12266027</a></li><li><a href="https://www.reuters.com/business/view-nasdaq-plunges-5-day-after-anthropic-debut-investors-still-believe-ai-2026-11-20/">https://www.reuters.com/business/view-nasdaq-plunges-5-day-after-anthropic-debut-investors-still-believe-ai-2026-11-20/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>NVIDIA 发布 GeForce 621.35 热修复，修补驱动狂写 SSD 问题</title>
-      <link>https://videocardz.com/newz/nvidia-releases-geforce-621-35-hotfix-to-fix-excessive-ssd-writes</link>
-      <guid isPermaLink="false">hardware-2026-11-21-01</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>NVIDIA 发布 GeForce 621.35 热修复，修补驱动狂写 SSD 问题：针对 621.14/621.24 驱动在后台向 nvlog.nvlgstg 文件持续写入、每小时最高可达 30GB 的问题，NVIDIA 于 11 月 20 日推出 621.35 热修复驱动，适用于 Win10/11。热修复为可选测试版，修复将并入后续 WHQL 正式版；AMD 此前也在 11 月 12 日的 Adrenalin 26.11.1 中修了类似问题。来源：VideoCardz —</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/nvidia-releases-geforce-621-35-hotfix-to-fix-excessive-ssd-writes">https://videocardz.com/newz/nvidia-releases-geforce-621-35-hotfix-to-fix-excessive-ssd-writes</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>俄军当地时间20日凌晨对乌克兰发动大规模导弹和无人机袭击，至少9人死亡</title>
-      <link>https://www.europesays.com/ukraine/74455/</link>
-      <guid isPermaLink="false">hotspots-2026-11-21-01</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>乌方称俄军发射了84枚巡航导弹、27枚弹道导弹和404架攻击型无人机，基辅三座跨第聂伯河大桥受损，多地断电断水；波兰方面称2枚俄军导弹和1架无人机坠入波兰境内。普京此前表示，克里米亚大桥遭袭后，俄方不会就海上停火或停止攻击能源设施进行谈判。来源：基辅独立报、纽约邮报</p><p>来源：</p><ul><li><a href="https://www.europesays.com/ukraine/74455/">https://www.europesays.com/ukraine/74455/</a></li><li><a href="https://nypost.com/2026/11/20/world-news/russian-attacks-on-kyiv-kill-3-cripple-bridges-and-cut-power/">https://nypost.com/2026/11/20/world-news/russian-attacks-on-kyiv-kill-3-cripple-bridges-and-cut-power/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>BAAJA 最终表决预计北京时间今日上午 9:30 左右举行，截至本简报发出时尚未进行</title>
-      <link>https://usnewspulse.com/congress/baaja-permitting-bill-clears-final-senate-hurdle-in-65-31-cloture-vote</link>
-      <guid isPermaLink="false">ai-2026-11-20-09</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>该法案 11 月 18 日已以 65–31 通过参议院最后一次终结辩论，只需简单多数即可通过，随后送交众议院；其中要求大型数据中心自担电网成本的条款被估算为十年多出约 350 亿美元。（来源：usnewspulse、Bloomberg Law 报道转述）</p><p>来源：</p><ul><li><a href="https://usnewspulse.com/congress/baaja-permitting-bill-clears-final-senate-hurdle-in-65-31-cloture-vote">https://usnewspulse.com/congress/baaja-permitting-bill-clears-final-senate-hurdle-in-65-31-cloture-vote</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>DeepMind 英国员工向中央仲裁委员会申请成立工会</title>
-      <link>https://thecontext.dev/zh/topics/frontier-models/</link>
-      <guid isPermaLink="false">ai-2026-11-20-08</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>据 The Context 汇总的 11 月 19 日动态，谷歌 DeepMind 的英国员工已向 CAC（中央仲裁委员会）提交工会承认申请；具体诉求与参与规模尚未公开披露。（来源：The Context 每日简报汇总）</p><p>来源：</p><ul><li><a href="https://thecontext.dev/zh/topics/frontier-models/">https://thecontext.dev/zh/topics/frontier-models/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>研究者称中国实验室新模型带有被禁 Blackwell 芯片的“指纹”（未证实）</title>
-      <link>https://agent.agentflare.org/social/ai/2026-11-19.html</link>
-      <guid isPermaLink="false">ai-2026-11-20-07</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>研究者 Will DePue 11 月 19 日在 X 上称，对六个已开源模型（包括 DeepSeek-V4-Pro、Kimi K3、MiniMax-M3）的权重取证显示，它们是在被出口管制的英伟达 Blackwell GB200/GB300 上初始化的，并称已获 OpenAI 与 Anthropic 资深研究者独立验证。该说法尚未经同行评议或官方证实，且即便属实也无法说明芯片所在地、获取途径或是否全程用于训练；同日该话题成为 X 上 AI 讨论热度第一。（来源：AgentFlare 汇总、Will DePue 的 X 帖文）</p><p>来源：</p><ul><li><a href="https://agent.agentflare.org/social/ai/2026-11-19.html">https://agent.agentflare.org/social/ai/2026-11-19.html</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>澳大利亚“100% 国产”大模型 Agentaus 1 被指套壳 DeepSeek（未证实）</title>
-      <link>https://ai123.com/newshub/18608</link>
-      <guid isPermaLink="false">ai-2026-11-20-06</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>堪培拉公司 Trellis Data 11 月 18 日开放 Agentaus 1，宣称 2200 亿参数、MMLU-Pro 84.4 分、全球第 43 位、100% 澳洲本土研发；多位 AI 评论者称三次检测的模型“指纹”均与 DeepSeek V4 Flash-0731 一致，创始人尚未公开回应。该指控目前只有检测者的说法，尚无独立机构复核。（来源：ai123、mlllm.io）</p><p>来源：</p><ul><li><a href="https://ai123.com/newshub/18608">https://ai123.com/newshub/18608</a></li><li><a href="https://www.mlllm.io/news/3879-australia-opens-up-sovereign-ai-model-agentaus-1-to-the-world/">https://www.mlllm.io/news/3879-australia-opens-up-sovereign-ai-model-agentaus-1-to-the-world/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>黑芝麻智能 11 月 19 日在深圳前海设立具身智能总部</title>
-      <link>https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=22346</link>
-      <guid isPermaLink="false">ai-2026-11-20-05</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>这家自动驾驶芯片企业以“前海 + 香港”双总部架构运营具身智能业务，战略是把机器人的“大脑与小脑”整合到单颗芯片中出售，对标英伟达 Jetson Thor 所在的机器人芯片赛道。（来源：KimKJ 中国 AI 简报）</p><p>来源：</p><ul><li><a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=22346">https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=22346</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>豆包工作上线 3 个月日活破 800 万，企业客户 ARR 破 20 亿元（11 月 18 日披露）</title>
-      <link>https://original.ifeng.com/c/8y9vwkPYfXa</link>
-      <guid isPermaLink="false">ai-2026-11-20-04</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>字节跳动公布，8 月 25 日上线的办公级产品豆包工作日活已超 800 万，企业客户年度经常性收入超 20 亿元；11 月 16 日上线的“工作台”功能首批覆盖金融、医疗、教育等 21 个专业场景，近期还接入了 Kimi、智谱 GLM、DeepSeek 等第三方模型。同日腾讯披露职场助手 WorkBuddy 日活超 1000 万、日均 token 调用超 100 万亿次。（来源：凤凰网科技、网易科技、IT 之家）</p><p>来源：</p><ul><li><a href="https://original.ifeng.com/c/8y9vwkPYfXa">https://original.ifeng.com/c/8y9vwkPYfXa</a></li><li><a href="https://www.163.com/tech/article/LC20P02I00098IEO.html">https://www.163.com/tech/article/LC20P02I00098IEO.html</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>路透社 11 月 18 日调查：Meta 智能体 Muse 被指混淆用户对话、触及加密消息</title>
-      <link>https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/</link>
-      <guid isPermaLink="false">ai-2026-11-20-03</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>路透社查阅 20 多份 Meta 内部帖子后报道，员工的 Muse 出现过发送他人育儿请求、职业建议、订单信息乃至他人银行余额的情况；路透社联合 Signal 与 AI Now 研究所复现发现，Muse 可通过安卓通知读取权限获取未接入的 Signal 消息预览（iPhone 测试中被拦截）。Meta 回应称属“个别事件”，多数是已修复的幻觉；路透社未能证实所显示的银行余额是真实数据还是幻觉，问题规模尚不清楚。（来源：路透社、Ars Technica）</p><p>来源：</p><ul><li><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/</a></li><li><a href="https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/">https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>习特 11 月 19 日深圳会晤：AI 安全风险成核心议题</title>
-      <link>https://wallstreetcn.com/articles/3786272</link>
-      <guid isPermaLink="false">ai-2026-11-20-02</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>习近平强调中美应加强沟通协调、防范人工智能安全风险，“确保人工智能始终处于人类控制之下”；特朗普则在 APEC 致辞中称美国反对任何形式的 AI“全球主义式监管”，反对扼杀“超级智能”。两国 9 月已同意建立 AI 突发事件紧急沟通渠道，相关细节预计在此次会晤中敲定；官方公报未提及半导体出口管制。（来源：新华社、联合早报 / 法新社）</p><p>来源：</p><ul><li><a href="https://wallstreetcn.com/articles/3786272">https://wallstreetcn.com/articles/3786272</a></li><li><a href="https://www.zaobao.com.sg/news/world/story20261119-10024026">https://www.zaobao.com.sg/news/world/story20261119-10024026</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>英伟达确认 Vera Rubin 首季收入近 200 亿美元</title>
-      <link>https://www.fool.com/earnings/call-transcripts/2026/11/18/nvidia-nvda-q3-2027-earnings-call-transcript/</link>
-      <guid isPermaLink="false">hardware-2026-11-20-02</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>英伟达确认 Vera Rubin 首季收入近 200 亿美元：11 月 17 日财报电话会上，临时 CEO Colette Kress 称 Vera Rubin 平台在首个量产出货季度贡献近 200 亿美元收入，是英伟达史上爬坡最快的产品；NVL72 机架已在 CoreWeave、谷歌云、微软 Azure、甲骨文云等客户处运行。财报本身（营收 1,158 亿美元、Q4 指引 1,300 亿美元）已在 11 月 18 日简报推送。来源：Motley Fool 财报电话会实录 —</p><p>来源：</p><ul><li><a href="https://www.fool.com/earnings/call-transcripts/2026/11/18/nvidia-nvda-q3-2027-earnings-call-transcript/">https://www.fool.com/earnings/call-transcripts/2026/11/18/nvidia-nvda-q3-2027-earnings-call-transcript/</a></li></ul>]]></description>
     </item>
   </channel>
 </rss>
