@@ -5,8 +5,64 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:13:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:14:14 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>【官方发布】ASRock 公布 CES 2027 阵容：Intel Z990 主板、520Hz 显示器、3000W 电源</title>
+      <link>https://idc.chase.com/newspublic/story?article=4db1b0dcb7b3c1ea&amp;controller=newspublic&amp;action=search&amp;module=default</link>
+      <guid isPermaLink="false">hardware-2026-12-29-07</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>ASRock 于 12 月 28 日通过新闻稿公布 CES 2027 展品。主板方面是面向 Intel 下一代 LGA1954 插槽（Nova Lake / Core Ultra Series 4 平台）的 Z990 系列，共 12 款：Taichi OCF（极限超频）、Taichi Creator（工作站/AI，强调网络）、Taichi / Taichi White / Taichi Lite 三款旗舰、Z990 Nova WiFi（多数高速 M.2 槽移到显卡上方以利散热）、Challenger 等主流与 Mini-ITX 型号；Taichi 一体水冷全系兼容 LGA1954。显示器有两款：32 英寸 Taichi TCO32USB 采用第四代 Tandem WOLED，峰值 HDR 亮度 1500 nits，双模切换 4K 240Hz / FHD 480Hz；27 英寸 Phantom Gaming PG27QSDH 为 IPS 三模，QHD 275Hz / FHD 360Hz / HD 520Hz。电源包括标准 ATX 尺寸的 3000W WS-T3000P（四组原生 12V-2x6 接口，面向多 GPU/工作站）及 1650W、1350W 等型号；另有 8 升 DeskMeet X600 搭配 RX 9060 XT PRO 16GB 的 SteamOS 小主机。值得关注：这是 Z990/LGA1954 平台首批成规模的官方主板阵容，说明 Nova Lake 平台已进入板厂公开预热阶段；但新闻稿未给价格与上市时间，CES 展期为 2027 年 1 月 6–9 日。（日期：2026-12-28，来源：ASRock 新闻稿（PR Newswire 转载）；ASCII.jp 报道）</p><p>来源：</p><ul><li><a href="https://idc.chase.com/newspublic/story?article=4db1b0dcb7b3c1ea&amp;controller=newspublic&amp;action=search&amp;module=default">https://idc.chase.com/newspublic/story?article=4db1b0dcb7b3c1ea&amp;controller=newspublic&amp;action=search&amp;module=default</a></li><li><a href="https://ascii.jp/en/elem/000/004/464/4464960/">https://ascii.jp/en/elem/000/004/464/4464960/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体核查】华硕撤下「下一代显卡」措辞，CES 2027 新架构显卡预期降温</title>
+      <link>https://www.techspot.com/community/topics/asus-quietly-removes-next-generation-graphics-cards-from-ces-2027-teaser-dashing-hopes-of-an-rdna-5-reveal.300009/</link>
+      <guid isPermaLink="false">hardware-2026-12-29-06</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>多家媒体 12 月 28 日报道：华硕 12 月 14 日的 ROG CES 2027 预热稿原写「next-generation graphics cards and power solutions」，现已改为「innovative graphics card and power solutions」。据 UNIKO's Hardware 与 IT之家对 Wayback 存档的比对，改动实际发生在 12 月 15–16 日之间，并非 12 月 28 日当天；ROG 活动仍定于太平洋时间 2027 年 1 月 5 日 19:00（北京时间 1 月 6 日 11:00），议程仍含显卡、Zephyrus 笔记本、Swift OLED 显示器与外设。值得关注：华硕上次用「下一代显卡」措辞是 CES 2025 前夕，随后 RTX 50 系发布；这次撤回加上 RTX 50 Super / RTX 5080 24GB 因显存涨价搁置的传闻，意味着 CES 上更可能是现有芯片的散热/外观改款，而非 RTX 60 或 RDNA 5 新架构——但这只是文案变化引发的预期修正，华硕与 NVIDIA、AMD 均未官方否认或确认任何时间表，相关上市时间（RDNA 5 传闻 2027 下半年、RTX 60 传闻更晚）仍属爆料。（日期：2026-12-28，来源：TechSpot；Guru3D；快科技）</p><p>来源：</p><ul><li><a href="https://www.techspot.com/community/topics/asus-quietly-removes-next-generation-graphics-cards-from-ces-2027-teaser-dashing-hopes-of-an-rdna-5-reveal.300009/">https://www.techspot.com/community/topics/asus-quietly-removes-next-generation-graphics-cards-from-ces-2027-teaser-dashing-hopes-of-an-rdna-5-reveal.300009/</a></li><li><a href="https://www.guru3d.com/story/asus-removes-nextgeneration-graphics-cards-from-its-ces-2027-rog-teaser/">https://www.guru3d.com/story/asus-removes-nextgeneration-graphics-cards-from-its-ces-2027-rog-teaser/</a></li><li><a href="https://news.mydrivers.com/1/1176/1176596.htm">https://news.mydrivers.com/1/1176/1176596.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方公告】摩尔线程拟发布 MTT S6000 等四款 GPU，尚无销售收入</title>
+      <link>https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcna5990291.shtml</link>
+      <guid isPermaLink="false">hardware-2026-12-29-05</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>摩尔线程 12 月 28 日晚间公告，拟在 12 月 29–30 日于北京举行的 2026 MUSA 开发者大会发布四款新品：MTT S6000（继 S5000 的旗舰 GPU，面向云端大模型训练/推理，构建智算卡—服务器—超节点—集群方案，宣称十万卡级集群可支撑十万亿参数模型训练）、MTT T1000（数据中心级 AI 推理 GPU）、MTT S180（面向个人智算/创作/娱乐的全功能显卡）、MTT X500（面向 CAD/CAE/BIM 与端侧推理的专业显卡），均基于 MUSA 统一架构。值得关注：国产全功能 GPU 一次铺开云端训练、推理、个人与专业四条线；但公告明确产品仍处客户技术对接与订单沟通阶段、尚未形成销售收入，十万卡方案待商业化验证，且未披露制程、显存、算力、功耗、价格与量产时间，不能写成已量产或已获订单，具体规格要看大会发布。（日期：2026-12-28，来源：新浪科技（转 IT之家）；经济观察网）</p><p>来源：</p><ul><li><a href="https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcna5990291.shtml">https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcna5990291.shtml</a></li><li><a href="http://jg-static.eeo.com.cn/article/info?id=55b81907b30bd01aaaba120561dd7d5a">http://jg-static.eeo.com.cn/article/info?id=55b81907b30bd01aaaba120561dd7d5a</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方文件/媒体报道】美国国防部将长鑫存储移出 1260H 名单，保留重新列入权利</title>
+      <link>https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/</link>
+      <guid isPermaLink="false">hardware-2026-12-29-04</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>路透社 12 月 28 日报道，美国国防部在《联邦公报》通知中决定将长鑫存储（CXMT，中国最大 DRAM 厂商）移出 1260H「中国军方企业」名单，理由是遵循 8 月 18 日美国哥伦比亚特区巡回上诉法院在禾赛案中的裁决（程序正当性问题）；通知明确为「without prejudice」，即保留日后以补充理由重新列入的权利。值得关注：1260H 名单本身并不禁止私营企业购买长鑫芯片，主要影响是声誉与美国政府采购（另一项禁止联邦机构采购含长鑫芯片产品的法规仍将于 2027 年 12 月生效，不受此次移出影响）；在 DRAM 供应被 AI 数据中心大量吸收、价格高企的背景下，长鑫的扩产与客户拓展少了一层标签压力，但状态仍可能反复。（日期：2026-12-28，来源：Reuters）</p><p>来源：</p><ul><li><a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【供应链/机构数据】内存价格分化：DDR5 现货跌 16% 零售未跟，2027 Q1 DRAM 续涨、NAND 转跌</title>
+      <link>https://tech-insider.org/when-will-ram-prices-go-down-ddr5-chips-fell-16-percent-retail-lags/</link>
+      <guid isPermaLink="false">hardware-2026-12-29-03</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12 月 28 日多家机构数据汇总显示：TrendForce 数据下 DDR5 2Gx8 芯片现货价自 12 月初至 12 月 22 日跌约 16%（16Gbit 均价由 10 月底约 61.50 美元降至 12 月 22 日约 50.83 美元），512Gb TLC NAND 晶圆现货曾一周跌约 20%；但零售端几乎未跟跌，12 月 27 日 Amazon 桌面 DDR5 指数仍约 15.62 美元/GB、近 7 天微涨 0.8%，M.2 NVMe SSD 约 129.99 美元/TB。群智咨询（Sigmaintell）同日预测 2027 年 Q1 延续分化：DRAM 各类继续上涨（DDR4 16Gb 环比 +8%、LPDDR5X 12GB +13% 等），NAND 则转跌（256GB UFS 3.1 -8%、512GB PCIe 4.0 SSD -4%）。值得关注：现货先行、零售滞后，SSD 有望先于内存降价，消费级 DRAM 的明显缓解被机构推迟到 2027 年下半年；近期装机预算仍应按高价内存规划。（日期：2026-12-28，来源：Tech Insider（汇总 TrendForce）；Longbridge（群智咨询预测）；ratioDB 周报）</p><p>来源：</p><ul><li><a href="https://tech-insider.org/when-will-ram-prices-go-down-ddr5-chips-fell-16-percent-retail-lags/">https://tech-insider.org/when-will-ram-prices-go-down-ddr5-chips-fell-16-percent-retail-lags/</a></li><li><a href="https://longbridge.com/en/news/309857908">https://longbridge.com/en/news/309857908</a></li><li><a href="https://ratiodb.com/news/2026-w52/">https://ratiodb.com/news/2026-w52/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方代码合并】Linux 7.5 DRM 合并：AMD RDNA5（GFX13）与 Intel Nova Lake P、Crescent Island 驱动就绪</title>
+      <link>https://fosswire.org/news/linux-75-drm-merge-brings-amd-gfx13-rdna5-enablement-intel-c</link>
+      <guid isPermaLink="false">hardware-2026-12-29-02</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12 月 28 日报道的 Linux 7.5 DRM 拉取请求已合并大批硬件使能代码：AMD 方面 AMDGPU 开始启用 GFX13 图形 IP（预计对应 2027 年发布的 RDNA5）及 GMC 13、SoC v2、SDMA v8 等配套 IP 块，AMDXDNA 加速器驱动新增 AIE4 支持（预计对应 Zen 6 平台 NPU）；Intel 方面 Crescent Island（GPU D 系列 AI 推理加速卡）与 Nova Lake P 核显脱离 force_probe、标记为稳定，并加入 Panel Replay/PSR2、HWMON 风扇控制等；NVIDIA 继续扩充 Nova 开源驱动。值得关注：驱动使能跑在零售硬件之前是下一代平台的可靠先行信号，RDNA5 与 Nova Lake 的 Linux 支持在 2027 年硬件上市前就已落地，但这不等于产品发布或性能信息。（日期：2026-12-28，来源：FOSS Wire（引 Phoronix））</p><p>来源：</p><ul><li><a href="https://fosswire.org/news/linux-75-drm-merge-brings-amd-gfx13-rdna5-enablement-intel-c">https://fosswire.org/news/linux-75-drm-merge-brings-amd-gfx13-rdna5-enablement-intel-c</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布/媒体报道】华硕发布 PCIe 6.0 铜缆直连服务器 RS720A-E14B-R32U</title>
+      <link>https://diy.zol.com.cn/1290/12903289.html</link>
+      <guid isPermaLink="false">hardware-2026-12-29-01</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>中关村在线 12 月 28 日报道，华硕发布面向 AMD「Venice」EPYC 9006 系列的双路 2U 服务器 RS720A-E14B-R32U：主板取消传统 PCIe 插槽，改用 MCIO/MXIO 连接器加内部铜缆分配 192 条 PCIe 6.0 通道，32 块 E3.S SSD 各占 x4 直连 CPU（单盘理论带宽约 30GB/s、聚合约 960GB/s），其余通道给四块 800GbE 网卡，全程不经 PCIe 交换芯片；搭载两颗 128 核 Zen 6c 的 EPYC 9746（最高加速 4.1GHz）、八通道 DDR5（兼容 DDR5-8000 RDIMM 与 MRDIMM-11200）、双冗余 3200W 电源，遵循 OCP DC-MHS 规范。值得关注：PCIe 6.0（64GT/s、PAM4）信号容错余量大幅收窄，铜缆直连成为绕开 PCB 走线限制的工程路线，这台机器是该思路的早期量产形态样本；未公布价格。（日期：2026-12-28，来源：中关村在线）</p><p>来源：</p><ul><li><a href="https://diy.zol.com.cn/1290/12903289.html">https://diy.zol.com.cn/1290/12903289.html</a></li></ul>]]></description>
+    </item>
     <item>
       <title>SK 海力士完成 HBM4E 开发并提前量产 8 层 32GB 版本【官方发布】</title>
       <link>https://en.yna.co.kr/view/AEN20261227000500320</link>

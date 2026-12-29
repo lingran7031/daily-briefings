@@ -5,8 +5,128 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻、电脑硬件新闻与事实热点简报合订本。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:13:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:14:14 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sand AI 开放 MAGI-2 权重：482B 音视频模型，非商用许可</title>
+      <link>https://huggingface.co/sand-ai/MAGI-2</link>
+      <guid isPermaLink="false">ai-2026-12-29-08</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Sand AI 发布 MAGI-2 基础模型权重与推理代码，单次前向同时生成视频与同步音轨；开放版输出 540p/720p。模型总参数 482B、每 token 激活约 27B，BF16 权重约 965GB，官方称推理需 8 张约 240GB 显存的 GPU，80GB/141GB 卡无法容纳。权重采用 MAGI Model Community License v1.0：非商用免费，任何商用（包括企业内部评估）须单独书面授权，且不得用其输出训练其他模型——是「权重可下载」，不是宽松开源。（日期：2026-12-28，来源：Hugging Face 模型卡）</p><p>来源：</p><ul><li><a href="https://huggingface.co/sand-ai/MAGI-2">https://huggingface.co/sand-ai/MAGI-2</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>原力灵机开源 DM1-Flash：5B 机器人基础模型，Apache 2.0</title>
+      <link>https://github.com/dexmal/opendm</link>
+      <guid isPermaLink="false">ai-2026-12-29-07</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>DM1-Flash 将视觉语言推理主干（基于 Qwen3.5-4B）与约 0.8B 动作专家合进同一策略，权重与推理代码以 Apache 2.0 开源，单张 RTX 4090 24GB 即可运行（另需约 21GiB 主机内存；RTX 4090 D、H200 等被明确列为不支持）。官方自测在 178 项真机任务、534 次试验中零样本成功率 62.92%（Thinking 模式），未经独立复现；SFT 训练代码与配方尚未发布，目前是「可运行、可评测」而非完整训练套件。（日期：2026-12-28（仓库提交 12-27，正式发布 12-28），来源：GitHub OpenDM 仓库；Hugging Face 权重）</p><p>来源：</p><ul><li><a href="https://github.com/dexmal/opendm">https://github.com/dexmal/opendm</a></li><li><a href="https://huggingface.co/Dexmal/DM1-Flash">https://huggingface.co/Dexmal/DM1-Flash</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】ASRock 公布 CES 2027 阵容：Intel Z990 主板、520Hz 显示器、3000W 电源</title>
+      <link>https://idc.chase.com/newspublic/story?article=4db1b0dcb7b3c1ea&amp;controller=newspublic&amp;action=search&amp;module=default</link>
+      <guid isPermaLink="false">hardware-2026-12-29-07</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>ASRock 于 12 月 28 日通过新闻稿公布 CES 2027 展品。主板方面是面向 Intel 下一代 LGA1954 插槽（Nova Lake / Core Ultra Series 4 平台）的 Z990 系列，共 12 款：Taichi OCF（极限超频）、Taichi Creator（工作站/AI，强调网络）、Taichi / Taichi White / Taichi Lite 三款旗舰、Z990 Nova WiFi（多数高速 M.2 槽移到显卡上方以利散热）、Challenger 等主流与 Mini-ITX 型号；Taichi 一体水冷全系兼容 LGA1954。显示器有两款：32 英寸 Taichi TCO32USB 采用第四代 Tandem WOLED，峰值 HDR 亮度 1500 nits，双模切换 4K 240Hz / FHD 480Hz；27 英寸 Phantom Gaming PG27QSDH 为 IPS 三模，QHD 275Hz / FHD 360Hz / HD 520Hz。电源包括标准 ATX 尺寸的 3000W WS-T3000P（四组原生 12V-2x6 接口，面向多 GPU/工作站）及 1650W、1350W 等型号；另有 8 升 DeskMeet X600 搭配 RX 9060 XT PRO 16GB 的 SteamOS 小主机。值得关注：这是 Z990/LGA1954 平台首批成规模的官方主板阵容，说明 Nova Lake 平台已进入板厂公开预热阶段；但新闻稿未给价格与上市时间，CES 展期为 2027 年 1 月 6–9 日。（日期：2026-12-28，来源：ASRock 新闻稿（PR Newswire 转载）；ASCII.jp 报道）</p><p>来源：</p><ul><li><a href="https://idc.chase.com/newspublic/story?article=4db1b0dcb7b3c1ea&amp;controller=newspublic&amp;action=search&amp;module=default">https://idc.chase.com/newspublic/story?article=4db1b0dcb7b3c1ea&amp;controller=newspublic&amp;action=search&amp;module=default</a></li><li><a href="https://ascii.jp/en/elem/000/004/464/4464960/">https://ascii.jp/en/elem/000/004/464/4464960/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>腾讯混元 Hypa：不改编程 Agent 框架，用五个接口操控机器人</title>
+      <link>https://tech.ifeng.com/c/8zEVbgVvwYy</link>
+      <guid isPermaLink="false">ai-2026-12-29-06</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Hypa（Hunyuan Physical Agent）直接复用 Claude Code、Codex 等成熟编程 Agent 的运行框架，通过 /spec、/status、/observe、/act、/finish 五个接口连接机器人，且不提供仿真器特权信息。基于 Hy4 Base、用 30 万条通用 Agent 轨迹加 10 万条机器人轨迹训练的 Hy4-Hypa，在 RoboDojo 与 RoboTwin 2.0 双臂桌面仿真中平均成功率自报由 34.0% 升至 64.7%，单任务成本由 1.28 美元降至 0.52 美元。全部结果为仿真自测，真机验证是下一步；开源框架的发布时间与许可证尚未公布。（日期：2026-12-28，来源：凤凰网科技（IT之家））</p><p>来源：</p><ul><li><a href="https://tech.ifeng.com/c/8zEVbgVvwYy">https://tech.ifeng.com/c/8zEVbgVvwYy</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体核查】华硕撤下「下一代显卡」措辞，CES 2027 新架构显卡预期降温</title>
+      <link>https://www.techspot.com/community/topics/asus-quietly-removes-next-generation-graphics-cards-from-ces-2027-teaser-dashing-hopes-of-an-rdna-5-reveal.300009/</link>
+      <guid isPermaLink="false">hardware-2026-12-29-06</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>多家媒体 12 月 28 日报道：华硕 12 月 14 日的 ROG CES 2027 预热稿原写「next-generation graphics cards and power solutions」，现已改为「innovative graphics card and power solutions」。据 UNIKO's Hardware 与 IT之家对 Wayback 存档的比对，改动实际发生在 12 月 15–16 日之间，并非 12 月 28 日当天；ROG 活动仍定于太平洋时间 2027 年 1 月 5 日 19:00（北京时间 1 月 6 日 11:00），议程仍含显卡、Zephyrus 笔记本、Swift OLED 显示器与外设。值得关注：华硕上次用「下一代显卡」措辞是 CES 2025 前夕，随后 RTX 50 系发布；这次撤回加上 RTX 50 Super / RTX 5080 24GB 因显存涨价搁置的传闻，意味着 CES 上更可能是现有芯片的散热/外观改款，而非 RTX 60 或 RDNA 5 新架构——但这只是文案变化引发的预期修正，华硕与 NVIDIA、AMD 均未官方否认或确认任何时间表，相关上市时间（RDNA 5 传闻 2027 下半年、RTX 60 传闻更晚）仍属爆料。（日期：2026-12-28，来源：TechSpot；Guru3D；快科技）</p><p>来源：</p><ul><li><a href="https://www.techspot.com/community/topics/asus-quietly-removes-next-generation-graphics-cards-from-ces-2027-teaser-dashing-hopes-of-an-rdna-5-reveal.300009/">https://www.techspot.com/community/topics/asus-quietly-removes-next-generation-graphics-cards-from-ces-2027-teaser-dashing-hopes-of-an-rdna-5-reveal.300009/</a></li><li><a href="https://www.guru3d.com/story/asus-removes-nextgeneration-graphics-cards-from-its-ces-2027-rog-teaser/">https://www.guru3d.com/story/asus-removes-nextgeneration-graphics-cards-from-its-ces-2027-rog-teaser/</a></li><li><a href="https://news.mydrivers.com/1/1176/1176596.htm">https://news.mydrivers.com/1/1176/1176596.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>vLLM Semantic Router 发布 MOBIUS-1 Flash：9B 开源决策模型</title>
+      <link>https://huggingface.co/vllm-sr/mobius-1-flash</link>
+      <guid isPermaLink="false">ai-2026-12-29-05</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>这是一个「只做判断、不生成长文本」的 Loop Transformer：32 层中 12 层以相同权重跑两遍，等效深度 44 层；一次读取文本、图像、视频或 PDF，返回结构化答案与概率。权重 Apache 2.0，INT4 版 6.4GiB、官方称可装进 12GB 显卡。团队自报 Decision Bench 93.1%（997/1071，BF16 自测）、单问题中位延迟 70ms（FP8、单张 AMD MI325X、约 2000 token 文本）——延迟数据来自数据中心 GPU，与 12GB 桌面卡的适配声明是两回事；vLLM、SGLang、llama.cpp 等原生推理支持仍在开发中。（日期：2026-12-28，来源：Hugging Face 模型页）</p><p>来源：</p><ul><li><a href="https://huggingface.co/vllm-sr/mobius-1-flash">https://huggingface.co/vllm-sr/mobius-1-flash</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方公告】摩尔线程拟发布 MTT S6000 等四款 GPU，尚无销售收入</title>
+      <link>https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcna5990291.shtml</link>
+      <guid isPermaLink="false">hardware-2026-12-29-05</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>摩尔线程 12 月 28 日晚间公告，拟在 12 月 29–30 日于北京举行的 2026 MUSA 开发者大会发布四款新品：MTT S6000（继 S5000 的旗舰 GPU，面向云端大模型训练/推理，构建智算卡—服务器—超节点—集群方案，宣称十万卡级集群可支撑十万亿参数模型训练）、MTT T1000（数据中心级 AI 推理 GPU）、MTT S180（面向个人智算/创作/娱乐的全功能显卡）、MTT X500（面向 CAD/CAE/BIM 与端侧推理的专业显卡），均基于 MUSA 统一架构。值得关注：国产全功能 GPU 一次铺开云端训练、推理、个人与专业四条线；但公告明确产品仍处客户技术对接与订单沟通阶段、尚未形成销售收入，十万卡方案待商业化验证，且未披露制程、显存、算力、功耗、价格与量产时间，不能写成已量产或已获订单，具体规格要看大会发布。（日期：2026-12-28，来源：新浪科技（转 IT之家）；经济观察网）</p><p>来源：</p><ul><li><a href="https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcna5990291.shtml">https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcna5990291.shtml</a></li><li><a href="http://jg-static.eeo.com.cn/article/info?id=55b81907b30bd01aaaba120561dd7d5a">http://jg-static.eeo.com.cn/article/info?id=55b81907b30bd01aaaba120561dd7d5a</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁数科开源 DT-OCR-1.0：0.8B 文档 OCR，Apache 2.0</title>
+      <link>https://github.com/ant-research/DT-OCR</link>
+      <guid isPermaLink="false">ai-2026-12-29-04</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>DT-OCR-1.0 由 Qwen3.5 微调，配合 PP-DocLayoutV4 版面模型处理多页 PDF，输出 Markdown、HTML 表格与 LaTeX 公式。官方自报 OmniDocBench v1.6 总分 97.83（1651 页，对比中第一），Real5-OmniDocBench 94.07（18 个模型中第二，其中 16 个模型的分数引自 PaddleOCR-VL-1.8 模型卡，口径混合）；单张 A800、并发 160 时吞吐 4.09 页/秒。仓库附官方评测复现流程，分数可自行核查；已知局限包括漏字、数字拆分、阅读顺序错误，且不支持跨页表格拼接。（日期：2026-12-28，来源：GitHub ant-research/DT-OCR；Hugging Face 权重）</p><p>来源：</p><ul><li><a href="https://github.com/ant-research/DT-OCR">https://github.com/ant-research/DT-OCR</a></li><li><a href="https://huggingface.co/inclusionAI/DT-OCR-1.0">https://huggingface.co/inclusionAI/DT-OCR-1.0</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方文件/媒体报道】美国国防部将长鑫存储移出 1260H 名单，保留重新列入权利</title>
+      <link>https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/</link>
+      <guid isPermaLink="false">hardware-2026-12-29-04</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>路透社 12 月 28 日报道，美国国防部在《联邦公报》通知中决定将长鑫存储（CXMT，中国最大 DRAM 厂商）移出 1260H「中国军方企业」名单，理由是遵循 8 月 18 日美国哥伦比亚特区巡回上诉法院在禾赛案中的裁决（程序正当性问题）；通知明确为「without prejudice」，即保留日后以补充理由重新列入的权利。值得关注：1260H 名单本身并不禁止私营企业购买长鑫芯片，主要影响是声誉与美国政府采购（另一项禁止联邦机构采购含长鑫芯片产品的法规仍将于 2027 年 12 月生效，不受此次移出影响）；在 DRAM 供应被 AI 数据中心大量吸收、价格高企的背景下，长鑫的扩产与客户拓展少了一层标签压力，但状态仍可能反复。（日期：2026-12-28，来源：Reuters）</p><p>来源：</p><ul><li><a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 inclusionAI 发布 Duo 1.2 权重：全双工音视频交互，许可受限</title>
+      <link>https://origotech.dev/articles/inclusionai-duo-1-2-full-duplex-weights/</link>
+      <guid isPermaLink="false">ai-2026-12-29-03</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Duo 1.2 是可边听边说、能被打断的实时音视频交互模型，本次放出 causal base（154.06GB、50 步采样）、四步蒸馏版（2.79GB 覆盖层，须配合 base）与 FP8 量化版（47.03GB）三套权重，参考流式部署需 8 张 NVIDIA GPU。代码为 Apache 2.0，但权重继承 MiniMax H3 Community License：美国、欧盟、英国、韩国不在授权辖区内，年营收超 2000 万美元的商用产品须事先书面授权——下载无门槛，使用有限制。（日期：2026-12-28（蒸馏与量化仓库 12-27 上传，base 12-28 更新），来源：OrigoTech 报道）</p><p>来源：</p><ul><li><a href="https://origotech.dev/articles/inclusionai-duo-1-2-full-duplex-weights/">https://origotech.dev/articles/inclusionai-duo-1-2-full-duplex-weights/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【供应链/机构数据】内存价格分化：DDR5 现货跌 16% 零售未跟，2027 Q1 DRAM 续涨、NAND 转跌</title>
+      <link>https://tech-insider.org/when-will-ram-prices-go-down-ddr5-chips-fell-16-percent-retail-lags/</link>
+      <guid isPermaLink="false">hardware-2026-12-29-03</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12 月 28 日多家机构数据汇总显示：TrendForce 数据下 DDR5 2Gx8 芯片现货价自 12 月初至 12 月 22 日跌约 16%（16Gbit 均价由 10 月底约 61.50 美元降至 12 月 22 日约 50.83 美元），512Gb TLC NAND 晶圆现货曾一周跌约 20%；但零售端几乎未跟跌，12 月 27 日 Amazon 桌面 DDR5 指数仍约 15.62 美元/GB、近 7 天微涨 0.8%，M.2 NVMe SSD 约 129.99 美元/TB。群智咨询（Sigmaintell）同日预测 2027 年 Q1 延续分化：DRAM 各类继续上涨（DDR4 16Gb 环比 +8%、LPDDR5X 12GB +13% 等），NAND 则转跌（256GB UFS 3.1 -8%、512GB PCIe 4.0 SSD -4%）。值得关注：现货先行、零售滞后，SSD 有望先于内存降价，消费级 DRAM 的明显缓解被机构推迟到 2027 年下半年；近期装机预算仍应按高价内存规划。（日期：2026-12-28，来源：Tech Insider（汇总 TrendForce）；Longbridge（群智咨询预测）；ratioDB 周报）</p><p>来源：</p><ul><li><a href="https://tech-insider.org/when-will-ram-prices-go-down-ddr5-chips-fell-16-percent-retail-lags/">https://tech-insider.org/when-will-ram-prices-go-down-ddr5-chips-fell-16-percent-retail-lags/</a></li><li><a href="https://longbridge.com/en/news/309857908">https://longbridge.com/en/news/309857908</a></li><li><a href="https://ratiodb.com/news/2026-w52/">https://ratiodb.com/news/2026-w52/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Transformers.js 4.4 发布：推理、答复与工具调用分开返回</title>
+      <link>https://github.com/huggingface/transformers.js/releases/tag/4.4.0</link>
+      <guid isPermaLink="false">ai-2026-12-29-02</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Hugging Face 的 JavaScript 推理库发布 4.4.0：借助 tokenizer 的 response template，chat pipeline 将 reasoning、最终答复与 tool calls 放入不同字段（含流式解析），免去为各模型写正则拆分；结构化输出可先让模型思考再强制 JSON schema；每个 pipeline 可单独配置 host 与 token。另升级 ONNX Runtime 1.31.1 并优化 WebGPU 长 prompt 解码。注意升级后 content 字段只含最终答复，依赖旧行为的代码需适配。（日期：2026-12-28，来源：GitHub 发布说明 4.4.0）</p><p>来源：</p><ul><li><a href="https://github.com/huggingface/transformers.js/releases/tag/4.4.0">https://github.com/huggingface/transformers.js/releases/tag/4.4.0</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方代码合并】Linux 7.5 DRM 合并：AMD RDNA5（GFX13）与 Intel Nova Lake P、Crescent Island 驱动就绪</title>
+      <link>https://fosswire.org/news/linux-75-drm-merge-brings-amd-gfx13-rdna5-enablement-intel-c</link>
+      <guid isPermaLink="false">hardware-2026-12-29-02</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12 月 28 日报道的 Linux 7.5 DRM 拉取请求已合并大批硬件使能代码：AMD 方面 AMDGPU 开始启用 GFX13 图形 IP（预计对应 2027 年发布的 RDNA5）及 GMC 13、SoC v2、SDMA v8 等配套 IP 块，AMDXDNA 加速器驱动新增 AIE4 支持（预计对应 Zen 6 平台 NPU）；Intel 方面 Crescent Island（GPU D 系列 AI 推理加速卡）与 Nova Lake P 核显脱离 force_probe、标记为稳定，并加入 Panel Replay/PSR2、HWMON 风扇控制等；NVIDIA 继续扩充 Nova 开源驱动。值得关注：驱动使能跑在零售硬件之前是下一代平台的可靠先行信号，RDNA5 与 Nova Lake 的 Linux 支持在 2027 年硬件上市前就已落地，但这不等于产品发布或性能信息。（日期：2026-12-28，来源：FOSS Wire（引 Phoronix））</p><p>来源：</p><ul><li><a href="https://fosswire.org/news/linux-75-drm-merge-brings-amd-gfx13-rdna5-enablement-intel-c">https://fosswire.org/news/linux-75-drm-merge-brings-amd-gfx13-rdna5-enablement-intel-c</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>中国人工智能法草案提交全国人大常委会首次审议</title>
+      <link>https://signal.tokenta.space/articles/china-draft-ai-law-81-articles-first-review-december-28/</link>
+      <guid isPermaLink="false">ai-2026-12-29-01</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>据新华社报道，国务院提交的人工智能法草案于 12 月 28 日在十四届全国人大常委会第二十六次会议上首次审议，草案共 6 章 81 条，涵盖发展促进、治理与国际合作，提出分级分类治理、对关键 AI 的专门规定，以及未履行安全义务的法律责任。草案全文尚未公开，「关键 AI」的定义与具体罚则未知；首次审议不等于通过，尚无生效时间。（日期：2026-12-28，来源：Tokenta Signal（引新华社/Reuters））</p><p>来源：</p><ul><li><a href="https://signal.tokenta.space/articles/china-draft-ai-law-81-articles-first-review-december-28/">https://signal.tokenta.space/articles/china-draft-ai-law-81-articles-first-review-december-28/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商发布/媒体报道】华硕发布 PCIe 6.0 铜缆直连服务器 RS720A-E14B-R32U</title>
+      <link>https://diy.zol.com.cn/1290/12903289.html</link>
+      <guid isPermaLink="false">hardware-2026-12-29-01</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>中关村在线 12 月 28 日报道，华硕发布面向 AMD「Venice」EPYC 9006 系列的双路 2U 服务器 RS720A-E14B-R32U：主板取消传统 PCIe 插槽，改用 MCIO/MXIO 连接器加内部铜缆分配 192 条 PCIe 6.0 通道，32 块 E3.S SSD 各占 x4 直连 CPU（单盘理论带宽约 30GB/s、聚合约 960GB/s），其余通道给四块 800GbE 网卡，全程不经 PCIe 交换芯片；搭载两颗 128 核 Zen 6c 的 EPYC 9746（最高加速 4.1GHz）、八通道 DDR5（兼容 DDR5-8000 RDIMM 与 MRDIMM-11200）、双冗余 3200W 电源，遵循 OCP DC-MHS 规范。值得关注：PCIe 6.0（64GT/s、PAM4）信号容错余量大幅收窄，铜缆直连成为绕开 PCB 走线限制的工程路线，这台机器是该思路的早期量产形态样本；未公布价格。（日期：2026-12-28，来源：中关村在线）</p><p>来源：</p><ul><li><a href="https://diy.zol.com.cn/1290/12903289.html">https://diy.zol.com.cn/1290/12903289.html</a></li></ul>]]></description>
+    </item>
     <item>
       <title>LLM-jp-4.2-8B Thinking 开源：8.59B、65K 上下文，Apache-2.0，附后训练数据</title>
       <link>https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking</link>
@@ -2286,126 +2406,6 @@
       <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
       <category>事实热点</category>
       <description><![CDATA[<p>此前总统武契奇9月27日辞职并作为总理候选人参加提前议会选举，“学生名单”最终获胜。来源：川观新闻</p><p>来源：</p><ul><li><a href="https://cbgc.scol.com.cn/news/8158177">https://cbgc.scol.com.cn/news/8158177</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>OpenAI 帮 AMD 改进旗舰 GPU 设计，PPA 提升最高 14%</title>
-      <link>https://overclock3d.net/news/gpu-displays/amd-improves-its-flagship-gpu-ip-by-up-to-14-ppa-with-openai/</link>
-      <guid isPermaLink="false">ai-2026-11-21-07</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>OpenAI 11 月 18 日披露，其未公开模型通过重写芯片电路的 SystemVerilog RTL 代码，使 AMD 旗舰 GPU IP 的功效面积（PPA）提升最高 14%，约一年的改进工作量压缩到不到 5 个月；部分改进已用于 AMD 送交制造的设计，下一代旗舰 CPU 的关键模块也验证了个位数百分比的 PPA 提升。AMD CEO 苏姿丰确认了合作成果。（来源：OC3D、OpenAI）</p><p>来源：</p><ul><li><a href="https://overclock3d.net/news/gpu-displays/amd-improves-its-flagship-gpu-ip-by-up-to-14-ppa-with-openai/">https://overclock3d.net/news/gpu-displays/amd-improves-its-flagship-gpu-ip-by-up-to-14-ppa-with-openai/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>美众议院披露</title>
-      <link>https://www.arabnews.com/world/us-approved-sale-of-nvidia-amd-chips-to-chinese-companies-ft-reports-3013076</link>
-      <guid isPermaLink="false">hardware-2026-11-21-07</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>美众议院披露：美方曾批准近 88 万颗 H200/MI325X 输华许可，但均未发货：11 月 19 日公开的商务部文件显示，截至 2026 年 5 月 11 日，美方在 21 项许可中批准向中国企业出口 879,868 颗 NVIDIA H200 与 AMD MI325X（申请总量 344 万颗），其中腾讯 15 万颗、阿里 7.5 万颗、百度 4.3 万颗、比亚迪 4 千颗，且截至 5 月均标注“已批准、未发货”；NVIDIA 随后确认已停止向中国发运 H200。注意这是 5 月旧数据的最新披露，不是新的批准。来源：Arab News（金融时报报道）—</p><p>来源：</p><ul><li><a href="https://www.arabnews.com/world/us-approved-sale-of-nvidia-amd-chips-to-chinese-companies-ft-reports-3013076">https://www.arabnews.com/world/us-approved-sale-of-nvidia-amd-chips-to-chinese-companies-ft-reports-3013076</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>韩国大法院19日对前总统尹锡悦夫人金建希作出终审判决，判处有期徒刑4年、罚款5000万韩元</title>
-      <link>https://cbgc.scol.com.cn/news/8158177</link>
-      <guid isPermaLink="false">hotspots-2026-11-21-07</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>案件涉及股价操纵、违法接受民调以及与宗教团体资金往来等三项争议。来源：川观新闻</p><p>来源：</p><ul><li><a href="https://cbgc.scol.com.cn/news/8158177">https://cbgc.scol.com.cn/news/8158177</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>BAAJA 法案参议院 62-33 通过，送交众议院</title>
-      <link>https://www.sdpb.org/politics/2026-11-20/rounds-votes-no-thune-votes-yes-as-senate-passes-permitting-reform-bill</link>
-      <guid isPermaLink="false">ai-2026-11-21-06</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>涉数据中心电网成本的《两党美国负担能力与就业法案》（BAAJA）于 11 月 20 日晚以 62-33 票通过参议院最终表决，现送交众议院；其中要求大型数据中心自行承担电网升级成本的条款此前被估算为十年多出约 350 亿美元。众议院是否会在国会换届前表决尚不确定。（来源：参议院官方声明、Broadband Breakfast、MLex）</p><p>来源：</p><ul><li><a href="https://www.sdpb.org/politics/2026-11-20/rounds-votes-no-thune-votes-yes-as-senate-passes-permitting-reform-bill">https://www.sdpb.org/politics/2026-11-20/rounds-votes-no-thune-votes-yes-as-senate-passes-permitting-reform-bill</a></li><li><a href="https://broadbandbreakfast.com/senate-clears-permitting-bill-with-no-changes-to-broadband-provisions/">https://broadbandbreakfast.com/senate-clears-permitting-bill-with-no-changes-to-broadband-provisions/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>（传闻）AMD Zen 6 桌面 Ryzen 可能推迟到 2027 年台北电脑展之后</title>
-      <link>https://www.guru3d.com/archive/202611</link>
-      <guid isPermaLink="false">hardware-2026-11-21-06</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>（传闻）AMD Zen 6 桌面 Ryzen 可能推迟到 2027 年台北电脑展之后：11 月 20 日 Guru3D 援引的一份报告称，代号 Olympic Ridge 的 Zen 6 桌面处理器可能要到 Computex 2027 之后才发布，未给出原定时间表或 AMD 的说法，配套芯片组情况也不明，尚未获官方证实。来源：Guru3D —</p><p>来源：</p><ul><li><a href="https://www.guru3d.com/archive/202611">https://www.guru3d.com/archive/202611</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>韩国19日宣布今年累计出口额突破1万亿美元，创历史新高</title>
-      <link>https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ad55e777-9fb1-4ab2-b9dc-b2bba85562aa</link>
-      <guid isPermaLink="false">hotspots-2026-11-21-06</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>韩国成为继美国、德国、中国之后全球第四个年度出口破万亿美元的国家；2025年全年出口约7093亿美元，AI相关产品需求是主要动力。来源：韩国产业通商部（经MoneyDJ）</p><p>来源：</p><ul><li><a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ad55e777-9fb1-4ab2-b9dc-b2bba85562aa">https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ad55e777-9fb1-4ab2-b9dc-b2bba85562aa</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>美众议院披露：半年内批准近 88 万颗英伟达、AMD AI 芯片输华</title>
-      <link>https://www.arabnews.pk/world/us-approved-sale-of-nvidia-amd-chips-to-chinese-companies-ft-reports-3007578</link>
-      <guid isPermaLink="false">ai-2026-11-21-05</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>众议院外交事务委员会 11 月 20 日公开的许可数据显示，2025 年 12 月至 2026 年 5 月间，美国商务部批准向中国企业出口 879,868 颗先进 AI 芯片，包括英伟达 H200 与 AMD MI325X；其中腾讯获批 15 万颗、阿里巴巴 7.5 万颗、百度 4.3 万颗、比亚迪 4000 颗，四家公司均在五角大楼认定的涉军企业名单上。数据为获批数量，不等于已交付。（来源：《金融时报》、Arab News、Mathrubhumi）</p><p>来源：</p><ul><li><a href="https://www.arabnews.pk/world/us-approved-sale-of-nvidia-amd-chips-to-chinese-companies-ft-reports-3007578">https://www.arabnews.pk/world/us-approved-sale-of-nvidia-amd-chips-to-chinese-companies-ft-reports-3007578</a></li><li><a href="https://english.mathrubhumi.com/amp/news/world/us-clears-ai-chips-china-nvidia-amd-jsu0nasp">https://english.mathrubhumi.com/amp/news/world/us-clears-ai-chips-china-nvidia-amd-jsu0nasp</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>GPU-Z 2.72.0 发布，新增 RTX Spark、RTX 5070 与 RTX 4090 Ti 工程样品识别</title>
-      <link>https://www.igeekphone.com/gpu-z-2-72-0-released-adds-nvidia-rtx-spark-and-rtx-4090-ti-es-support-amd-gpu-hot-spot-monitoring/</link>
-      <guid isPermaLink="false">hardware-2026-11-21-05</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>GPU-Z 2.72.0 发布，新增 RTX Spark、RTX 5070 与 RTX 4090 Ti 工程样品识别：TechPowerUp 11 月 20 日发布 GPU-Z 2.72.0，新增对 NVIDIA RTX Spark 平台、GB203 核心的 RTX 5070 及未发布的 RTX 4090 Ti 工程样品的识别，并为 R9 200/300、Fury、RX 400/500 等老款 AMD 显卡加入 Hot Spot 温度读取。来源：iGeekPhone —</p><p>来源：</p><ul><li><a href="https://www.igeekphone.com/gpu-z-2-72-0-released-adds-nvidia-rtx-spark-and-rtx-4090-ti-es-support-amd-gpu-hot-spot-monitoring/">https://www.igeekphone.com/gpu-z-2-72-0-released-adds-nvidia-rtx-spark-and-rtx-4090-ti-es-support-amd-gpu-hot-spot-monitoring/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>美股19日全面大跌，道指跌1101点（-2.19%），标普500指数六连跌，创2024年以来最长连跌纪录</title>
-      <link>https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ad55e777-9fb1-4ab2-b9dc-b2bba85562aa</link>
-      <guid isPermaLink="false">hotspots-2026-11-21-05</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>市场对AI企业估值和巨额资本开支回报的疑虑升温；国际金价同日跌破3700美元/盎司，国内金价跌破800元/克。来源：MoneyDJ</p><p>来源：</p><ul><li><a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ad55e777-9fb1-4ab2-b9dc-b2bba85562aa">https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ad55e777-9fb1-4ab2-b9dc-b2bba85562aa</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>台积电按美商务部新规收紧对华 AI 芯片代工</title>
-      <link>https://bworldonline.com/technology/2026/11/20/795546/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say/</link>
-      <guid isPermaLink="false">ai-2026-11-21-04</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>美商务部新规 11 月 19 日（周四）生效后，台积电已暂停部分中国客户 16 纳米及以下先进制程订单，相关客户一般只能使用 28/40 纳米等较老工艺，且不得使用 HBM 或先进封装；《金融时报》最先报道台积电与三星电子已暂停部分对华芯片出货。此举堵住了中国企业获取先进 AI 算力代工的最后通道之一。（来源：BusinessWorld / 路透社、《金融时报》转述）</p><p>来源：</p><ul><li><a href="https://bworldonline.com/technology/2026/11/20/795546/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say/">https://bworldonline.com/technology/2026/11/20/795546/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>黑五前 RTX 5070 出现罕见降价，Newegg 挂出 499.99 美元</title>
-      <link>https://attractmo.de/deals/msi-rtx-5070-price-drops-below-500-early-holiday-deal</link>
-      <guid isPermaLink="false">hardware-2026-11-21-04</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>黑五前 RTX 5070 出现罕见降价，Newegg 挂出 499.99 美元：MSI Ventus RTX 5070 在 Newegg 降至 499.99 美元（原价 559.99 美元，叠加返现可到 479.99 美元），为近期少见的低于建议价销售；沃尔玛的 PNY RTX 5070 也降至 599 美元。均为美国渠道价，降价发生在业界传闻显卡可能因内存涨价而涨价的背景下。来源：AttractMode —</p><p>来源：</p><ul><li><a href="https://attractmo.de/deals/msi-rtx-5070-price-drops-below-500-early-holiday-deal">https://attractmo.de/deals/msi-rtx-5070-price-drops-below-500-early-holiday-deal</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>索马里政府下令阿联酋大使72小时内离境，并召回本国驻阿布扎比大使</title>
-      <link>https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589</link>
-      <guid isPermaLink="false">hotspots-2026-11-21-04</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>索马里总统指责阿联酋支持联邦控制之外的武装势力、不尊重索马里主权；阿联酋方面否认干涉索马里内政。19日，数百人在摩加迪沙游行支持这一决定。来源：冲突简报</p><p>来源：</p><ul><li><a href="https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589">https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>Anthropic 上市次日跌约 8.5%，收于 88.91 美元</title>
-      <link>https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11202026-12266027</link>
-      <guid isPermaLink="false">ai-2026-11-21-03</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>首日大涨的 ANT 在 11 月 20 日随大市回落，收盘 88.91 美元，较 97.17 美元的首日收盘价跌约 8.5%，仍高于 83 美元的发行价；首日 17% 的涨幅未能提振整体科技股情绪。（来源：Investopedia、Finnhub 行情）</p><p>来源：</p><ul><li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11202026-12266027">https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11202026-12266027</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>广发证券</title>
-      <link>https://www.tradingview.com/news/seekingalpha:5e05618b7094b:0-nvidia-amd-in-focus-as-gf-securities-says-talk-of-server-cpu-cuts-is-overstated/</link>
-      <guid isPermaLink="false">hardware-2026-11-21-03</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>广发证券：服务器 CPU 削减订单传闻被夸大，Meta 转向 NVIDIA Grace/Vera：11 月 20 日的报告称，Meta 并未削减服务器 CPU 订单，而是把部分 x86 采购转向 NVIDIA Grace 与 Vera 服务器方案，同时加速部署通用服务器；微软订单未变。报告预计 AMD Venice 服务器 CPU 2026/2027 年出货 40 万/540 万颗，并看好 Intel Granite Rapids 爬坡。以上为券商供应链调研与预测，非厂商官方数据。来源：TradingView（Seeking Alpha）—</p><p>来源：</p><ul><li><a href="https://www.tradingview.com/news/seekingalpha:5e05618b7094b:0-nvidia-amd-in-focus-as-gf-securities-says-talk-of-server-cpu-cuts-is-overstated/">https://www.tradingview.com/news/seekingalpha:5e05618b7094b:0-nvidia-amd-in-focus-as-gf-securities-says-talk-of-server-cpu-cuts-is-overstated/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>特朗普20日表示不会在新年前就伊朗问题“仓促”作决定，希望与伊朗达成真正的协议</title>
-      <link>https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589</link>
-      <guid isPermaLink="false">hotspots-2026-11-21-03</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>他还称已与普京、习近平广泛讨论阻止伊朗拥有核武器的问题；伊朗外交部否认了特朗普关于伊朗可能研发化学和生物武器的说法。美方此前称正在探讨短期内再次打击伊朗的方案，时间表仍未确定。来源：CBS新闻、路透社（经冲突简报汇总）</p><p>来源：</p><ul><li><a href="https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589">https://kimkj.com/zh/global-conflict-board-zh/?mod=document&amp;uid=22589</a></li></ul>]]></description>
     </item>
   </channel>
 </rss>
