@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:14:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:13:22 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenBMB 开源 MiniCPM-o 5.5：35B-A3B 全双工全模态 Agent</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="false">ai-2026-12-30-08</guid>
+      <pubDate>Wed, 30 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>12 月 23 日先上 API 的 MiniCPM-o 5.5 于 12 月 29 日开放权重与部署指南。它能在持续听音频、看视频的同时说话、推理并调用工具；BF16 权重约 71.9 GB，另有约 24.1 GB 的 GPTQ/AWQ 量化版，配置上下文上限 262,144 token，支持 vLLM、SGLang-Omni、llama.cpp-omni 等。官方称 LES 2.0 把内存从 42.4 GiB 降至 7.58 GiB、P95 帧级决策延迟从 2.28 秒降至 0.88 秒，Omni-StreamingEval 76.6 分——均为厂商自测，尚无独立复现。（日期：2026-12-29，来源：OpenBMB/MiniCPM-o（GitHub）；开放权重核查报道）</p><p>来源：</p><ul><li><a href="https://github.com/OpenBMB/MiniCPM-o">https://github.com/OpenBMB/MiniCPM-o</a></li><li><a href="https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29">https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>智平方 AlphaBrain 2.0：约 4.8B 具身模型，主打小时级记忆</title>
+      <link>https://arxiv.org/abs/2612.45040v1</link>
+      <guid isPermaLink="false">ai-2026-12-30-07</guid>
+      <pubDate>Wed, 30 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>AlphaBrain 2.0 技术报告发布并宣布开源，核心是 SynapMem：约占参数量 1.6% 的固定大小快权重记忆，把历史压进固定状态，单步开销 O(1)，按控制步长折算最长约 2.4 小时。论文自报 RoboTwin 2.0 成功率 93.2%、RoboCasa365 64.7%、RoboDojo 46.8%（截至 12 月 23 日的内部测试与榜单快照对比，仿真为主）。需注意开放进度各家说法不一：有报道称已可下载 Apache-2.0 预览权重（两份各 18.83 GB），也有报道称仓库仍标注即将上线，训练/推理代码完整度待核实，商用前先查仓库条款。（日期：2026-12-29（论文 2026-12-28 提交 arXiv），来源：arXiv:2612.45040；开源进度核查）</p><p>来源：</p><ul><li><a href="https://arxiv.org/abs/2612.45040v1">https://arxiv.org/abs/2612.45040v1</a></li><li><a href="https://www.openai-hub.com/news/3423/">https://www.openai-hub.com/news/3423/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 inclusionAI 发布 LLaDA3.0-Live：7.9B 全双工语音，权重许可未明</title>
+      <link>https://www.openlux.ai/ai-news/1199</link>
+      <guid isPermaLink="false">ai-2026-12-30-06</guid>
+      <pubDate>Wed, 30 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>LLaDA3.0-Live 是中英双语全双工语音模型，语言骨干 7.9B、每 token 激活 1.3B，以 400 ms 音频块决策听/沉默/回应/附和，并可把搜索、桌面操作等任务转交外部 Agent。官方自报 Artificial Analysis 对话动态 94.3 分、Full-Duplex-Bench v1.5 打断后 0.60 秒停说、0.99 秒回复。推理代码为 Apache-2.0，但模型卡未明确权重许可证，Talker 部分无许可文件；加载需 trust_remote_code，商用或再分发前应先向 inclusionAI 确认并审代码。（日期：2026-12-28 公开权重，2026-12-29 多家核查，来源：许可证核查；发布报道）</p><p>来源：</p><ul><li><a href="https://www.openlux.ai/ai-news/1199">https://www.openlux.ai/ai-news/1199</a></li><li><a href="https://chipdispatch.com/articles/ant-group-open-sources-llada3-0-live-a-7-9b-full-duplex-voice-model">https://chipdispatch.com/articles/ant-group-open-sources-llada3-0-live-a-7-9b-full-duplex-voice-model</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Hugging Face Diffusers 0.44.0：一条命令把 pipeline 变成 HTTP 服务</title>
+      <link>https://localmodelwatch.tsuchitsuchi.com/en/2026/12/29/diffusers-0-44-0-released/</link>
+      <guid isPermaLink="false">ai-2026-12-30-05</guid>
+      <pubDate>Wed, 30 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>新版实验性 diffusers serve 可把生成 pipeline 直接暴露为 HTTP 接口（默认 127.0.0.1:8000，无内置鉴权，只能放可信网络，API 规范仍为 alpha）；同时加入 Ideogram 4.6 dev 参考图编辑、Comfy 预量化 checkpoint 与 EntroPack 加载时压缩（目标 3.5 bit/参数）两条量化路径，以及张量并行+上下文并行组合。注意弃用项：diffusers-cli 别名将在 1.0.0 移除，Mochi、Shap-E pipeline 以 0.43.0 为最后支持版本。（日期：2026-12-29，来源：Diffusers 0.44.0 发布说明梳理）</p><p>来源：</p><ul><li><a href="https://localmodelwatch.tsuchitsuchi.com/en/2026/12/29/diffusers-0-44-0-released/">https://localmodelwatch.tsuchitsuchi.com/en/2026/12/29/diffusers-0-44-0-released/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>AWS 预览 Bedrock Managed Agents for OpenAI：托管 Codex Agent 循环</title>
+      <link>https://aifrontierpost.com/articles/aws-bedrock-managed-agents-openai-codex-preview-dec28/</link>
+      <guid isPermaLink="false">ai-2026-12-30-04</guid>
+      <pubDate>Wed, 30 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>AWS 在 Bedrock 上托管 OpenAI Codex 的 Agent harness：循环、会话状态、上下文压缩、并行子 Agent 与 SKILL.md 技能由 AWS 运行，工具与命令仍在客户自有计算环境执行（exec-server 主动外连，无需开入站端口），请求用 IAM SigV4 签名、无需 OpenAI API Key。预览期 harness 本身不收费，仅 4 个区域（无欧洲区）；文档明确无按用户隔离、失败轮次不持久化、配额未公布，GA 日期与正式定价未定，适合单租户 AWS 原生工作流试用。（日期：2026-12-28 发布预览，来源：AWS 预览详解）</p><p>来源：</p><ul><li><a href="https://aifrontierpost.com/articles/aws-bedrock-managed-agents-openai-codex-preview-dec28/">https://aifrontierpost.com/articles/aws-bedrock-managed-agents-openai-codex-preview-dec28/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Kimi K3.2 Flash API 上线：1M 上下文，输入 ¥2/百万 token</title>
+      <link>https://www.kimi.com/resources/kimi-k3-2-flash-pricing</link>
+      <guid isPermaLink="false">ai-2026-12-30-03</guid>
+      <pubDate>Wed, 30 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>月之暗面首个 Flash 档模型开放 API（模型 ID kimi-k3.2-flash，OpenAI 兼容接口）：1M 上下文、原生图片与视频输入，国内站输入 ¥2、输出 ¥8、缓存命中输入 ¥0.04（每百万 token，缓存写入另计）。坑在默认配置：思考模式关不掉且 reasoning_effort 默认最高档 max，官方建议日常任务显式降到 low/medium/high，否则输出账单与延迟一起涨。承诺的开放权重截至 12 月 29 日尚未发布，现阶段只能走云端 API。（日期：2026-12-28 API 上线，2026-12-29 价格核实，来源：Kimi 官方价格指南；API 上线拆解）</p><p>来源：</p><ul><li><a href="https://www.kimi.com/resources/kimi-k3-2-flash-pricing">https://www.kimi.com/resources/kimi-k3-2-flash-pricing</a></li><li><a href="https://www.zaomatools.com/posts/p/kimi-k32-flash-api-launch-pricing">https://www.zaomatools.com/posts/p/kimi-k32-flash-api-launch-pricing</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Google 披露 Gemini 4 代码被复制：测试环境遭入侵</title>
+      <link>https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece</link>
+      <guid isPermaLink="false">ai-2026-12-30-02</guid>
+      <pubDate>Wed, 30 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Google 12 月 29 日披露，12 月 24–25 日攻击者利用与员工凭据相关的漏洞进入一个独立云测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已广泛可用版本的代码；Alphabet 同日向 SEC 提交 8-K。Google 称无模型篡改、内部人员参与迹象，也未见客户/用户/训练数据被访问，其他（含未发布）模型未受影响。未披露被复制代码量、是否含权重及攻击者身份，事件仍在调查中。（日期：2026-12-29 披露（入侵发生于 2026-12-24–25），来源：The Hindu 报道）</p><p>来源：</p><ul><li><a href="https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece">https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Anthropic 撤下 Claude「Umber Finch」设备指纹测试并删除数据</title>
+      <link>https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/</link>
+      <guid isPermaLink="false">ai-2026-12-30-01</guid>
+      <pubDate>Wed, 30 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Anthropic 确认 12 月 15–27 日在 Claude Desktop 对少于 10% 的 Free/Pro/Max/Ultra 账号运行了未事先告知的反欺诈设备检查（机器 ID、硬件序列号、CPU/GPU、磁盘加密、VPN 等信号），iOS/Android 亦有同类代码；Team、Enterprise、API 与终端版 Claude Code 未纳入。测试已被外部开发者逆向发现后叫停，Anthropic 承认代码范围超出测试所需，正在删除所采数据，桌面端需更新到 20.3155.2（stable）等版本移除残留代码。用个人账号在工作机上登录的用户也可能被采样。（日期：2026-12-29 确认撤下（测试期 2026-12-15–27），来源：MacRumors 报道）</p><p>来源：</p><ul><li><a href="https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/">https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/</a></li></ul>]]></description>
+    </item>
     <item>
       <title>Sand AI 开放 MAGI-2 权重：482B 音视频模型，非商用许可</title>
       <link>https://huggingface.co/sand-ai/MAGI-2</link>
