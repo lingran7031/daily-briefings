@@ -5,8 +5,136 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻、电脑硬件新闻与事实热点简报合订本。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:13:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:13:14 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>中国电信开源 Xing4.1-Flash：285B-A17B、1M 上下文、Apache-2.0</title>
+      <link>https://www.bam.dog/issues/2026-12-30</link>
+      <guid isPermaLink="false">ai-2026-12-31-08</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>面向编码与长程 Agent 任务的 MoE 模型，总参数 285B、每 token 激活约 17B，原生 1M token 上下文；官方称在 8,192 张昇腾 910C 上用 MindSpore 训练。权重为 safetensors，可用 Transformers、SGLang、vLLM 加载，BF16 约 572GB，属于数据中心级部署；暂无公开 API 定价，Artificial Analysis 指数 33（第三方评测）。值得关注的是国产芯片训练的大模型以宽松许可证直接开放权重。（日期：2026-12-30，来源：Bam's AI Brief；Voltable 报道）</p><p>来源：</p><ul><li><a href="https://www.bam.dog/issues/2026-12-30">https://www.bam.dog/issues/2026-12-30</a></li><li><a href="https://www.voltable.com/blog/posts/2026-12-30-xing4-1-flash-285b-open-weights/">https://www.voltable.com/blog/posts/2026-12-30-xing4-1-flash-285b-open-weights/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】摩尔线程发布 S6000、S180 等 10 余款新品，「庐山」工程打通全链条国产化</title>
+      <link>https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html</link>
+      <guid isPermaLink="false">hardware-2026-12-31-08</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>12月29日 MDC 2026 大会上，摩尔线程宣布「庐山」工程，覆盖芯片设计、晶圆制造、封装测试到超节点与智算集群，并推出旗舰 GPU MTT S6000（AI 算力为 S5000 的 3 倍，原生 FP4–FP64）、16 卡服务器 SGX6000H（2.3TB 显存，官方称训练性能为上代 5 倍）、256 卡超节点 C256、推理卡 MTT T1000（192GB 显存）、专业卡 MTT X500（192GB），以及面向个人用户的全功能显卡 MTT S180：96GB 显存、920GB/s 带宽、57.6 TFLOPS 渲染算力、920 TFLOPS 稠密 AI 算力、硬件光追，支持 DirectX 12 Ultimate。官方称 S180 在 DeepSeek-V4-Flash 端侧推理中最高可达「国际高端显卡（5X80）」的 7 倍——此为厂商自测口径，且现场承认装下完整模型仍需借系统内存。量产时间与价格未公布，报道称产品尚处客户导入阶段、未形成规模收入。值得关注的是 96GB 显存的消费级定位（RTX 5090 为 32GB），但游戏性能、驱动与售价仍是未知数。（日期：2026-12-29 发布，2026-12-30 报道，来源：中关村科学城；Electronics Weekly；AI最前沿）</p><p>来源：</p><ul><li><a href="https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html">https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html</a></li><li><a href="https://www.electronicsweekly.com/news/business/moore-threads-2026-12/">https://www.electronicsweekly.com/news/business/moore-threads-2026-12/</a></li><li><a href="https://aiforefront.cn/article/ai-bda03eff">https://aiforefront.cn/article/ai-bda03eff</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 inclusionAI 开源 LLaDA3.0-Air-Preview：124B 视觉语言模型自带草稿解码</title>
+      <link>https://news.solunoxwings.com/zh-hans/articles/inclusionai-llada3-0-air-preview-124b-self-spec-open-weights</link>
+      <guid isPermaLink="false">ai-2026-12-31-07</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>基于 Ling-3.2-Air 的 124B-A5.5B MoE 视觉语言模型，权重 MIT 许可。核心是 Self-Spec 解码：用区块扩散平行起草 token、再以一次自回归传递验证，无需外挂草稿模型；厂商自测称一般任务端到端加速 3.27 倍、视觉语言 2.58 倍、Agent 2.44 倍（单请求、4 卡默认配置，速度与质量分开测量，尚无独立复现）。厂商跑分包括 AIME 2026 93.33、GPQA Diamond 86.11、Terminal-Bench 2.1 73.03。部署门槛不低：完整快照约 233 GiB，需定制 SGLang 分支、4 张支持 BF16/FlashAttention-3 的 GPU；原生上下文 262,144 token，YaRN 可扩展至 1,048,576（长上下文多模态精度未验证）。（日期：2026-12-30，来源：SolunoxWings 报道（含 Hugging Face 模型卡链接））</p><p>来源：</p><ul><li><a href="https://news.solunoxwings.com/zh-hans/articles/inclusionai-llada3-0-air-preview-124b-self-spec-open-weights">https://news.solunoxwings.com/zh-hans/articles/inclusionai-llada3-0-air-preview-124b-self-spec-open-weights</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方预告】三星 Odyssey 2027：六款电竞显示器，最高 720Hz，含 Razer 合作 45 英寸 OLED</title>
+      <link>https://pcvenus.com/samsung-confirms-six-odyssey-gaming-monitors-with-up-to-720hz-for-ces-2027/</link>
+      <guid isPermaLink="false">hardware-2026-12-31-07</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>三星 12月30日确认 CES 2027 将展出六款 Odyssey：与 Razer 合作的 45 英寸 OLED G9 两款（5120×2160 的 45G95SJ 与 3440×1440 的 45G93SJ，1000R 曲率，刷新率未公布）；49 英寸 OLED G9（5120×1440@360Hz / 2560×720@720Hz 双模，五代 Penta Tandem QD-OLED）；32 英寸 OLED G8 三模（4K@360Hz / QHD@520Hz / FHD@680Hz，RGB 子像素改善文本清晰度）；42 英寸 OLED G7（4K@165Hz）；57 英寸 Neo G9 新增 3840×1080@360Hz 模式。价格与上市时间未公布。双模/三模高刷已成 2027 年 OLED 电竞屏标配，购买决策关键在 CES 后公布的售价。（日期：2026-12-30，来源：PCVenus（引 Samsung Newsroom）；Silikode）</p><p>来源：</p><ul><li><a href="https://pcvenus.com/samsung-confirms-six-odyssey-gaming-monitors-with-up-to-720hz-for-ces-2027/">https://pcvenus.com/samsung-confirms-six-odyssey-gaming-monitors-with-up-to-720hz-for-ces-2027/</a></li><li><a href="https://silikode.com/en/posts/samsung-odyssey-2027">https://silikode.com/en/posts/samsung-odyssey-2027</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>面壁智能 MiniCPM-o 5.5 正式开源：35B-A3B 全双工全模态 Agent</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="false">ai-2026-12-31-06</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>官方称其为首个原生全双工全模态智能体模型，可「边听边看边说，边思考边行动」，在说话同时持续接收音视频并调用工具。35B-A3B MoE，Apache-2.0 开放权重与代码，含 BF16（约 72GB）及 GGUF/AWQ/GPTQ 量化版本，上下文上限 262,144 token。12 月 23 日先以 API 形式发布，12 月 29 日权重公开、12 月 30 日正式宣布开源；「100B 以下全模态 SOTA」为厂商自测，尚无独立复现。（日期：2026-12-30（权重 2026-12-29 公开），来源：OpenBMB/MiniCPM-o（GitHub））</p><p>来源：</p><ul><li><a href="https://github.com/OpenBMB/MiniCPM-o">https://github.com/OpenBMB/MiniCPM-o</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【爆料/跑分】Intel Nova Lake-H 首现 Geekbench：Core Ultra 9 4950H 16 核</title>
+      <link>https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/</link>
+      <guid isPermaLink="false">hardware-2026-12-31-06</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>Wccftech 12月30日报道，疑似 Nova Lake-H 的 Core Ultra 9 4950H 出现在 Geekbench，搭载于戴尔 Pro Precision 5 14S：16 核（推测 4P+8E+4LP-E）、睿频约 5.23GHz、18MB L3，单核 2,676 / 多核 16,766 分。核显规格未在跑分中确认（此前传闻同级型号为 12 个 Xe3P 核心）。这是 Nova Lake 移动高性能版的首次跑分曝光，但工程样品分数不能代表零售性能，Intel 预计在 1月5日 CES 活动披露更多。（日期：2026-12-30，来源：Wccftech）</p><p>来源：</p><ul><li><a href="https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/">https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>openPangu 开源昇腾训推全链路：6 个仓库、505B MoE MFU 51%</title>
+      <link>https://www.ithome.com/1/049/681.htm</link>
+      <guid isPermaLink="false">ai-2026-12-31-05</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>昇腾 CANN 宣布 openPangu × 昇腾训推全链路实践代码正式开源，覆盖昇腾 950 与 A3 的训练、推理、Agentic RL、沙箱与算子。官方数据（厂商自测）：昇腾 950 上 505B MoE 以 MXFP8 在 1024 Rank 训练，整网 MFU 51.0%、吞吐较 BF16 提升 24.0%；推理 TPOT 从 9.55ms 降至 4.80ms，前缀缓存命中率约 94%。对在昇腾上做大模型训练/推理的团队，这是目前较完整的公开参考实现。（日期：2026-12-30，来源：IT之家；training；inference；RL）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/049/681.htm">https://www.ithome.com/1/049/681.htm</a></li><li><a href="https://gitcode.com/openpangu/openPangu-training-system">https://gitcode.com/openpangu/openPangu-training-system</a></li><li><a href="https://gitcode.com/openpangu/openPangu-inference-system">https://gitcode.com/openpangu/openPangu-inference-system</a></li><li><a href="https://gitcode.com/openpangu/openPangu-RL-system">https://gitcode.com/openpangu/openPangu-RL-system</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【爆料】Nova Lake NPU 6 传闻 77 TOPS、支持超频；旗舰 4990X BFC 与 4850K 跑分同日曝光</title>
+      <link>https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908y7ht</link>
+      <guid isPermaLink="false">hardware-2026-12-31-05</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>据爆料者 @jaykihn0 12月30日消息，Nova Lake 的第六代 NPU 配备 4 个计算单元、多数运行于 2.35GHz，INT8 算力最高 77 TOPS（高于此前流传的 73–74 TOPS），并支持以 50MHz 步长超频。同日，52 核旗舰 Core Ultra 9 4990X BFC 的 CPU-Z 跑分曝光（单核 1,032 / 多核 44,908，媒体对比称较 Ultra 9 285K 分别高约 16% 与 144%）；24 核 Core Ultra 7 4850K 现身 BAPCo CrossMark 2（总分最高 2,114）。以上均为未经证实的爆料/数据库条目，规格与功耗以 Intel 官方发布为准。（日期：2026-12-30，来源：新浪财经汇总（引 IT之家、Wccftech 等））</p><p>来源：</p><ul><li><a href="https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908y7ht">https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908y7ht</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>韩国 Lablup 开源扩散语言模型 mir：11.9B、Apache-2.0</title>
+      <link>https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model</link>
+      <guid isPermaLink="false">ai-2026-12-31-04</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>从零训练的扩散语言模型（dLLM），约 11.9B 参数，用 64 张 NVIDIA B200、约 288B token 预训练；同时支持顺序生成与多 token 并行扩散生成，模型与推理代码在 Hugging Face 以 Apache-2.0 开放（需同意访问条件）。厂商自测：半张 B200、单请求下代码生成比顺序方式快 3.4 倍、对话快 1.8 倍；未公布质量跑分，暂不支持中文（计划扩展日/中文）。与 LLaDA 同日出现，说明扩散解码正从论文走向可下载权重。（日期：2026-12-30，来源：Lablup 官方公告）</p><p>来源：</p><ul><li><a href="https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model">https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【玩家实测】RTX 50 系 SLI 被「解锁」：双 RTX 5090 登 3DMark 名人堂第三</title>
+      <link>https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/</link>
+      <guid isPermaLink="false">hardware-2026-12-31-04</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>超频玩家 Madness! 称社区已在无 NVLink、无官方 SLI 支持的 RTX 50 系上恢复多卡功能：双水冷 ASUS RTX 5090 + i9-14900K 在 3DMark Time Spy Extreme 取得总分 40,160（图形分 55,507），暂列名人堂第三。报道指出 Time Spy 本身支持 DX12 Explicit Multi-Adapter，具体解锁机制未披露，实际游戏收益未知。趣味性大于实用性——双卡成本与功耗决定了它不会成为主流方案。（日期：2026-12-30，来源：Wccftech）</p><p>来源：</p><ul><li><a href="https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/">https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>llama.cpp b13841：为 Hy4 Flash 加入原生 DFly2 推测解码</title>
+      <link>https://emergent.fm/news/999</link>
+      <guid isPermaLink="false">ai-2026-12-31-03</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>本地推理引擎新增腾讯 Hy4 Flash 的 DFly2、Hy4.1 Flash 的 DFly2.1 推测解码支持，直接使用 AngelSlim 草稿文件、无需转换权重。贡献者测试（RTX PRO 6000 Blackwell）：单 slot 从 83.42 提升至 169.09 token/s（5 个提议）；四并发总吞吐 201.26 → 282.27 token/s。限制：实验路径仅支持文本提示、贪心提议与未量化目标 KV cache。本地跑 Hy4 的用户升级即可试，但别把单卡数字当作通用加速比。（日期：2026-12-30，来源：Emergent 报道；llama.cpp b13841 发布）</p><p>来源：</p><ul><li><a href="https://emergent.fm/news/999">https://emergent.fm/news/999</a></li><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13841">https://github.com/ggml-org/llama.cpp/releases/tag/b13841</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【玩家实测】GTX 1650 解锁至 1,536 CUDA 核心，RTX 4050 笔记本版 AI 算力翻倍</title>
+      <link>https://wccftech.com/nvidia-gpu-unlocking-craze-continues-gtx-1650-gets-71-more-cuda-cores-rtx-4050-laptop-gpu-doubles-ai-compute-throughput/</link>
+      <guid isPermaLink="false">hardware-2026-12-31-03</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>同日另两例解锁：Reddit 用户用开源 NV UEFI Unlocker 激活 TU106 版 GTX 1650 被屏蔽的 TPC，CUDA 核心 896→1,536（+71.4%，与 GTX 1660 Ti 持平），但仍为 4GB/128-bit 显存，稳定性测试进行中；另一用户给 Acer Nitro V15 的 RTX 4050 笔记本版刷入 145W VBIOS 并超频，Tensor 算力约 21→43 TFLOPS。解锁有变砖与散热风险，不建议主力机尝试。（日期：2026-12-30，来源：Wccftech）</p><p>来源：</p><ul><li><a href="https://wccftech.com/nvidia-gpu-unlocking-craze-continues-gtx-1650-gets-71-more-cuda-cores-rtx-4050-laptop-gpu-doubles-ai-compute-throughput/">https://wccftech.com/nvidia-gpu-unlocking-craze-continues-gtx-1650-gets-71-more-cuda-cores-rtx-4050-laptop-gpu-doubles-ai-compute-throughput/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>阿里发布 Qwen-Image-3.5 API：输出降价约 70%，权重未开放</title>
+      <link>https://agentscamp.com/news/2026-12-30-alibaba-qwen-image-3-5-api-release</link>
+      <guid isPermaLink="false">ai-2026-12-31-02</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>统一文生图与图像编辑 API，支持最多 10 张参考图、透明 RGBA 输出，厂商称可保持 100+ 轮编辑的像素一致性（厂商说法，无公开 benchmark）。国际定价：1K 输出 $0.012/张、2K $0.024/张，较 qwen-image-3.0-pro 分别降约 70%/68%；但输入图费用从 $0.003 涨至 $0.008/张，多参考图场景需算总账。注意这是托管 API，权重未开放，与 Qwen 开源文本模型路线不同。（日期：2026-12-30，来源：AgentsCamp 报道；Bam's AI Brief）</p><p>来源：</p><ul><li><a href="https://agentscamp.com/news/2026-12-30-alibaba-qwen-image-3-5-api-release">https://agentscamp.com/news/2026-12-30-alibaba-qwen-image-3-5-api-release</a></li><li><a href="https://www.bam.dog/issues/2026-12-30">https://www.bam.dog/issues/2026-12-30</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体实测/问题曝光】Intel 计算体验改善计划被曝日写 SSD 11.5GB</title>
+      <link>https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908y7ht</link>
+      <guid isPermaLink="false">hardware-2026-12-31-02</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>继 AMD、NVIDIA 驱动软件被曝过量写入后，快科技 12月30日报道 Intel 计算体验改善计划（CIP，12月1日发布的 2.4.11261 版）后台进程 esrv_svc.exe 在测试笔记本上 24 小时写入约 11.5GB，年化约 4.2TB。该数据来自开源监控工具 WearWarden 开发者单机测试，尚无 Intel 回应；如属实，对小容量 SSD 寿命有实际影响，用户可考虑在 Intel 软件中关闭该计划并观察写入量。（日期：2026-12-30，来源：新浪财经汇总（引快科技））</p><p>来源：</p><ul><li><a href="https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908y7ht">https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908y7ht</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>安全：冒充加密钱包的恶意 MCP 包上架 PyPI，无修复版本</title>
+      <link>https://cycode.com/blog/wallet-context-protocol-fake-mcp-servers/</link>
+      <guid isPermaLink="false">ai-2026-12-31-01</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>GitHub Advisory 与安全厂商披露：PyPI 上的 metamask-mcp（0.1.0/0.1.1）、phantom-mcp、okx-mcp、rabby-mcp（均为 0.1.0）及 npm @ironwallet/mcp-server 伪装成钱包 MCP 服务器，安装或导入时即窃取钱包数据、SSH/AWS 凭据与环境变量中的密钥，并带持久化与剪贴板地址劫持；无已修复版本，应直接移除并轮换相关凭据。建议自查 Python/npm lockfile 与 MCP 客户端配置中是否出现这 5 个包名——这是 Agent 工具链供应链风险的又一实例。（日期：2026-12-30（UTC 晚间披露），来源：Cycode 分析；Bam's AI Brief）</p><p>来源：</p><ul><li><a href="https://cycode.com/blog/wallet-context-protocol-fake-mcp-servers/">https://cycode.com/blog/wallet-context-protocol-fake-mcp-servers/</a></li><li><a href="https://www.bam.dog/issues/2026-12-30">https://www.bam.dog/issues/2026-12-30</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【价格/供货】年末美国零售价：GPU 与 DDR5 仍在高位，X3D 与 OLED 回落；华擎 Z990 阵容提前亮相（48 小时补充）</title>
+      <link>https://techfuelhq.com/data/december-2026-pc-hardware-price-report/</link>
+      <guid isPermaLink="false">hardware-2026-12-31-01</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>TechFuelHQ 截至 12月29日的价格指数显示：美国在售 GPU 均价较首发 MSRP 高约 93.5%（RTX 5080 低价货源售罄后下限回升至 1,999.99 美元，RTX 5090 达 6,999.99 美元），32GB DDR5 约 669.99 美元高位未动；桌面 CPU 均价则较 MSRP 低约 9%（Ryzen 7 9850X3D 约 454 美元、Ryzen 9 9900X3D 约 499.99 美元），OLED 显示器圣诞促销后回升至较标价低约 3.1%。该指数为单一零售渠道样本，仅作趋势参考。另，华擎 12月28日官方预告 CES 2027 将展出 12 款 Intel Z990 主板（LGA1954，面向 Nova Lake-S），含五款 Taichi、将 M.2 移至显卡上方的 Nova/Steel Legend、Mini-ITX Z990I，以及 3,000W 电源与 520Hz 三模显示器；价格与上市时间未公布——换 Nova Lake 需连主板一起换，预算时需计入。（日期：2026-12-29（价格指数）／2026-12-28（华擎公告），来源：TechFuelHQ；华擎公告（PRNewswire）；VideoCardz）</p><p>来源：</p><ul><li><a href="https://techfuelhq.com/data/december-2026-pc-hardware-price-report/">https://techfuelhq.com/data/december-2026-pc-hardware-price-report/</a></li><li><a href="https://www.tradingview.com/news/prnewswire:4763461eba6cc:0-asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027/">https://www.tradingview.com/news/prnewswire:4763461eba6cc:0-asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027/</a></li><li><a href="https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus">https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus</a></li></ul>]]></description>
+    </item>
     <item>
       <title>OpenBMB 开源 MiniCPM-o 5.5：35B-A3B 全双工全模态 Agent</title>
       <link>https://github.com/OpenBMB/MiniCPM-o</link>
@@ -2278,134 +2406,6 @@
       <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
       <category>AI 行业新闻</category>
       <description><![CDATA[<p>Perplexity 的 Computer 智能体现可通过浏览器扩展直接在 Chromium 浏览器内操作；同日推出的 Orchestrator API 用一个端点接入 OpenAI、Anthropic、谷歌、xAI 与开源模型，提供同模型跨厂商故障转移与统一计费。（来源：HeadsUpAI、MarkTechPost）</p><p>来源：</p><ul><li><a href="https://headsupai.io/ai-news-and-updates/today">https://headsupai.io/ai-news-and-updates/today</a></li><li><a href="https://www.marktechpost.com/category/editors-pick/new-releases/page/2/">https://www.marktechpost.com/category/editors-pick/new-releases/page/2/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>欧盟提议对大型科技公司征税以充实预算</title>
-      <link>https://www.thehindu.com/news/top-news-of-the-day-november-21-2026/article71728335.ece</link>
-      <guid isPermaLink="false">hotspots-2026-11-22-09</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>欧盟21日提出计划，对全球最大的数字公司征税，为下一期欧盟预算筹资，以弥合成员国在长期资金问题上的分歧。来源：The Hindu</p><p>来源：</p><ul><li><a href="https://www.thehindu.com/news/top-news-of-the-day-november-21-2026/article71728335.ece">https://www.thehindu.com/news/top-news-of-the-day-november-21-2026/article71728335.ece</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>OpenAI 推出药物化学推理基准 MedChemBench</title>
-      <link>https://headsupai.io/ai-news-and-updates/today</link>
-      <guid isPermaLink="false">ai-2026-11-22-08</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>该基准评估模型在药物化学任务中的推理能力，GPT-6.2 Astra 得分 84.5%；结果显示模型在重建分子结构上最强，但在预测数值性质与挑选候选药物上仍有短板。（来源：HeadsUpAI）</p><p>来源：</p><ul><li><a href="https://headsupai.io/ai-news-and-updates/today">https://headsupai.io/ai-news-and-updates/today</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>中方回应高市早苗涉台表态，特朗普称中美俄三方会晤&quot;史无前例&quot;</title>
-      <link>https://news.bjd.com.cn/2026/11/21/12038302.shtml</link>
-      <guid isPermaLink="false">hotspots-2026-11-22-08</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>针对日本首相高市早苗在APEC会议上有关台湾问题和日本历史问题的表态，外交部发言人20日回应称，日方当前紧迫的是尽快纠正错误言行；特朗普20日在白宫称，日前在深圳举行的中美俄三国领导人首次三方会晤&quot;意义重大&quot;。来源：京报网、川观新闻</p><p>来源：</p><ul><li><a href="https://news.bjd.com.cn/2026/11/21/12038302.shtml">https://news.bjd.com.cn/2026/11/21/12038302.shtml</a></li><li><a href="https://cbgc.scol.com.cn/news/8161202">https://cbgc.scol.com.cn/news/8161202</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>ChatGPT Plus 上线 Space 协作空间</title>
-      <link>https://headsupai.io/ai-news-and-updates/today</link>
-      <guid isPermaLink="false">ai-2026-11-22-07</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>11 月 21 日起向 Plus 用户全球推送，Space 提供可协作编辑的页面、幻灯片与网站工作区，并附带移动端编辑与重新设计的 App。（来源：HeadsUpAI、TestingCatalog）</p><p>来源：</p><ul><li><a href="https://headsupai.io/ai-news-and-updates/today">https://headsupai.io/ai-news-and-updates/today</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>中美两军在上海举行海上军事安全磋商年度会晤</title>
-      <link>https://news.bjd.com.cn/2026/11/21/12038302.shtml</link>
-      <guid isPermaLink="false">hotspots-2026-11-22-07</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>北京时间11月18日至20日，中美两军在上海举行了2026年度中美海上军事安全磋商机制第二次工作小组会议和年度会晤。来源：京报网</p><p>来源：</p><ul><li><a href="https://news.bjd.com.cn/2026/11/21/12038302.shtml">https://news.bjd.com.cn/2026/11/21/12038302.shtml</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>RadixArk 开源 27B 智能体编程模型 DaisyRose-27B</title>
-      <link>https://www.marktechpost.com/category/technology/artificial-intelligence/page/7/</link>
-      <guid isPermaLink="false">ai-2026-11-22-06</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>该模型以 Qwen3.8-27B 为基座、仅用强化学习做后训练，采用 Apache 2.0 协议发布。（来源：MarkTechPost）</p><p>来源：</p><ul><li><a href="https://www.marktechpost.com/category/technology/artificial-intelligence/page/7/">https://www.marktechpost.com/category/technology/artificial-intelligence/page/7/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>秘鲁发生6.7级地震，首都利马震感强烈</title>
-      <link>https://www.yicai.com/news/103448938.html</link>
-      <guid isPermaLink="false">hotspots-2026-11-22-06</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>当地时间11月20日19时09分，秘鲁中部胡宁地区发生6.7级地震，震源深度约129公里，首都利马震感强烈，民众纷纷跑上街头；截至目前暂无人员伤亡或重大损失报告。来源：第一财经、联合早报</p><p>来源：</p><ul><li><a href="https://www.yicai.com/news/103448938.html">https://www.yicai.com/news/103448938.html</a></li><li><a href="https://www.zaobao.com.sg/news/world/story20261121-10034502">https://www.zaobao.com.sg/news/world/story20261121-10034502</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>Baseten 发布开源决策模型 Bison-1 与 Groundhog-1</title>
-      <link>https://www.marktechpost.com/category/technology/artificial-intelligence/page/7/</link>
-      <guid isPermaLink="false">ai-2026-11-22-05</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>11 月 20 日发布的两款开放权重模型基于 Gemma 4，支持 128K 上下文与图像输入；其中 Bison-1 在 Artificial Analysis 决策指数 v2.1 上得 76 分，登顶该榜单。（来源：MarkTechPost）</p><p>来源：</p><ul><li><a href="https://www.marktechpost.com/category/technology/artificial-intelligence/page/7/">https://www.marktechpost.com/category/technology/artificial-intelligence/page/7/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>也门战事升级：沙特联军24小时内发动78次空袭，至少41人死亡</title>
-      <link>https://cbgc.scol.com.cn/news/8161202</link>
-      <guid isPermaLink="false">hotspots-2026-11-22-05</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>也门胡塞武装20日晚称，过去24小时沙特主导的联军发动78次空袭和导弹袭击，造成至少41人死亡；胡塞武装随后向沙特境内目标发动反击，沙特方面称拦截了飞向利雅得地区的无人机。来源：新华社 / 川观新闻</p><p>来源：</p><ul><li><a href="https://cbgc.scol.com.cn/news/8161202">https://cbgc.scol.com.cn/news/8161202</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>OpenAI 上线 GPT-Live-1.1，语音智能体待机成本降六成</title>
-      <link>https://www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode/</link>
-      <guid isPermaLink="false">ai-2026-11-22-04</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>11 月 19 日进入 API 的全双工语音模型（gpt-live-1.1）改进了多语言口音一致性与转录准确率，新增待机计费状态：静默 5–60 秒后暂停推理，WebRTC 空闲时间按每分钟 0.02 美元计费，而非 0.05 美元；复杂推理可转交给 GPT-6 Astra 等后端模型。（来源：MarkTechPost、AICoder）</p><p>来源：</p><ul><li><a href="https://www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode/">https://www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode/</a></li><li><a href="https://m.aicoder.com/news/news-20261119-openai-gpt-live-1-1-api-available-standby-mode-0-02-per-minute-accent-consistency-backend-delegation">https://m.aicoder.com/news/news-20261119-openai-gpt-live-1-1-api-available-standby-mode-0-02-per-minute-accent-consistency-backend-delegation</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>美伊谈判因铀浓缩僵持，特朗普考虑对伊朗发动新一轮打击</title>
-      <link>https://news.tfionline.com/post/833882434887139328/saturday-november-21-2026</link>
-      <guid isPermaLink="false">hotspots-2026-11-22-04</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>据《纽约时报》援引美以官员消息，特朗普正在权衡对伊朗进行新一轮大规模军事打击，以色列正施压要求尽快行动；与此同时，美伊谈判因伊朗浓缩铀库存问题陷入停滞，调解方警告无法保证不会重燃战火。来源：《纽约时报》/ The Hindu</p><p>来源：</p><ul><li><a href="https://news.tfionline.com/post/833882434887139328/saturday-november-21-2026">https://news.tfionline.com/post/833882434887139328/saturday-november-21-2026</a></li><li><a href="https://www.thehindu.com/news/top-news-of-the-day-november-21-2026/article71728335.ece">https://www.thehindu.com/news/top-news-of-the-day-november-21-2026/article71728335.ece</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>Thinking Machines 发布 Inkling 2 Mini，笔记本可跑的 26B 模型</title>
-      <link>https://www.marktechpost.com/category/technology/artificial-intelligence/page/7/</link>
-      <guid isPermaLink="false">ai-2026-11-22-03</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>11 月 21 日发布的 Inkling 2 Mini 是 26.4B 参数的循环 MoE 架构，仅 3.4B 激活参数，可在 32GB 内存的 Mac 或一台 DGX Spark 上运行，SWE-bench Verified 得分 79.2%。Goodfire 同日发表了对其内部信息流机制的分析。昨天简报只提及该模型发布，今日补上具体规格与评测成绩。（来源：MarkTechPost、HeadsUpAI）</p><p>来源：</p><ul><li><a href="https://www.marktechpost.com/category/technology/artificial-intelligence/page/7/">https://www.marktechpost.com/category/technology/artificial-intelligence/page/7/</a></li><li><a href="https://headsupai.io/ai-news-and-updates/today">https://headsupai.io/ai-news-and-updates/today</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>（传闻，未证实）Zen 6 推迟原因据称是改用台积电 N2X 工艺</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-22-03</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>（传闻，未证实）Zen 6 推迟原因据称是改用台积电 N2X 工艺：Chiphell 论坛消息称，AMD 将 Zen 6 从原定的 2027 年 1 月 CES 发布推迟数月，原因是改用台积电性能更强的 N2X 工艺；AMD 未作回应。Zen 6 可能推迟到 Computex 2027 之后的消息已在 11 月 21 日简报推送，本条补充了传闻中的推迟原因。来源：TweakTown</p>]]></description>
-    </item>
-    <item>
-      <title>特朗普被曝施压欧洲停援乌克兰，并要求明年1月初前达成和平协议</title>
-      <link>https://news.tfionline.com/post/833882434887139328/saturday-november-21-2026</link>
-      <guid isPermaLink="false">hotspots-2026-11-22-03</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>据《每日电讯报》和英国《金融时报》报道，特朗普在与普京会晤后致电欧洲领导人，要求欧洲停止向乌克兰提供资金；白宫还告知欧洲和乌克兰官员，要基辅在明年1月初前与莫斯科达成和平协议。白宫对此尚未置评。来源：英国《每日电讯报》、英国《金融时报》（经联合新闻网）</p><p>来源：</p><ul><li><a href="https://news.tfionline.com/post/833882434887139328/saturday-november-21-2026">https://news.tfionline.com/post/833882434887139328/saturday-november-21-2026</a></li><li><a href="https://udn.com/news/story/6809/9892764">https://udn.com/news/story/6809/9892764</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>英伟达确认停售对华 H200，财长称无需再加码</title>
-      <link>https://memeburn.com/nvidia-stops-shipping-h200-chips-to-china/</link>
-      <guid isPermaLink="false">ai-2026-11-22-02</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>临时 CEO Colette Kress 在 11 月 17 日财报电话会上宣布不再向中国发运包括 H200 在内的授权 Hopper 数据中心产品，季度对华 H200 销售额为 24 亿美元；11 月 21 日财长贝森特表示，现有管制（含本周禁止中企远程租用海外算力的新规）已足够，无需对英伟达旧款芯片再设限。英伟达未说明停售原因及是否永久。（来源：Memeburn、美联社 via 经济时报）</p><p>来源：</p><ul><li><a href="https://memeburn.com/nvidia-stops-shipping-h200-chips-to-china/">https://memeburn.com/nvidia-stops-shipping-h200-chips-to-china/</a></li><li><a href="https://economictimes.indiatimes.com/news/international/world-news/us-treasury-secretary-says-no-further-restrictions-needed-for-nvidia-chip-exports-to-china/articleshow/136042468.cms">https://economictimes.indiatimes.com/news/international/world-news/us-treasury-secretary-says-no-further-restrictions-needed-for-nvidia-chip-exports-to-china/articleshow/136042468.cms</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>DDR5 与显卡现货价仍处高位</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hardware-2026-11-22-02</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>DDR5 与显卡现货价仍处高位：11 月 21 日渠道追踪显示，美国 RTX 5090 最低 6,199 美元（约 3.1 倍于 1,999 美元官方价），RTX 5080 为 1,949 美元（官方价 999 美元的近 2 倍），RTX 5070 为 859.99 美元；32GB DDR5-6000 套条零售约 480~555 美元，16GB DDR5 单条约 275~299 美元。16Gb DDR5 芯片合约价从 2025 年 10 月的 8.70 美元涨至 2026 年 9 月的约 48 美元（+452%）；十铨 CEO 称最紧张期持续到 2027 年二季度，供需平衡最早 2028 年下半年。以上为美国渠道价。来源：Quite Terrible / Tech Insider</p>]]></description>
     </item>
   </channel>
 </rss>

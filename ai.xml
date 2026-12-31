@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:13:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:13:14 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>中国电信开源 Xing4.1-Flash：285B-A17B、1M 上下文、Apache-2.0</title>
+      <link>https://www.bam.dog/issues/2026-12-30</link>
+      <guid isPermaLink="false">ai-2026-12-31-08</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>面向编码与长程 Agent 任务的 MoE 模型，总参数 285B、每 token 激活约 17B，原生 1M token 上下文；官方称在 8,192 张昇腾 910C 上用 MindSpore 训练。权重为 safetensors，可用 Transformers、SGLang、vLLM 加载，BF16 约 572GB，属于数据中心级部署；暂无公开 API 定价，Artificial Analysis 指数 33（第三方评测）。值得关注的是国产芯片训练的大模型以宽松许可证直接开放权重。（日期：2026-12-30，来源：Bam's AI Brief；Voltable 报道）</p><p>来源：</p><ul><li><a href="https://www.bam.dog/issues/2026-12-30">https://www.bam.dog/issues/2026-12-30</a></li><li><a href="https://www.voltable.com/blog/posts/2026-12-30-xing4-1-flash-285b-open-weights/">https://www.voltable.com/blog/posts/2026-12-30-xing4-1-flash-285b-open-weights/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>蚂蚁 inclusionAI 开源 LLaDA3.0-Air-Preview：124B 视觉语言模型自带草稿解码</title>
+      <link>https://news.solunoxwings.com/zh-hans/articles/inclusionai-llada3-0-air-preview-124b-self-spec-open-weights</link>
+      <guid isPermaLink="false">ai-2026-12-31-07</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>基于 Ling-3.2-Air 的 124B-A5.5B MoE 视觉语言模型，权重 MIT 许可。核心是 Self-Spec 解码：用区块扩散平行起草 token、再以一次自回归传递验证，无需外挂草稿模型；厂商自测称一般任务端到端加速 3.27 倍、视觉语言 2.58 倍、Agent 2.44 倍（单请求、4 卡默认配置，速度与质量分开测量，尚无独立复现）。厂商跑分包括 AIME 2026 93.33、GPQA Diamond 86.11、Terminal-Bench 2.1 73.03。部署门槛不低：完整快照约 233 GiB，需定制 SGLang 分支、4 张支持 BF16/FlashAttention-3 的 GPU；原生上下文 262,144 token，YaRN 可扩展至 1,048,576（长上下文多模态精度未验证）。（日期：2026-12-30，来源：SolunoxWings 报道（含 Hugging Face 模型卡链接））</p><p>来源：</p><ul><li><a href="https://news.solunoxwings.com/zh-hans/articles/inclusionai-llada3-0-air-preview-124b-self-spec-open-weights">https://news.solunoxwings.com/zh-hans/articles/inclusionai-llada3-0-air-preview-124b-self-spec-open-weights</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>面壁智能 MiniCPM-o 5.5 正式开源：35B-A3B 全双工全模态 Agent</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="false">ai-2026-12-31-06</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>官方称其为首个原生全双工全模态智能体模型，可「边听边看边说，边思考边行动」，在说话同时持续接收音视频并调用工具。35B-A3B MoE，Apache-2.0 开放权重与代码，含 BF16（约 72GB）及 GGUF/AWQ/GPTQ 量化版本，上下文上限 262,144 token。12 月 23 日先以 API 形式发布，12 月 29 日权重公开、12 月 30 日正式宣布开源；「100B 以下全模态 SOTA」为厂商自测，尚无独立复现。（日期：2026-12-30（权重 2026-12-29 公开），来源：OpenBMB/MiniCPM-o（GitHub））</p><p>来源：</p><ul><li><a href="https://github.com/OpenBMB/MiniCPM-o">https://github.com/OpenBMB/MiniCPM-o</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>openPangu 开源昇腾训推全链路：6 个仓库、505B MoE MFU 51%</title>
+      <link>https://www.ithome.com/1/049/681.htm</link>
+      <guid isPermaLink="false">ai-2026-12-31-05</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>昇腾 CANN 宣布 openPangu × 昇腾训推全链路实践代码正式开源，覆盖昇腾 950 与 A3 的训练、推理、Agentic RL、沙箱与算子。官方数据（厂商自测）：昇腾 950 上 505B MoE 以 MXFP8 在 1024 Rank 训练，整网 MFU 51.0%、吞吐较 BF16 提升 24.0%；推理 TPOT 从 9.55ms 降至 4.80ms，前缀缓存命中率约 94%。对在昇腾上做大模型训练/推理的团队，这是目前较完整的公开参考实现。（日期：2026-12-30，来源：IT之家；training；inference；RL）</p><p>来源：</p><ul><li><a href="https://www.ithome.com/1/049/681.htm">https://www.ithome.com/1/049/681.htm</a></li><li><a href="https://gitcode.com/openpangu/openPangu-training-system">https://gitcode.com/openpangu/openPangu-training-system</a></li><li><a href="https://gitcode.com/openpangu/openPangu-inference-system">https://gitcode.com/openpangu/openPangu-inference-system</a></li><li><a href="https://gitcode.com/openpangu/openPangu-RL-system">https://gitcode.com/openpangu/openPangu-RL-system</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>韩国 Lablup 开源扩散语言模型 mir：11.9B、Apache-2.0</title>
+      <link>https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model</link>
+      <guid isPermaLink="false">ai-2026-12-31-04</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>从零训练的扩散语言模型（dLLM），约 11.9B 参数，用 64 张 NVIDIA B200、约 288B token 预训练；同时支持顺序生成与多 token 并行扩散生成，模型与推理代码在 Hugging Face 以 Apache-2.0 开放（需同意访问条件）。厂商自测：半张 B200、单请求下代码生成比顺序方式快 3.4 倍、对话快 1.8 倍；未公布质量跑分，暂不支持中文（计划扩展日/中文）。与 LLaDA 同日出现，说明扩散解码正从论文走向可下载权重。（日期：2026-12-30，来源：Lablup 官方公告）</p><p>来源：</p><ul><li><a href="https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model">https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>llama.cpp b13841：为 Hy4 Flash 加入原生 DFly2 推测解码</title>
+      <link>https://emergent.fm/news/999</link>
+      <guid isPermaLink="false">ai-2026-12-31-03</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>本地推理引擎新增腾讯 Hy4 Flash 的 DFly2、Hy4.1 Flash 的 DFly2.1 推测解码支持，直接使用 AngelSlim 草稿文件、无需转换权重。贡献者测试（RTX PRO 6000 Blackwell）：单 slot 从 83.42 提升至 169.09 token/s（5 个提议）；四并发总吞吐 201.26 → 282.27 token/s。限制：实验路径仅支持文本提示、贪心提议与未量化目标 KV cache。本地跑 Hy4 的用户升级即可试，但别把单卡数字当作通用加速比。（日期：2026-12-30，来源：Emergent 报道；llama.cpp b13841 发布）</p><p>来源：</p><ul><li><a href="https://emergent.fm/news/999">https://emergent.fm/news/999</a></li><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13841">https://github.com/ggml-org/llama.cpp/releases/tag/b13841</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>阿里发布 Qwen-Image-3.5 API：输出降价约 70%，权重未开放</title>
+      <link>https://agentscamp.com/news/2026-12-30-alibaba-qwen-image-3-5-api-release</link>
+      <guid isPermaLink="false">ai-2026-12-31-02</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>统一文生图与图像编辑 API，支持最多 10 张参考图、透明 RGBA 输出，厂商称可保持 100+ 轮编辑的像素一致性（厂商说法，无公开 benchmark）。国际定价：1K 输出 $0.012/张、2K $0.024/张，较 qwen-image-3.0-pro 分别降约 70%/68%；但输入图费用从 $0.003 涨至 $0.008/张，多参考图场景需算总账。注意这是托管 API，权重未开放，与 Qwen 开源文本模型路线不同。（日期：2026-12-30，来源：AgentsCamp 报道；Bam's AI Brief）</p><p>来源：</p><ul><li><a href="https://agentscamp.com/news/2026-12-30-alibaba-qwen-image-3-5-api-release">https://agentscamp.com/news/2026-12-30-alibaba-qwen-image-3-5-api-release</a></li><li><a href="https://www.bam.dog/issues/2026-12-30">https://www.bam.dog/issues/2026-12-30</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>安全：冒充加密钱包的恶意 MCP 包上架 PyPI，无修复版本</title>
+      <link>https://cycode.com/blog/wallet-context-protocol-fake-mcp-servers/</link>
+      <guid isPermaLink="false">ai-2026-12-31-01</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>GitHub Advisory 与安全厂商披露：PyPI 上的 metamask-mcp（0.1.0/0.1.1）、phantom-mcp、okx-mcp、rabby-mcp（均为 0.1.0）及 npm @ironwallet/mcp-server 伪装成钱包 MCP 服务器，安装或导入时即窃取钱包数据、SSH/AWS 凭据与环境变量中的密钥，并带持久化与剪贴板地址劫持；无已修复版本，应直接移除并轮换相关凭据。建议自查 Python/npm lockfile 与 MCP 客户端配置中是否出现这 5 个包名——这是 Agent 工具链供应链风险的又一实例。（日期：2026-12-30（UTC 晚间披露），来源：Cycode 分析；Bam's AI Brief）</p><p>来源：</p><ul><li><a href="https://cycode.com/blog/wallet-context-protocol-fake-mcp-servers/">https://cycode.com/blog/wallet-context-protocol-fake-mcp-servers/</a></li><li><a href="https://www.bam.dog/issues/2026-12-30">https://www.bam.dog/issues/2026-12-30</a></li></ul>]]></description>
+    </item>
     <item>
       <title>OpenBMB 开源 MiniCPM-o 5.5：35B-A3B 全双工全模态 Agent</title>
       <link>https://github.com/OpenBMB/MiniCPM-o</link>
