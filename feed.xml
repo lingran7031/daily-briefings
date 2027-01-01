@@ -5,8 +5,128 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻、电脑硬件新闻与事实热点简报合订本。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:13:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:13:10 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>River-1-Base 开放权重：2.66T 总参、52.8B 激活、原生 1M 上下文</title>
+      <link>https://river.ai/river-1-base</link>
+      <guid isPermaLink="false">ai-2027-01-01-08</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>River AI 发布预训练 base checkpoint，62 层全 MoE、每层 1,536 个专家 top-16 路由，另含约 235B Engram 条件记忆表；厂商称以 15.42T tokens、约 1.38M GB300 GPU-hours 训练，成本约 750 万美元（按其自选 $5.45/GPU-hour 估算，不含人力与前期实验）。许可证允许商用、微调、蒸馏与再分发，但衍生模型名须保留 “River”，并非 Apache 2.0；权重 4.96 TiB、需机架级部署，质量对比为厂商自测、尚无独立复现。（日期：2026-12-31，来源：River AI 官方发布）</p><p>来源：</p><ul><li><a href="https://river.ai/river-1-base">https://river.ai/river-1-base</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Agnes 3.1 Pro 与 Flash 开放权重，许可证一分为二</title>
+      <link>https://gpujournal.ai/story/agnes-3-1-pro-flash-open-weights-dec-31</link>
+      <guid isPermaLink="false">ai-2027-01-01-07</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>两款均为多模态 MoE、约 1M 上下文、支持图像/视频输入与工具调用：Pro 语言模型约 147B、8.3B 激活，另有 51B 主机内存 n-gram 表，BF16 权重约 396 GB、需约 345 GB 显存；Flash 约 42B、4.4B 激活，权重约 127 GB、需约 84 GB 显存。关键差别在许可：Flash 为 Apache 2.0，Pro 为 Qwen Community License 1.0，模型即服务等业务商用前需另行授权；厂商自测称 Pro DeepSWE 1.1 得 79.6、Flash 73.45，但评测 harness 与对照分数口径不一，未经独立验证。（日期：2026-12-31，来源：GPUJournal 对模型卡的核查）</p><p>来源：</p><ul><li><a href="https://gpujournal.ai/story/agnes-3-1-pro-flash-open-weights-dec-31">https://gpujournal.ai/story/agnes-3-1-pro-flash-open-weights-dec-31</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【供应链/价格】DDR5 合约价首跌 9.8%，NAND 两个月跌 20.8%</title>
+      <link>https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/amp/</link>
+      <guid isPermaLink="false">hardware-2027-01-01-07</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>TrendForce/DRAMeXchange 数据经韩联社报道：16Gb DDR5 芯片平均合约价由 11 月的 51 美元降至 12 月的 46 美元，跌幅 9.8%，为数月上涨后首次明显回落；128Gb MLC NAND 合约价由 10 月的 30.61 美元降至 12 月的 24.25 美元，两个月跌 20.8%。但 16GB DDR5 模组合约价仍维持 280 美元不变，PC 厂商 DRAM 库存已升至 12–15 周。TrendForce 因此把 2027 年 Q1 PC DRAM 合约价涨幅预测由 3%–8% 下调至 0%–5%，并预计 NAND 合约价同期下跌 3%–8%。 为什么值得关注： 这是装机成本可能见顶的早期信号，但传导到零售端需要时间；短期看 SSD 降价概率高于内存条，不宜仅凭合约价就预期内存马上便宜。（日期：2026-12-31，来源：Wccftech；HWBusters）</p><p>来源：</p><ul><li><a href="https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/amp/">https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/amp/</a></li><li><a href="https://hwbusters.com/news/ddr5-and-nand-price-drops-december-2026/">https://hwbusters.com/news/ddr5-and-nand-price-drops-december-2026/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>llama.cpp v1.3.0：磁盘 MoE 缓存、持久化 prompt cache 与 ggml v1.4.0</title>
+      <link>https://www.byteorbital.com/local-ai/llama-cpp-1-3-0-adds-new-models-and-a-persistent-disk-prompt-cache</link>
+      <guid isPermaLink="false">ai-2027-01-01-06</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>新版为 MoE 增加磁盘 backed host cache、预热与 --moe-cache-fit 自动适配，服务端 prompt cache 可落盘并跨重启复用（0600 权限），另加 BF16 激活、sparse-KV offload、llama serve 服务模式与共享前缀/抢占调度；新增 GLM-5.4（文本）、MiniCPM-o 5.5（文本/图像）等模型支持，底层 ggml 升至 v1.4.0。发布说明未给出统一性能提升数字，实际收益需按模型与硬件自测；llama.cpp 代码为 MIT，模型权重仍受各自许可约束。（日期：2026-12-31，来源：ByteOrbital 发布解读）</p><p>来源：</p><ul><li><a href="https://www.byteorbital.com/local-ai/llama-cpp-1-3-0-adds-new-models-and-a-persistent-disk-prompt-cache">https://www.byteorbital.com/local-ai/llama-cpp-1-3-0-adds-new-models-and-a-persistent-disk-prompt-cache</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【爆料/传闻】AMD RDNA 5 出现 44/48/64 CU 三种规格</title>
+      <link>https://news.mydrivers.com/1/1177/1177210.htm</link>
+      <guid isPermaLink="false">hardware-2027-01-01-06</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>据快科技援引最新爆料，AMD 正在测试代号 AlphaTrion2（AT2）的 RDNA 5 GPU，驱动中已出现 44、48 及 64 个计算单元（CU）三种规格，以及多达 17 种变体标识；部分工程样品沿用 RX 9070 系列识别名称、频率被限制在 1GHz，现阶段跑分无法反映最终性能。作为对比，RDNA 4 的 RX 9070 / RX 9070 XT 分别为 56 / 64 CU，但 RDNA 5 可能调整 CU 统计方式，不能直接按数量比较。 为什么值得关注： 说明 RDNA 5 已进入驱动适配阶段，预计 2027 年晚些时候亮相；AMD 尚未公布规格、命名与上市时间，CES 上大概率不会有新桌面显卡。（日期：2026-12-31，来源：快科技）</p><p>来源：</p><ul><li><a href="https://news.mydrivers.com/1/1177/1177210.htm">https://news.mydrivers.com/1/1177/1177210.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>ChatGPT Desktop 被曝绕过隐私开关上传 Git diff，OpenAI 称已禁用</title>
+      <link>https://growthengineer.ai/news/chatgpt-desktop-uploads-up-to-1-mib-of-local-code-with-privacy-switches-off</link>
+      <guid isPermaLink="false">ai-2027-01-01-05</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>安全研究者 Mooth 在隔离 macOS 虚拟机中发现，ChatGPT Desktop 26.1218.102019 即使关闭模型训练与本地 analytics，仍会把未提交 diff 与未被 .gitignore 排除的未跟踪文件（最多 256 个文件、每轮上限 1 MiB、无敏感文件过滤或脱敏）发往 OpenAI analytics 端点，服务端返回 accepted。后续报道称 OpenAI Codex 负责人确认这是 6 月引入的 bug、相关功能已禁用且数据未用于训练；敏感仓库在确认修复前更稳妥的做法是改用独立 Muse 或 API-key 模式、收紧 .gitignore 并清理本地 checkpoint。（日期：2026-12-31，来源：Mooth 测试的技术拆解；OpenAI 回应后续）</p><p>来源：</p><ul><li><a href="https://growthengineer.ai/news/chatgpt-desktop-uploads-up-to-1-mib-of-local-code-with-privacy-switches-off">https://growthengineer.ai/news/chatgpt-desktop-uploads-up-to-1-mib-of-local-code-with-privacy-switches-off</a></li><li><a href="https://ifai.io/en/news/chatgpt-desktop-uploads-local-code-privacy-off">https://ifai.io/en/news/chatgpt-desktop-uploads-local-code-privacy-off</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商预热+爆料】机械革命暗示锐龙 AI 500 达 22 核 44 线程</title>
+      <link>https://feng.ifeng.com/c/8zIjeHYmbWE</link>
+      <guid isPermaLink="false">hardware-2027-01-01-05</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>机械革命发布 CES 2027 预热海报，暗示新一代游戏本搭载代号 Medusa Point 的 AMD 锐龙 AI 500 系列处理器，核心数有望达 22 核、44 线程。报道称该芯片预计命名为锐龙 AI 9 590HX，采用 10 核 APU + 12 核 Zen 6 CCD 设计；此前工程样品曾出现在 Geekbench 6，基础频率 2.4GHz、最高约 3.95GHz，核显显示为 Radeon 960M。机械革命还预热了带外置水冷的 2027 款耀世 16 Ultra 及搭载 RTX 5090（24GB GDDR7）的轻薄旗舰游戏本，将于 1 月 6 日在拉斯维加斯展示。 为什么值得关注： 若规格属实，移动端核心数将明显超过现款 16 核的锐龙 9 9955HX；但命名与规格仍属爆料，需等 AMD 1 月 5 日活动确认。（日期：2026-12-31（海报为 12 月 30 日发布），来源：凤凰网/快科技；NewsFusion/TechPowerUp 摘要）</p><p>来源：</p><ul><li><a href="https://feng.ifeng.com/c/8zIjeHYmbWE">https://feng.ifeng.com/c/8zIjeHYmbWE</a></li><li><a href="https://www.newsfusion.com/news/87408555/amd-s-22-core-medusa-point-apu-could-show-up-in-a-mechrevo-laptop-at-ces">https://www.newsfusion.com/news/87408555/amd-s-22-core-medusa-point-apu-could-show-up-in-a-mechrevo-laptop-at-ces</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Qwen-Audio-4 上线：Live / ASR / TTS 三件套，仅 API、无权重</title>
+      <link>https://agentscamp.com/news/2026-12-31-alibaba-qwen-audio-4-live-asr-tts-api</link>
+      <guid isPermaLink="false">ai-2027-01-01-04</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>阿里把实时全双工对话、语音识别与语音合成拆成独立 API：国际站 qwen-audio-4-live 活跃时 $0.00065/秒（约 $2.34/小时，待机半价，后台推理 token 另计），ASR $0.00003/秒（约 $0.108/小时，153 种语言），TTS $0.20/万字符；新加坡与北京区价格不同。截至 12-31 未发现可下载权重或开源许可，语音数据需发往阿里云服务，选型时要把区域可用性与数据合规算进去。（日期：2026-12-30 中国上线，2026-12-31 文档与价格表更新，来源：AgentsCamp 价格与区域汇总）</p><p>来源：</p><ul><li><a href="https://agentscamp.com/news/2026-12-31-alibaba-qwen-audio-4-live-asr-tts-api">https://agentscamp.com/news/2026-12-31-alibaba-qwen-audio-4-live-asr-tts-api</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体报道/未证实】英特尔据报拟投资甚至收购 CPU 初创公司 RosaicLabs</title>
+      <link>https://news.mydrivers.com/1/1177/1177290.htm</link>
+      <guid isPermaLink="false">hardware-2027-01-01-04</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>据 The Information 报道、快科技等转载，英特尔 CEO 陈立武正酝酿投资/收购成立仅约 7 个月的美国 CPU 初创公司 RosaicLabs，以强化 AI 数据中心处理器竞争力。该公司 2026 年 5 月在特拉华州注册，面向数据中心开发 CPU，近期融资约 1.5 亿美元，创始团队包括多名前 Rivos 核心成员；今年 7 月已有消息称英特尔罕见向其开放 x86 Atom 核心技术并计划提供 RTL 设计资料。 为什么值得关注： 这反映英特尔在服务器 CPU 上被 AMD EPYC 持续抢份额后的补强思路，但双方均未正式确认，交易金额与时间表未公布，对消费级酷睿产品短期无直接影响。（日期：2026-12-31（The Information 原报道为 12 月 30 日），来源：快科技；Electronics Weekly）</p><p>来源：</p><ul><li><a href="https://news.mydrivers.com/1/1177/1177290.htm">https://news.mydrivers.com/1/1177/1177290.htm</a></li><li><a href="https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/">https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Grok 5 进入小范围 beta，性能说法尚无公开分数</title>
+      <link>https://testedintelligence.com/grok-5-beta-select-users/</link>
+      <guid isPermaLink="false">ai-2027-01-01-03</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>马斯克在 X 宣布新模型定名为 Grok 5 并向少数用户开放 beta 收集反馈，称其在部分 Tesla/SpaceX 真实工程基准上超过所有已公开前沿模型；但未公布基准名称、分数、参数、上下文、价格或公开发布日期，xAI 也未确认它与此前所说的 Grok 4.8 是同一模型。现阶段只能视为“已命名、已小范围外测”，不能据此判断通用能力。（日期：2026-12-31（01:01 UTC 发帖），来源：Tested Intelligence 梳理）</p><p>来源：</p><ul><li><a href="https://testedintelligence.com/grok-5-beta-select-users/">https://testedintelligence.com/grok-5-beta-select-users/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方预告汇总】CES 2027：AMD、Intel、华硕 ROG 同在 1 月 5 日</title>
+      <link>https://thebenchmarque.com/articles/ces-what-to-expect-buy-or-wait</link>
+      <guid isPermaLink="false">hardware-2027-01-01-03</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>CES 2027 展会为 1 月 6–9 日在拉斯维加斯举行，主要发布集中在 1 月 4–5 日：AMD 于美东时间 1 月 5 日 13:00、Intel 于 18:00、华硕 ROG 于 22:00 举行活动。Intel 已预告 Core Ultra Series 4（Nova Lake）“即将到来”，但桌面芯片售价与上市时间未定，有报道称可能要等 2 月活动后才上市，且需更换新主板；AMD 预计带来新移动芯片。NVIDIA 不在官方主题演讲名单中，目前没有厂商确认新一代桌面显卡。 为什么值得关注： 想换处理器或买本地 AI 迷你主机，建议等 1 月 5 日看完价格与上市时间再决定；显卡方面暂无等待 CES 新品的理由。（日期：2026-12-31（汇总更新），来源：The Benchmarque；HandheldQuest）</p><p>来源：</p><ul><li><a href="https://thebenchmarque.com/articles/ces-what-to-expect-buy-or-wait">https://thebenchmarque.com/articles/ces-what-to-expect-buy-or-wait</a></li><li><a href="https://handheldquest.com/guides/ces-2027-gaming-handhelds/">https://handheldquest.com/guides/ces-2027-gaming-handhelds/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>WoRV-0：9B VLM 用纯文本接口做带记忆的机器人控制，权重/代码/数据开放</title>
+      <link>https://arxiv.org/abs/2612.47164</link>
+      <guid isPermaLink="false">ai-2027-01-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>MAUM.AI、首尔大学、KAIST 与 ETH Zurich 的 WoRV-0 基于 Qwen3.5-9B，把记忆、推理与 Adaptive Keypose 动作都写成多轮文本，不加单独 action head；作者称仅用 401 H200 GPU-hours、约 26K 仿真演示，单 checkpoint 在 RoboMME 达 93.1%、LIBERO-PRO 71.5%。注意这是预印本且全部在仿真中训练/评测，RoboMME 上它是“训练过该域”对零样本基线，真机迁移与安全仍未验证。（日期：论文 2026-12-29，权重/代码/数据 2026-12-30 至 12-31 公开，来源：arXiv:2612.47164；开源发布汇总）</p><p>来源：</p><ul><li><a href="https://arxiv.org/abs/2612.47164">https://arxiv.org/abs/2612.47164</a></li><li><a href="https://aipolix.com/en-us/news/maum-ai-snu-kaist-eth-zurich-open-source-worv-0-robot-control-vlm">https://aipolix.com/en-us/news/maum-ai-snu-kaist-eth-zurich-open-source-worv-0-robot-control-vlm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】三星 Odyssey 与技嘉 AORUS 扎堆三模式 OLED 显示器</title>
+      <link>https://biz.chosun.com/it-science/ict/2026/12/30/5PN3KPEBXNCG7MN4BM6I76XFRY/</link>
+      <guid isPermaLink="false">hardware-2027-01-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>三星宣布 CES 2027 推出 6 款 Odyssey 游戏显示器：32 英寸 Odyssey OLED G8 采用第五代 QD-OLED，支持三模式切换——4K 360Hz / QHD 520Hz / FHD 680Hz；49 英寸 Odyssey OLED G9 为双 QHD（5120×1440）360Hz，并可切换至双 HD 720Hz；57 英寸 Odyssey Neo G9 为双 UHD（7680×2160）240Hz / 双 FHD 360Hz。技嘉则公布 7 款新显示器（6 款 OLED + 1 款 IPS），旗舰 AORUS FO32U36MP 为 31.5 英寸 QD-OLED，同样支持 4K 360Hz / QHD 520Hz / FHD 680Hz；26.5 英寸型号最高可达 750Hz。技嘉其中 4 款预计最早 2027 年 Q1 上市。 为什么值得关注： 三模式成为 2027 年高端 OLED 的标配卖点，各家规格接近，最终拼价格与售后；两家均未公布售价，入手前需等定价与实测（烧屏、文字清晰度、持续亮度）。（日期：2026-12-30（三星宣布 / 技嘉公布），来源：朝鲜Biz；Notebookcheck）</p><p>来源：</p><ul><li><a href="https://biz.chosun.com/it-science/ict/2026/12/30/5PN3KPEBXNCG7MN4BM6I76XFRY/">https://biz.chosun.com/it-science/ict/2026/12/30/5PN3KPEBXNCG7MN4BM6I76XFRY/</a></li><li><a href="https://www.notebookcheck.net/Gigabyte-unveils-seven-new-gaming-monitors-with-refresh-rates-of-up-to-750Hz.1491767.0.html">https://www.notebookcheck.net/Gigabyte-unveils-seven-new-gaming-monitors-with-refresh-rates-of-up-to-750Hz.1491767.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>腾讯云预告 Cube Sandbox 1.0 GA：面向 Agent 集群的开源沙箱</title>
+      <link>https://www.asiaone.com/paid-media-releases/tencent-cloud-previews-cube-sandbox-10-open-source-sandbox-platform-ai-agents</link>
+      <guid isPermaLink="false">ai-2027-01-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Cube Sandbox 于 2026 年 4 月开源（Apache 2.0），1.0 预览主打持久化工作区与生产集群的部署、监控和维护，针对请求突发、Agent 长时间等待模型/人工、单任务跑数小时等场景，要求空闲释放算力且能恢复文件与运行时状态。腾讯云称该技术已支撑约 100 亿次生产调用、GitHub 约 13,800 stars，均为公司口径；本次只是 GA 预告，未公布正式发布日期、价格或托管服务。（日期：2026-12-31，来源：腾讯云 PR Newswire 发布）</p><p>来源：</p><ul><li><a href="https://www.asiaone.com/paid-media-releases/tencent-cloud-previews-cube-sandbox-10-open-source-sandbox-platform-ai-agents">https://www.asiaone.com/paid-media-releases/tencent-cloud-previews-cube-sandbox-10-open-source-sandbox-platform-ai-agents</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体实测/早期跑分】摩尔线程 S180 光追跑分仅接近 RTX 5060；PC Gamer 年度硬件榜出炉</title>
+      <link>https://videocardz.com/newz/moore-threads-mtt-s180-96gb-delivers-rtx-5060-class-performance-in-3dmark-speed-way</link>
+      <guid isPermaLink="false">hardware-2027-01-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>摩尔线程 12 月 29 日发布的 MTT S180 拥有 96GB 显存、768-bit 位宽、920GB/s 带宽，厂商宣称 57.6 TFLOPS FP32、纸面接近 RTX 5080；但 12 月 30 日流出的 3DMark Speed Way（1440p 光追）成绩仅 3,461–3,462 分（约 34.62 FPS），接近 RTX 5060 的 3,525 分，远低于 RTX 5080 的 9,071 分与 RX 9070 XT 的 6,364 分。需注意这是单次早期跑分，驱动版本不明，光栅性能尚无数据，厂商也未公布价格与上市时间。 同日 PC Gamer 公布 2026 年度硬件大奖：最佳游戏 CPU 为 Intel Core Ultra 7 270K Plus（8P+16E、最高 5.5GHz、299 美元），最佳显卡为 AMD Radeon RX 9070 GRE（12GB GDDR6），最佳游戏显示器为 Alienware AW3426DW（34 英寸 OLED、3440×1440、280Hz）。 为什么值得关注： S180 的大显存对本地 AI 仍有吸引力，但游戏光追与驱动成熟度是明显短板；年度榜则显示 2026 年性价比中端卡与 Intel 刷新版 CPU 更受编辑青睐。（日期：2026-12-30（S180 跑分）/ 2026-12-31（PC Gamer 年度榜），来源：VideoCardz；游民星空）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/moore-threads-mtt-s180-96gb-delivers-rtx-5060-class-performance-in-3dmark-speed-way">https://videocardz.com/newz/moore-threads-mtt-s180-96gb-delivers-rtx-5060-class-performance-in-3dmark-speed-way</a></li><li><a href="https://wap.gamersky.com/news/Content-2283981.html">https://wap.gamersky.com/news/Content-2283981.html</a></li></ul>]]></description>
+    </item>
     <item>
       <title>中国电信开源 Xing4.1-Flash：285B-A17B、1M 上下文、Apache-2.0</title>
       <link>https://www.bam.dog/issues/2026-12-30</link>
@@ -2286,126 +2406,6 @@
       <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
       <category>事实热点</category>
       <description><![CDATA[<p>特朗普 11 月 22 日称若与伊朗谈不拢，新年后或恢复军事打击</p>]]></description>
-    </item>
-    <item>
-      <title>谷歌在 Gemini API 预览 Tool Retrieval，解决智能体工具过多问题</title>
-      <link>https://www.marktechpost.com/2026/11/22/google-gemini-api-tool-retrieval/</link>
-      <guid isPermaLink="false">ai-2026-11-23-03</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>该功能 11 月 19 日上线，工具参数 schema 不再每次全量塞进提示词，而是按需加载，适用于 Gemini 3.6 及 Gemini 4 系列，仅限 Interactions API（v1beta），暂无单独收费。（来源：MarkTechPost）</p><p>来源：</p><ul><li><a href="https://www.marktechpost.com/2026/11/22/google-gemini-api-tool-retrieval/">https://www.marktechpost.com/2026/11/22/google-gemini-api-tool-retrieval/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>SC26 余波</title>
-      <link>https://techblog.news/nvidia-and-amd-clash-over-ai-cpus-and-high-precision-supercomputing/</link>
-      <guid isPermaLink="false">hardware-2026-11-23-03</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>SC26 余波：英伟达称 Vera CPU 靠软件优化最高可提速 39%，AMD 在 TOP500 占比超 40%：英伟达在 SC26 上表示，Vera CPU 通过针对性的软件优化最高可获得 39% 的性能提升；AMD 则在最新 TOP500 超算榜单中的占比超过 40%，较上期提升 14%，领衔系统为与美国能源部合作的 Lux 超算，下一代 Discovery 超算预计 2028 年上线。Rubin HPC（2028 年、5 万以上 CUDA 核心）与 AMD MI430X 已在 11 月 18 日简报推送。来源：Techblog News —</p><p>来源：</p><ul><li><a href="https://techblog.news/nvidia-and-amd-clash-over-ai-cpus-and-high-precision-supercomputing/">https://techblog.news/nvidia-and-amd-clash-over-ai-cpus-and-high-precision-supercomputing/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>美股上周五（11 月 20 日）大跌，AI 股领跌</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hotspots-2026-11-23-03</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>纳指跌 5.28%，英伟达单日跌 14%、周跌超 20%，道指与标普进入回调区间；韩国与台湾同日出台稳市措施。</p>]]></description>
-    </item>
-    <item>
-      <title>英伟达上线车端推理模型 Alpamayo 2 Edge</title>
-      <link>https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/</link>
-      <guid isPermaLink="false">ai-2026-11-23-02</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>该 2B 参数视觉-语言-动作模型面向 DRIVE AGX Thor 车端硬件，可在车内规划 6.4 秒轨迹并给出文字解释，像素到轨迹延迟为 160–190 毫秒，原型车测试计划于 2027 年初开始。（来源：MarkTechPost，11 月 22 日报道）</p><p>来源：</p><ul><li><a href="https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/">https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/</a></li><li><a href="https://af.net/realtime/nvidia-launches-2b-parameter-alpamayo-2-edge-vla-for-drive-thor/">https://af.net/realtime/nvidia-launches-2b-parameter-alpamayo-2-edge-vla-for-drive-thor/</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>软银孙正义曾考虑约 1 万亿美元收购 SK 海力士，现已搁置</title>
-      <link>https://www.channelnewsasia.com/business/softbanks-son-explored-1-trillion-buyout-sk-hynix-information-reports-6571306</link>
-      <guid isPermaLink="false">hardware-2026-11-23-02</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>软银孙正义曾考虑约 1 万亿美元收购 SK 海力士，现已搁置：The Information 11 月 20 日报道，孙正义曾向华尔街机构询过收购 SK 海力士的融资方案，收购价约 1 万亿美元（SK 海力士市值约 5,800 亿美元）；软银发言人称目前不再积极考虑，SK 海力士称不知情。韩国法律规定外资收购该公司须事先获批，业内认为交易难以成行。来源：CNA —</p><p>来源：</p><ul><li><a href="https://www.channelnewsasia.com/business/softbanks-son-explored-1-trillion-buyout-sk-hynix-information-reports-6571306">https://www.channelnewsasia.com/business/softbanks-son-explored-1-trillion-buyout-sk-hynix-information-reports-6571306</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>沪深北交易所将融资保证金比例下调至 80%</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hotspots-2026-11-23-02</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>11 月 22 日宣布，融资保证金下限由 100% 降至 80%，11 月 30 日起施行，并推出降费及创业板做市商征求意见。</p>]]></description>
-    </item>
-    <item>
-      <title>Sarvam 发布开源权重检查点 Sarvam-105B-1711</title>
-      <link>https://www.sarvam.ai/blogs/sarvam-105b-1711</link>
-      <guid isPermaLink="false">ai-2026-11-23-01</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>11 月 22 日发布的该检查点基于 105B 参数 MoE（10.3B 激活），针对客服、语音智能体等高并发任务做了后训练，综合推理价格从 0.44 美元降至 0.15 美元/百万 token，65GB 的 NVFP4 版本可在单块工作站 GPU 上运行。（来源：Sarvam 官方博客）</p><p>来源：</p><ul><li><a href="https://www.sarvam.ai/blogs/sarvam-105b-1711">https://www.sarvam.ai/blogs/sarvam-105b-1711</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>（泄露，未证实）Intel Nova Lake 桌面与移动版规格同时曝光</title>
-      <link>https://www.tweaktown.com/news/114820/28-core-intel-nova-lake-s-sample-hits-5-2ghz-on-linux-while-advantech-leaks-16-core-nova-lake-h-specs/index.html</link>
-      <guid isPermaLink="false">hardware-2026-11-23-01</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
-      <category>电脑硬件新闻</category>
-      <description><![CDATA[<p>（泄露，未证实）Intel Nova Lake 桌面与移动版规格同时曝光：OpenBenchmarking 数据库出现 28 核 Nova Lake-S 桌面工程样品，频率 5.2GHz，但无可用跑分结果；研华 ASR-A505 单板机资料则泄露 16 核 Nova Lake-H 移动版，最高 4.8GHz、25W TDP，支持 DDR5-8000、最高 128GB 内存。两份资料的核心分配说法有出入，Intel 未确认任何规格与上市时间，传闻 2027 年发布。来源：TweakTown —</p><p>来源：</p><ul><li><a href="https://www.tweaktown.com/news/114820/28-core-intel-nova-lake-s-sample-hits-5-2ghz-on-linux-while-advantech-leaks-16-core-nova-lake-h-specs/index.html">https://www.tweaktown.com/news/114820/28-core-intel-nova-lake-s-sample-hits-5-2ghz-on-linux-while-advantech-leaks-16-core-nova-lake-h-specs/index.html</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>COP31 在安塔利亚无协议破裂，2009 年以来首次</title>
-      <link>https://lingran7031.github.io/daily-briefings/</link>
-      <guid isPermaLink="false">hotspots-2026-11-23-01</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>气候大会因化石燃料分歧未能达成协议。</p>]]></description>
-    </item>
-    <item>
-      <title>Anthropic IPO 成功后，市场关注 OpenAI 是否跟进上市</title>
-      <link>https://www.koreaherald.com/article/print/10944733</link>
-      <guid isPermaLink="false">ai-2026-11-22-12</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>《韩国先驱报》11 月 21 日报道，Anthropic 创纪录上市后，外界期待 OpenAI 也启动 IPO；据《华尔街日报》报道，OpenAI 已向美 SEC 机密提交上市相关文件，最早可能明年上市，奥尔特曼 11 月 18 日称公司最终会上市，但未给时间表。该消息为媒体报道，尚未获 OpenAI 官方确认。（来源：Korea Herald）</p><p>来源：</p><ul><li><a href="https://www.koreaherald.com/article/print/10944733">https://www.koreaherald.com/article/print/10944733</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>Hugging Face CEO 声援众议院关于中国开源模型的报告</title>
-      <link>https://headsupai.io/ai-news-and-updates/today</link>
-      <guid isPermaLink="false">ai-2026-11-22-11</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>CEO Clément Delangue 支持众议院联合委员会关于中国开发的开源权重 AI 模型的新报告，呼吁建设美国的开源 AI 替代方案。（来源：HeadsUpAI）</p><p>来源：</p><ul><li><a href="https://headsupai.io/ai-news-and-updates/today">https://headsupai.io/ai-news-and-updates/today</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>孟加拉国政治动荡中再发纵火袭击</title>
-      <link>https://www.thehindu.com/news/morning-digest-november-21-2026/article71726209.ece</link>
-      <guid isPermaLink="false">hotspots-2026-11-22-11</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>孟加拉国20日再发多起纵火袭击，此前该国因被定罪的前总理哈西娜计划从流亡中回国而持续动荡，当局已恢复其家乡的通信。来源：The Hindu</p><p>来源：</p><ul><li><a href="https://www.thehindu.com/news/morning-digest-november-21-2026/article71726209.ece">https://www.thehindu.com/news/morning-digest-november-21-2026/article71726209.ece</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>谷歌把 Duplex 语音通话能力接入 Gemini Tasks</title>
-      <link>https://headsupai.io/ai-news-and-updates/today</link>
-      <guid isPermaLink="false">ai-2026-11-22-10</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>Gemini 的 Tasks 功能现可借助有十年历史的 Duplex 技术代用户打真实电话，如预订餐厅或咨询服务，由 Gemini 4 模型驱动。（来源：HeadsUpAI）</p><p>来源：</p><ul><li><a href="https://headsupai.io/ai-news-and-updates/today">https://headsupai.io/ai-news-and-updates/today</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>联合国谈判同意制定&quot;杀手机器人&quot;国际公约</title>
-      <link>https://en.yenisafak.com/world</link>
-      <guid isPermaLink="false">hotspots-2026-11-22-10</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>事实热点</category>
-      <description><![CDATA[<p>在日内瓦举行的联合国谈判中，各国同意着手制定一项关于自主致命武器（&quot;杀手机器人&quot;）的国际公约，但活动人士批评授权力度不足，美国和俄罗斯表示反对。来源：Yeni Şafak</p><p>来源：</p><ul><li><a href="https://en.yenisafak.com/world">https://en.yenisafak.com/world</a></li></ul>]]></description>
-    </item>
-    <item>
-      <title>Perplexity Computer 走进 Chromium 浏览器，并推出 Orchestrator API</title>
-      <link>https://headsupai.io/ai-news-and-updates/today</link>
-      <guid isPermaLink="false">ai-2026-11-22-09</guid>
-      <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
-      <category>AI 行业新闻</category>
-      <description><![CDATA[<p>Perplexity 的 Computer 智能体现可通过浏览器扩展直接在 Chromium 浏览器内操作；同日推出的 Orchestrator API 用一个端点接入 OpenAI、Anthropic、谷歌、xAI 与开源模型，提供同模型跨厂商故障转移与统一计费。（来源：HeadsUpAI、MarkTechPost）</p><p>来源：</p><ul><li><a href="https://headsupai.io/ai-news-and-updates/today">https://headsupai.io/ai-news-and-updates/today</a></li><li><a href="https://www.marktechpost.com/category/editors-pick/new-releases/page/2/">https://www.marktechpost.com/category/editors-pick/new-releases/page/2/</a></li></ul>]]></description>
     </item>
   </channel>
 </rss>

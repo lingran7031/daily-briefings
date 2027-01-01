@@ -5,8 +5,64 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的电脑硬件新闻简报：GPU、CPU、内存、SSD、主板等 PC 组件。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:13:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:13:10 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/hardware.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>【供应链/价格】DDR5 合约价首跌 9.8%，NAND 两个月跌 20.8%</title>
+      <link>https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/amp/</link>
+      <guid isPermaLink="false">hardware-2027-01-01-07</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>TrendForce/DRAMeXchange 数据经韩联社报道：16Gb DDR5 芯片平均合约价由 11 月的 51 美元降至 12 月的 46 美元，跌幅 9.8%，为数月上涨后首次明显回落；128Gb MLC NAND 合约价由 10 月的 30.61 美元降至 12 月的 24.25 美元，两个月跌 20.8%。但 16GB DDR5 模组合约价仍维持 280 美元不变，PC 厂商 DRAM 库存已升至 12–15 周。TrendForce 因此把 2027 年 Q1 PC DRAM 合约价涨幅预测由 3%–8% 下调至 0%–5%，并预计 NAND 合约价同期下跌 3%–8%。 为什么值得关注： 这是装机成本可能见顶的早期信号，但传导到零售端需要时间；短期看 SSD 降价概率高于内存条，不宜仅凭合约价就预期内存马上便宜。（日期：2026-12-31，来源：Wccftech；HWBusters）</p><p>来源：</p><ul><li><a href="https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/amp/">https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/amp/</a></li><li><a href="https://hwbusters.com/news/ddr5-and-nand-price-drops-december-2026/">https://hwbusters.com/news/ddr5-and-nand-price-drops-december-2026/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【爆料/传闻】AMD RDNA 5 出现 44/48/64 CU 三种规格</title>
+      <link>https://news.mydrivers.com/1/1177/1177210.htm</link>
+      <guid isPermaLink="false">hardware-2027-01-01-06</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>据快科技援引最新爆料，AMD 正在测试代号 AlphaTrion2（AT2）的 RDNA 5 GPU，驱动中已出现 44、48 及 64 个计算单元（CU）三种规格，以及多达 17 种变体标识；部分工程样品沿用 RX 9070 系列识别名称、频率被限制在 1GHz，现阶段跑分无法反映最终性能。作为对比，RDNA 4 的 RX 9070 / RX 9070 XT 分别为 56 / 64 CU，但 RDNA 5 可能调整 CU 统计方式，不能直接按数量比较。 为什么值得关注： 说明 RDNA 5 已进入驱动适配阶段，预计 2027 年晚些时候亮相；AMD 尚未公布规格、命名与上市时间，CES 上大概率不会有新桌面显卡。（日期：2026-12-31，来源：快科技）</p><p>来源：</p><ul><li><a href="https://news.mydrivers.com/1/1177/1177210.htm">https://news.mydrivers.com/1/1177/1177210.htm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【厂商预热+爆料】机械革命暗示锐龙 AI 500 达 22 核 44 线程</title>
+      <link>https://feng.ifeng.com/c/8zIjeHYmbWE</link>
+      <guid isPermaLink="false">hardware-2027-01-01-05</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>机械革命发布 CES 2027 预热海报，暗示新一代游戏本搭载代号 Medusa Point 的 AMD 锐龙 AI 500 系列处理器，核心数有望达 22 核、44 线程。报道称该芯片预计命名为锐龙 AI 9 590HX，采用 10 核 APU + 12 核 Zen 6 CCD 设计；此前工程样品曾出现在 Geekbench 6，基础频率 2.4GHz、最高约 3.95GHz，核显显示为 Radeon 960M。机械革命还预热了带外置水冷的 2027 款耀世 16 Ultra 及搭载 RTX 5090（24GB GDDR7）的轻薄旗舰游戏本，将于 1 月 6 日在拉斯维加斯展示。 为什么值得关注： 若规格属实，移动端核心数将明显超过现款 16 核的锐龙 9 9955HX；但命名与规格仍属爆料，需等 AMD 1 月 5 日活动确认。（日期：2026-12-31（海报为 12 月 30 日发布），来源：凤凰网/快科技；NewsFusion/TechPowerUp 摘要）</p><p>来源：</p><ul><li><a href="https://feng.ifeng.com/c/8zIjeHYmbWE">https://feng.ifeng.com/c/8zIjeHYmbWE</a></li><li><a href="https://www.newsfusion.com/news/87408555/amd-s-22-core-medusa-point-apu-could-show-up-in-a-mechrevo-laptop-at-ces">https://www.newsfusion.com/news/87408555/amd-s-22-core-medusa-point-apu-could-show-up-in-a-mechrevo-laptop-at-ces</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体报道/未证实】英特尔据报拟投资甚至收购 CPU 初创公司 RosaicLabs</title>
+      <link>https://news.mydrivers.com/1/1177/1177290.htm</link>
+      <guid isPermaLink="false">hardware-2027-01-01-04</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>据 The Information 报道、快科技等转载，英特尔 CEO 陈立武正酝酿投资/收购成立仅约 7 个月的美国 CPU 初创公司 RosaicLabs，以强化 AI 数据中心处理器竞争力。该公司 2026 年 5 月在特拉华州注册，面向数据中心开发 CPU，近期融资约 1.5 亿美元，创始团队包括多名前 Rivos 核心成员；今年 7 月已有消息称英特尔罕见向其开放 x86 Atom 核心技术并计划提供 RTL 设计资料。 为什么值得关注： 这反映英特尔在服务器 CPU 上被 AMD EPYC 持续抢份额后的补强思路，但双方均未正式确认，交易金额与时间表未公布，对消费级酷睿产品短期无直接影响。（日期：2026-12-31（The Information 原报道为 12 月 30 日），来源：快科技；Electronics Weekly）</p><p>来源：</p><ul><li><a href="https://news.mydrivers.com/1/1177/1177290.htm">https://news.mydrivers.com/1/1177/1177290.htm</a></li><li><a href="https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/">https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方预告汇总】CES 2027：AMD、Intel、华硕 ROG 同在 1 月 5 日</title>
+      <link>https://thebenchmarque.com/articles/ces-what-to-expect-buy-or-wait</link>
+      <guid isPermaLink="false">hardware-2027-01-01-03</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>CES 2027 展会为 1 月 6–9 日在拉斯维加斯举行，主要发布集中在 1 月 4–5 日：AMD 于美东时间 1 月 5 日 13:00、Intel 于 18:00、华硕 ROG 于 22:00 举行活动。Intel 已预告 Core Ultra Series 4（Nova Lake）“即将到来”，但桌面芯片售价与上市时间未定，有报道称可能要等 2 月活动后才上市，且需更换新主板；AMD 预计带来新移动芯片。NVIDIA 不在官方主题演讲名单中，目前没有厂商确认新一代桌面显卡。 为什么值得关注： 想换处理器或买本地 AI 迷你主机，建议等 1 月 5 日看完价格与上市时间再决定；显卡方面暂无等待 CES 新品的理由。（日期：2026-12-31（汇总更新），来源：The Benchmarque；HandheldQuest）</p><p>来源：</p><ul><li><a href="https://thebenchmarque.com/articles/ces-what-to-expect-buy-or-wait">https://thebenchmarque.com/articles/ces-what-to-expect-buy-or-wait</a></li><li><a href="https://handheldquest.com/guides/ces-2027-gaming-handhelds/">https://handheldquest.com/guides/ces-2027-gaming-handhelds/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【官方发布】三星 Odyssey 与技嘉 AORUS 扎堆三模式 OLED 显示器</title>
+      <link>https://biz.chosun.com/it-science/ict/2026/12/30/5PN3KPEBXNCG7MN4BM6I76XFRY/</link>
+      <guid isPermaLink="false">hardware-2027-01-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>三星宣布 CES 2027 推出 6 款 Odyssey 游戏显示器：32 英寸 Odyssey OLED G8 采用第五代 QD-OLED，支持三模式切换——4K 360Hz / QHD 520Hz / FHD 680Hz；49 英寸 Odyssey OLED G9 为双 QHD（5120×1440）360Hz，并可切换至双 HD 720Hz；57 英寸 Odyssey Neo G9 为双 UHD（7680×2160）240Hz / 双 FHD 360Hz。技嘉则公布 7 款新显示器（6 款 OLED + 1 款 IPS），旗舰 AORUS FO32U36MP 为 31.5 英寸 QD-OLED，同样支持 4K 360Hz / QHD 520Hz / FHD 680Hz；26.5 英寸型号最高可达 750Hz。技嘉其中 4 款预计最早 2027 年 Q1 上市。 为什么值得关注： 三模式成为 2027 年高端 OLED 的标配卖点，各家规格接近，最终拼价格与售后；两家均未公布售价，入手前需等定价与实测（烧屏、文字清晰度、持续亮度）。（日期：2026-12-30（三星宣布 / 技嘉公布），来源：朝鲜Biz；Notebookcheck）</p><p>来源：</p><ul><li><a href="https://biz.chosun.com/it-science/ict/2026/12/30/5PN3KPEBXNCG7MN4BM6I76XFRY/">https://biz.chosun.com/it-science/ict/2026/12/30/5PN3KPEBXNCG7MN4BM6I76XFRY/</a></li><li><a href="https://www.notebookcheck.net/Gigabyte-unveils-seven-new-gaming-monitors-with-refresh-rates-of-up-to-750Hz.1491767.0.html">https://www.notebookcheck.net/Gigabyte-unveils-seven-new-gaming-monitors-with-refresh-rates-of-up-to-750Hz.1491767.0.html</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>【媒体实测/早期跑分】摩尔线程 S180 光追跑分仅接近 RTX 5060；PC Gamer 年度硬件榜出炉</title>
+      <link>https://videocardz.com/newz/moore-threads-mtt-s180-96gb-delivers-rtx-5060-class-performance-in-3dmark-speed-way</link>
+      <guid isPermaLink="false">hardware-2027-01-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>电脑硬件新闻</category>
+      <description><![CDATA[<p>摩尔线程 12 月 29 日发布的 MTT S180 拥有 96GB 显存、768-bit 位宽、920GB/s 带宽，厂商宣称 57.6 TFLOPS FP32、纸面接近 RTX 5080；但 12 月 30 日流出的 3DMark Speed Way（1440p 光追）成绩仅 3,461–3,462 分（约 34.62 FPS），接近 RTX 5060 的 3,525 分，远低于 RTX 5080 的 9,071 分与 RX 9070 XT 的 6,364 分。需注意这是单次早期跑分，驱动版本不明，光栅性能尚无数据，厂商也未公布价格与上市时间。 同日 PC Gamer 公布 2026 年度硬件大奖：最佳游戏 CPU 为 Intel Core Ultra 7 270K Plus（8P+16E、最高 5.5GHz、299 美元），最佳显卡为 AMD Radeon RX 9070 GRE（12GB GDDR6），最佳游戏显示器为 Alienware AW3426DW（34 英寸 OLED、3440×1440、280Hz）。 为什么值得关注： S180 的大显存对本地 AI 仍有吸引力，但游戏光追与驱动成熟度是明显短板；年度榜则显示 2026 年性价比中端卡与 Intel 刷新版 CPU 更受编辑青睐。（日期：2026-12-30（S180 跑分）/ 2026-12-31（PC Gamer 年度榜），来源：VideoCardz；游民星空）</p><p>来源：</p><ul><li><a href="https://videocardz.com/newz/moore-threads-mtt-s180-96gb-delivers-rtx-5060-class-performance-in-3dmark-speed-way">https://videocardz.com/newz/moore-threads-mtt-s180-96gb-delivers-rtx-5060-class-performance-in-3dmark-speed-way</a></li><li><a href="https://wap.gamersky.com/news/Content-2283981.html">https://wap.gamersky.com/news/Content-2283981.html</a></li></ul>]]></description>
+    </item>
     <item>
       <title>【官方发布】摩尔线程发布 S6000、S180 等 10 余款新品，「庐山」工程打通全链条国产化</title>
       <link>https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html</link>

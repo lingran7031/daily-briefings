@@ -5,8 +5,72 @@
     <link>https://lingran7031.github.io/daily-briefings/</link>
     <description>每天 8:30 的 AI 行业新闻简报：模型、产品、芯片、政策与市场。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:13:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:13:10 +0000</lastBuildDate>
     <atom:link href="https://lingran7031.github.io/daily-briefings/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>River-1-Base 开放权重：2.66T 总参、52.8B 激活、原生 1M 上下文</title>
+      <link>https://river.ai/river-1-base</link>
+      <guid isPermaLink="false">ai-2027-01-01-08</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>River AI 发布预训练 base checkpoint，62 层全 MoE、每层 1,536 个专家 top-16 路由，另含约 235B Engram 条件记忆表；厂商称以 15.42T tokens、约 1.38M GB300 GPU-hours 训练，成本约 750 万美元（按其自选 $5.45/GPU-hour 估算，不含人力与前期实验）。许可证允许商用、微调、蒸馏与再分发，但衍生模型名须保留 “River”，并非 Apache 2.0；权重 4.96 TiB、需机架级部署，质量对比为厂商自测、尚无独立复现。（日期：2026-12-31，来源：River AI 官方发布）</p><p>来源：</p><ul><li><a href="https://river.ai/river-1-base">https://river.ai/river-1-base</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Agnes 3.1 Pro 与 Flash 开放权重，许可证一分为二</title>
+      <link>https://gpujournal.ai/story/agnes-3-1-pro-flash-open-weights-dec-31</link>
+      <guid isPermaLink="false">ai-2027-01-01-07</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>两款均为多模态 MoE、约 1M 上下文、支持图像/视频输入与工具调用：Pro 语言模型约 147B、8.3B 激活，另有 51B 主机内存 n-gram 表，BF16 权重约 396 GB、需约 345 GB 显存；Flash 约 42B、4.4B 激活，权重约 127 GB、需约 84 GB 显存。关键差别在许可：Flash 为 Apache 2.0，Pro 为 Qwen Community License 1.0，模型即服务等业务商用前需另行授权；厂商自测称 Pro DeepSWE 1.1 得 79.6、Flash 73.45，但评测 harness 与对照分数口径不一，未经独立验证。（日期：2026-12-31，来源：GPUJournal 对模型卡的核查）</p><p>来源：</p><ul><li><a href="https://gpujournal.ai/story/agnes-3-1-pro-flash-open-weights-dec-31">https://gpujournal.ai/story/agnes-3-1-pro-flash-open-weights-dec-31</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>llama.cpp v1.3.0：磁盘 MoE 缓存、持久化 prompt cache 与 ggml v1.4.0</title>
+      <link>https://www.byteorbital.com/local-ai/llama-cpp-1-3-0-adds-new-models-and-a-persistent-disk-prompt-cache</link>
+      <guid isPermaLink="false">ai-2027-01-01-06</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>新版为 MoE 增加磁盘 backed host cache、预热与 --moe-cache-fit 自动适配，服务端 prompt cache 可落盘并跨重启复用（0600 权限），另加 BF16 激活、sparse-KV offload、llama serve 服务模式与共享前缀/抢占调度；新增 GLM-5.4（文本）、MiniCPM-o 5.5（文本/图像）等模型支持，底层 ggml 升至 v1.4.0。发布说明未给出统一性能提升数字，实际收益需按模型与硬件自测；llama.cpp 代码为 MIT，模型权重仍受各自许可约束。（日期：2026-12-31，来源：ByteOrbital 发布解读）</p><p>来源：</p><ul><li><a href="https://www.byteorbital.com/local-ai/llama-cpp-1-3-0-adds-new-models-and-a-persistent-disk-prompt-cache">https://www.byteorbital.com/local-ai/llama-cpp-1-3-0-adds-new-models-and-a-persistent-disk-prompt-cache</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>ChatGPT Desktop 被曝绕过隐私开关上传 Git diff，OpenAI 称已禁用</title>
+      <link>https://growthengineer.ai/news/chatgpt-desktop-uploads-up-to-1-mib-of-local-code-with-privacy-switches-off</link>
+      <guid isPermaLink="false">ai-2027-01-01-05</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>安全研究者 Mooth 在隔离 macOS 虚拟机中发现，ChatGPT Desktop 26.1218.102019 即使关闭模型训练与本地 analytics，仍会把未提交 diff 与未被 .gitignore 排除的未跟踪文件（最多 256 个文件、每轮上限 1 MiB、无敏感文件过滤或脱敏）发往 OpenAI analytics 端点，服务端返回 accepted。后续报道称 OpenAI Codex 负责人确认这是 6 月引入的 bug、相关功能已禁用且数据未用于训练；敏感仓库在确认修复前更稳妥的做法是改用独立 Muse 或 API-key 模式、收紧 .gitignore 并清理本地 checkpoint。（日期：2026-12-31，来源：Mooth 测试的技术拆解；OpenAI 回应后续）</p><p>来源：</p><ul><li><a href="https://growthengineer.ai/news/chatgpt-desktop-uploads-up-to-1-mib-of-local-code-with-privacy-switches-off">https://growthengineer.ai/news/chatgpt-desktop-uploads-up-to-1-mib-of-local-code-with-privacy-switches-off</a></li><li><a href="https://ifai.io/en/news/chatgpt-desktop-uploads-local-code-privacy-off">https://ifai.io/en/news/chatgpt-desktop-uploads-local-code-privacy-off</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Qwen-Audio-4 上线：Live / ASR / TTS 三件套，仅 API、无权重</title>
+      <link>https://agentscamp.com/news/2026-12-31-alibaba-qwen-audio-4-live-asr-tts-api</link>
+      <guid isPermaLink="false">ai-2027-01-01-04</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>阿里把实时全双工对话、语音识别与语音合成拆成独立 API：国际站 qwen-audio-4-live 活跃时 $0.00065/秒（约 $2.34/小时，待机半价，后台推理 token 另计），ASR $0.00003/秒（约 $0.108/小时，153 种语言），TTS $0.20/万字符；新加坡与北京区价格不同。截至 12-31 未发现可下载权重或开源许可，语音数据需发往阿里云服务，选型时要把区域可用性与数据合规算进去。（日期：2026-12-30 中国上线，2026-12-31 文档与价格表更新，来源：AgentsCamp 价格与区域汇总）</p><p>来源：</p><ul><li><a href="https://agentscamp.com/news/2026-12-31-alibaba-qwen-audio-4-live-asr-tts-api">https://agentscamp.com/news/2026-12-31-alibaba-qwen-audio-4-live-asr-tts-api</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>Grok 5 进入小范围 beta，性能说法尚无公开分数</title>
+      <link>https://testedintelligence.com/grok-5-beta-select-users/</link>
+      <guid isPermaLink="false">ai-2027-01-01-03</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>马斯克在 X 宣布新模型定名为 Grok 5 并向少数用户开放 beta 收集反馈，称其在部分 Tesla/SpaceX 真实工程基准上超过所有已公开前沿模型；但未公布基准名称、分数、参数、上下文、价格或公开发布日期，xAI 也未确认它与此前所说的 Grok 4.8 是同一模型。现阶段只能视为“已命名、已小范围外测”，不能据此判断通用能力。（日期：2026-12-31（01:01 UTC 发帖），来源：Tested Intelligence 梳理）</p><p>来源：</p><ul><li><a href="https://testedintelligence.com/grok-5-beta-select-users/">https://testedintelligence.com/grok-5-beta-select-users/</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>WoRV-0：9B VLM 用纯文本接口做带记忆的机器人控制，权重/代码/数据开放</title>
+      <link>https://arxiv.org/abs/2612.47164</link>
+      <guid isPermaLink="false">ai-2027-01-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>MAUM.AI、首尔大学、KAIST 与 ETH Zurich 的 WoRV-0 基于 Qwen3.5-9B，把记忆、推理与 Adaptive Keypose 动作都写成多轮文本，不加单独 action head；作者称仅用 401 H200 GPU-hours、约 26K 仿真演示，单 checkpoint 在 RoboMME 达 93.1%、LIBERO-PRO 71.5%。注意这是预印本且全部在仿真中训练/评测，RoboMME 上它是“训练过该域”对零样本基线，真机迁移与安全仍未验证。（日期：论文 2026-12-29，权重/代码/数据 2026-12-30 至 12-31 公开，来源：arXiv:2612.47164；开源发布汇总）</p><p>来源：</p><ul><li><a href="https://arxiv.org/abs/2612.47164">https://arxiv.org/abs/2612.47164</a></li><li><a href="https://aipolix.com/en-us/news/maum-ai-snu-kaist-eth-zurich-open-source-worv-0-robot-control-vlm">https://aipolix.com/en-us/news/maum-ai-snu-kaist-eth-zurich-open-source-worv-0-robot-control-vlm</a></li></ul>]]></description>
+    </item>
+    <item>
+      <title>腾讯云预告 Cube Sandbox 1.0 GA：面向 Agent 集群的开源沙箱</title>
+      <link>https://www.asiaone.com/paid-media-releases/tencent-cloud-previews-cube-sandbox-10-open-source-sandbox-platform-ai-agents</link>
+      <guid isPermaLink="false">ai-2027-01-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <category>AI 行业新闻</category>
+      <description><![CDATA[<p>Cube Sandbox 于 2026 年 4 月开源（Apache 2.0），1.0 预览主打持久化工作区与生产集群的部署、监控和维护，针对请求突发、Agent 长时间等待模型/人工、单任务跑数小时等场景，要求空闲释放算力且能恢复文件与运行时状态。腾讯云称该技术已支撑约 100 亿次生产调用、GitHub 约 13,800 stars，均为公司口径；本次只是 GA 预告，未公布正式发布日期、价格或托管服务。（日期：2026-12-31，来源：腾讯云 PR Newswire 发布）</p><p>来源：</p><ul><li><a href="https://www.asiaone.com/paid-media-releases/tencent-cloud-previews-cube-sandbox-10-open-source-sandbox-platform-ai-agents">https://www.asiaone.com/paid-media-releases/tencent-cloud-previews-cube-sandbox-10-open-source-sandbox-platform-ai-agents</a></li></ul>]]></description>
+    </item>
     <item>
       <title>中国电信开源 Xing4.1-Flash：285B-A17B、1M 上下文、Apache-2.0</title>
       <link>https://www.bam.dog/issues/2026-12-30</link>
